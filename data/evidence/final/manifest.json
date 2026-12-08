@@ -1,0 +1,38 @@
+[
+  {
+    "alias": "abu_final",
+    "file": "abu_final.json",
+    "bytes": 33305,
+    "sha256": "29e498dd79a42433f9d3845c269f23acd38f78716a318efa5e02f2bf63ad2ec6"
+  },
+  {
+    "alias": "qatar_final",
+    "file": "qatar_final.json",
+    "bytes": 33840,
+    "sha256": "15e7eaec06bc45fa6053446d4141427a5b3ee088cda780c8b05d9728952f9655"
+  },
+  {
+    "alias": "abu_pre_race_bundle",
+    "file": "abu_pre_race_bundle.json",
+    "bytes": 478223,
+    "sha256": "97fc7d7e22b25fb284519549f3b23e47bc5bf0678e4f62cd4a3324416b958782"
+  },
+  {
+    "alias": "abu_locked_order",
+    "file": "abu_locked_order.json",
+    "bytes": 17327,
+    "sha256": "a1d3a8b6b5599a0caad2f44e0f913c251d0d77caa7bd76b7b6e4d01bb4d802b9"
+  },
+  {
+    "alias": "abu_locked_laps",
+    "file": "abu_locked_laps.json",
+    "bytes": 3491,
+    "sha256": "35999fc18b70565bcf444bdf2159ec81d0bc2314af8056b51119d259d23ae5a9"
+  },
+  {
+    "alias": "abu_final_laps",
+    "file": "abu_final_laps.json",
+    "bytes": 39121,
+    "sha256": "5973e01de5bce78d8e7abb5110accc499cd038ec19f856840e2cc3cc17f369e0"
+  }
+]

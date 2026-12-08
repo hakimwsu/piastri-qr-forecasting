@@ -1,0 +1,92 @@
+{
+  "as_of_utc": "2026-11-29T17:54:50.699354+00:00",
+  "stage": "calculated_from_FIA_Doc46_PROVISIONAL_not_final_standings_publication",
+  "pre_race_source": "https://www.formula1.com/en/results/2026/team",
+  "race_source": {
+    "publisher": "FIA",
+    "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_race_classification.pdf",
+    "fetched_utc": "2026-11-29T17:45:49.654138+00:00",
+    "stage": "provisional",
+    "publication_verified": true,
+    "event_session_verified": true,
+    "file": "FIA_Doc46_Qatar_2026_Provisional_Race_Classification_20261129T174549654188Z.pdf",
+    "sha256": "4396a43c4c6f18fd3da0718fc33cde9cbafb4bb1f1e3ec6e7e315f925c7b63ec",
+    "document_number": 46,
+    "document_printed_time": "20:42",
+    "index_published_time": "29.11.26 18:43 CET",
+    "classification_heading_visually_verified": "Race Provisional Classification after 57 Laps - 308.611 Km",
+    "full_pages_visually_inspected": [
+      1,
+      2
+    ]
+  },
+  "teams": [
+    {
+      "team": "Mercedes",
+      "before_qatar": 666,
+      "qatar_provisional_points": 43,
+      "provisional_total": 709
+    },
+    {
+      "team": "Ferrari",
+      "before_qatar": 517,
+      "qatar_provisional_points": 14,
+      "provisional_total": 531
+    },
+    {
+      "team": "Red Bull Racing",
+      "before_qatar": 440,
+      "qatar_provisional_points": 16,
+      "provisional_total": 456
+    },
+    {
+      "team": "McLaren",
+      "before_qatar": 431,
+      "qatar_provisional_points": 25,
+      "provisional_total": 456
+    },
+    {
+      "team": "Racing Bulls",
+      "before_qatar": 114,
+      "qatar_provisional_points": 2,
+      "provisional_total": 116
+    },
+    {
+      "team": "Alpine",
+      "before_qatar": 87,
+      "qatar_provisional_points": 0,
+      "provisional_total": 87
+    },
+    {
+      "team": "Haas",
+      "before_qatar": 31,
+      "qatar_provisional_points": 0,
+      "provisional_total": 31
+    },
+    {
+      "team": "Audi",
+      "before_qatar": 28,
+      "qatar_provisional_points": 1,
+      "provisional_total": 29
+    },
+    {
+      "team": "Williams",
+      "before_qatar": 16,
+      "qatar_provisional_points": 0,
+      "provisional_total": 16
+    },
+    {
+      "team": "Aston Martin",
+      "before_qatar": 7,
+      "qatar_provisional_points": 0,
+      "provisional_total": 7
+    },
+    {
+      "team": "Cadillac",
+      "before_qatar": 0,
+      "qatar_provisional_points": 0,
+      "provisional_total": 0
+    }
+  ],
+  "tie_context": "At456pointsRedBullhas4priorracewinsversusMcLaren3;provisionalQatarwinnerMercedesdoesnotchangethat."
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "record_type": "student_self_report_and_future_viewing_plan",
+  "recorded_utc": "2026-11-28T00:50:42.823445+00:00",
+  "recorded_pst": "2026-11-27T16:50:42.823445-08:00",
+  "source": "Student's chat request on November 27, 2026 Pacific time; independent viewing was not verified.",
+  "informal_impression": {
+    "student_report": "From past experience, the student felt that lap times appeared noticeably slower when they watched all practice sessions before the race.",
+    "measurement_status": "Informal retrospective impression; no prior viewing/time diary, defined effect size or controlled comparison was supplied.",
+    "interpretation": "Recorded as personal motivation for a viewing diary. It does not establish that watching changes a driver's performance.",
+    "used_as_qr_predictor": false,
+    "causal_effect_estimated": false
+  },
+  "entries": [
+    {
+      "event": "2026 Sao Paulo Grand Prix (Brazil)",
+      "viewing_category": "Grand Prix race only",
+      "status": "retrospective_self_report",
+      "completed_viewing_report": "The student reports watching only the Grand Prix race, without watching the preceding weekend sessions.",
+      "future_plan": null,
+      "prospectively_registered": false
+    },
+    {
+      "event": "2026 Qatar Grand Prix",
+      "viewing_category": "FP1 only",
+      "status": "partly_completed_self_report_and_remaining_weekend_intention",
+      "completed_viewing_report": "FP1 watched; FP2 not watched, according to the student's account. The weekend is still in progress at entry time.",
+      "future_plan": "FP1-only is the student's intended viewing category. Actual viewing of remaining sessions has not yet been recorded.",
+      "prospectively_registered": false
+    },
+    {
+      "event": "2026 Abu Dhabi Grand Prix",
+      "viewing_category": "Qualifying only",
+      "status": "prospective_viewing_plan",
+      "completed_viewing_report": null,
+      "future_plan": "The student plans to watch qualifying only. Actual viewing will be recorded afterward.",
+      "prospectively_registered": true,
+      "registration_scope": "Future viewing plan only; no lap-time effect, numerical forecast, controlled experiment or success criterion is registered here."
+    }
+  ],
+  "timing_data_policy": {
+    "independent_of_viewing": true,
+    "unwatched_sessions": "Captured or recovered practice, qualifying and race timing can remain available even when the student does not watch the broadcast. Actual coverage and missing data must be retained.",
+    "forecast_cutoff": "Only information available before a forecast's recorded issue time may enter that forecast. Later observations may evaluate it or inform a newly timestamped future forecast.",
+    "existing_model": "The frozen Qatar QR forecast uses its stated historical race-lap data. This diary does not add practice or qualifying timing to that existing fit.",
+    "future_models": "Practice and qualifying timing can supply context or explicitly defined features in a new model. Different session types are retained separately and are not assumed to represent interchangeable race pace.",
+    "frozen_records_unchanged": true
+  },
+  "inference_limit": "These different events, circuits and session types do not form a randomized or controlled comparison. No causal viewing effect, numerical time penalty or forecasting advantage is estimated."
+}

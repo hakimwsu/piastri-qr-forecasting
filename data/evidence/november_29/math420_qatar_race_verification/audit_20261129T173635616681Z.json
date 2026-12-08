@@ -1,0 +1,1066 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-29T17:36:23.907441+00:00",
+  "status": "provisional_audit_pending_final_reconciliation",
+  "target_laps": [
+    5,
+    6,
+    7
+  ],
+  "comparison_scope": "PRIMARY ONLY: frozen intercept/race-lap QR versus global historical mean. The conditional M0/secondary forecast is not audited or scored by this helper.",
+  "frozen_source_hashes": {
+    "MATH420_Piastri_Qatar_Historical_Data.json": "cc46d3838f9132778379ac9ecee38a6d0bc0156f9357e3e4379085c038b27634",
+    "MATH420_Piastri_Code.py": "029dd4890c5afc605fd9b836e5ea414c1f000beef134fc8dfbb8a0dbb835de62",
+    "MATH420_Qatar_Model.py": "ba4efe7c6ea8005766c103133f23250b1696e4cf6c9526dd7d33408e780793cb",
+    "issue_math420_qatar.py": "189f015d73cc17d9e3b9c70ef1298be7b6d44a8402349789254fbdda75021dbb"
+  },
+  "final_ready": false,
+  "final_metrics": null,
+  "limitations": [
+    "Unknown criteria remain pending; no target is replaced.",
+    "Local timing boundaries and algorithmic lap IDs are provisional even when explicit best-lap anchors agree.",
+    "Deletion and later reinstatement are applied chronologically; ambiguous duration matches remain unresolved.",
+    "Mean and QR use exactly the same finally eligible target rows."
+  ],
+  "source": {
+    "journal": "[private local path]/feed.jsonl",
+    "sha256": "8eb9c0f52f57ac01109cd46efd676845c4e6477d2b2e08cc6e367c5ef5fb18c0",
+    "snapshot_bytes": 22303573,
+    "session_key": "11428",
+    "receipt_scope": "Preserved per-event local capture receipt UTC"
+  },
+  "race_state": "Finalised",
+  "identity_reconstruction": {
+    "status": "provisional_anchored_reconstruction",
+    "explicit_best_anchor_checks": [
+      {
+        "source_utc": "2026-11-29T16:06:33.331Z",
+        "received_utc": "2026-11-29T16:06:27.665685+00:00",
+        "connection": "20261129T151500Z_183bc7ff",
+        "raw_line": 5393,
+        "lap_number": 2,
+        "time_seconds": 88.938,
+        "agrees": true
+      },
+      {
+        "source_utc": "2026-11-29T16:08:01.877Z",
+        "received_utc": "2026-11-29T16:07:56.370538+00:00",
+        "connection": "20261129T151500Z_183bc7ff",
+        "raw_line": 6725,
+        "lap_number": 3,
+        "time_seconds": 88.645,
+        "agrees": true
+      },
+      {
+        "source_utc": "2026-11-29T16:23:23.24Z",
+        "received_utc": "2026-11-29T16:23:17.636084+00:00",
+        "connection": "20261129T151500Z_183bc7ff",
+        "raw_line": 19599,
+        "lap_number": 13,
+        "time_seconds": 88.502,
+        "agrees": true
+      },
+      {
+        "source_utc": "2026-11-29T16:26:20.913Z",
+        "received_utc": "2026-11-29T16:26:15.498471+00:00",
+        "connection": "20261129T151500Z_183bc7ff",
+        "raw_line": 22096,
+        "lap_number": 15,
+        "time_seconds": 88.23400000000001,
+        "agrees": true
+      },
+      {
+        "source_utc": "2026-11-29T16:27:48.423Z",
+        "received_utc": "2026-11-29T16:27:42.957917+00:00",
+        "connection": "20261129T151500Z_183bc7ff",
+        "raw_line": 23296,
+        "lap_number": 16,
+        "time_seconds": 87.67099999999999,
+        "agrees": true
+      },
+      {
+        "source_utc": "2026-11-29T16:56:08.338Z",
+        "received_utc": "2026-11-29T16:56:02.735582+00:00",
+        "connection": "20261129T151500Z_183bc7ff",
+        "raw_line": 45783,
+        "lap_number": 35,
+        "time_seconds": 86.533,
+        "agrees": true
+      }
+    ]
+  },
+  "targets": [
+    {
+      "lap_number": 5,
+      "QR_s": 87.59248620587078,
+      "mean_s": 85.6747777777778,
+      "actual_s": 88.743,
+      "eligible": null,
+      "status": "pending_final_reconciliation",
+      "criteria": {
+        "positive_measured_duration": {
+          "value": null,
+          "state": "pending",
+          "evidence": [],
+          "note": "Unknown generated-row metadata requires independent explicit source measurement evidence."
+        },
+        "lap_identity": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T16:06:33.331Z",
+              "received_utc": "2026-11-29T16:06:27.665685+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 5393,
+              "lap_number": 2,
+              "time_seconds": 88.938,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:08:01.877Z",
+              "received_utc": "2026-11-29T16:07:56.370538+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 6725,
+              "lap_number": 3,
+              "time_seconds": 88.645,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:23:23.24Z",
+              "received_utc": "2026-11-29T16:23:17.636084+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 19599,
+              "lap_number": 13,
+              "time_seconds": 88.502,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:26:20.913Z",
+              "received_utc": "2026-11-29T16:26:15.498471+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 22096,
+              "lap_number": 15,
+              "time_seconds": 88.23400000000001,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:27:48.423Z",
+              "received_utc": "2026-11-29T16:27:42.957917+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 23296,
+              "lap_number": 16,
+              "time_seconds": 87.67099999999999,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:56:08.338Z",
+              "received_utc": "2026-11-29T16:56:02.735582+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 45783,
+              "lap_number": 35,
+              "time_seconds": 86.533,
+              "agrees": true
+            }
+          ],
+          "note": null
+        },
+        "complete_consistent_sectors": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "sector_s": [
+                32.566,
+                29.825,
+                26.352
+              ],
+              "duration_s": 88.743
+            }
+          ],
+          "note": null
+        },
+        "not_deleted": {
+          "value": null,
+          "state": "pending",
+          "evidence": [],
+          "note": "Latest observed deletion state: not deleted; final control stream required."
+        },
+        "whole_lap_interval": {
+          "value": null,
+          "state": "pending",
+          "evidence": [
+            {
+              "start_utc": "2026-11-29T16:09:30.742000+00:00",
+              "end_utc": "2026-11-29T16:10:59.485000+00:00",
+              "elapsed_s": 88.743,
+              "measured_duration_s": 88.743,
+              "absolute_tolerance_s": 0.003,
+              "matches_duration": true
+            }
+          ],
+          "note": "Installed FastF1 source-time reconstruction, independently anchor-checked; provisional until post-session reconciliation. Nearest update reference is not asserted to be the exact boundary patch."
+        },
+        "green_track_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "",
+              "received_utc": "2026-11-29T15:15:07.959666+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 8,
+              "observed_value": "1"
+            }
+          ],
+          "note": "Entire interval plus boundary buffer checked."
+        },
+        "no_control_flag_overlap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [],
+          "note": null
+        },
+        "no_reported_rain_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T16:08:36.836Z",
+              "received_utc": "2026-11-29T16:08:31.125291+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 7305,
+              "observed_value": 0.0
+            },
+            {
+              "source_utc": "2026-11-29T16:09:36.838Z",
+              "received_utc": "2026-11-29T16:09:31.257786+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 8147,
+              "observed_value": 0.0
+            },
+            {
+              "source_utc": "2026-11-29T16:10:36.854Z",
+              "received_utc": "2026-11-29T16:10:31.179573+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 8982,
+              "observed_value": 0.0
+            }
+          ],
+          "note": "Entire interval checked with an explicit predecessor state."
+        },
+        "non_pit_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:27:56.936Z",
+              "received_utc": "2026-11-29T15:27:51.161290+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 1656,
+              "observed_value": false
+            }
+          ],
+          "note": "Entire interval checked with an explicit predecessor state."
+        },
+        "known_slick_compound": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:55:14.466Z",
+              "received_utc": "2026-11-29T15:55:08.709798+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 2160
+            }
+          ],
+          "note": null
+        },
+        "known_tyre_age": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:55:14.466Z",
+              "received_utc": "2026-11-29T15:55:08.709798+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 2160
+            }
+          ],
+          "note": "First-stint age uses explicit StartLaps + verified lap identity; later-stint ages need archive confirmation.",
+          "required_for_primary": false
+        }
+      },
+      "source_lap": {
+        "lap_number": 5,
+        "duration_s": 88.743,
+        "start_utc": "2026-11-29T16:09:30.742000+00:00",
+        "end_utc": "2026-11-29T16:10:59.485000+00:00",
+        "sector_s": [
+          32.566,
+          29.825,
+          26.352
+        ],
+        "pit_in": false,
+        "pit_out": false,
+        "pit_in_utc": null,
+        "pit_out_utc": null,
+        "sector_evidence": [
+          {
+            "sector": 1,
+            "duration_s": 32.566,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:10:03.497Z",
+                "received_utc": "2026-11-29T16:09:58.054937+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 8582
+              }
+            ]
+          },
+          {
+            "sector": 2,
+            "duration_s": 29.825,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:10:33.261Z",
+                "received_utc": "2026-11-29T16:10:27.708458+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 8932
+              }
+            ]
+          },
+          {
+            "sector": 3,
+            "duration_s": 26.352,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:10:59.64Z",
+                "received_utc": "2026-11-29T16:10:54.541485+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 9323
+              }
+            ]
+          }
+        ],
+        "identity_verified": true,
+        "interval_confirmed": false,
+        "is_generated": null,
+        "independent_measurement_verified": false,
+        "independent_measurement_evidence": [],
+        "identity_evidence": [
+          {
+            "source_utc": "2026-11-29T16:06:33.331Z",
+            "received_utc": "2026-11-29T16:06:27.665685+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 5393,
+            "lap_number": 2,
+            "time_seconds": 88.938,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:08:01.877Z",
+            "received_utc": "2026-11-29T16:07:56.370538+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 6725,
+            "lap_number": 3,
+            "time_seconds": 88.645,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:23:23.24Z",
+            "received_utc": "2026-11-29T16:23:17.636084+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 19599,
+            "lap_number": 13,
+            "time_seconds": 88.502,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:26:20.913Z",
+            "received_utc": "2026-11-29T16:26:15.498471+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 22096,
+            "lap_number": 15,
+            "time_seconds": 88.23400000000001,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:27:48.423Z",
+            "received_utc": "2026-11-29T16:27:42.957917+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 23296,
+            "lap_number": 16,
+            "time_seconds": 87.67099999999999,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:56:08.338Z",
+            "received_utc": "2026-11-29T16:56:02.735582+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 45783,
+            "lap_number": 35,
+            "time_seconds": 86.533,
+            "agrees": true
+          }
+        ],
+        "source_and_receipt": {
+          "source_utc": "2026-11-29T16:10:59.487Z",
+          "received_utc": "2026-11-29T16:10:54.522995+00:00",
+          "connection": "20261129T151500Z_183bc7ff",
+          "raw_line": 9319
+        },
+        "boundary_note": "Installed FastF1 source-time reconstruction, independently anchor-checked; provisional until post-session reconciliation. Nearest update reference is not asserted to be the exact boundary patch."
+      },
+      "actual_compound": "MEDIUM",
+      "actual_tyre_age": 5.0,
+      "provisional_eligible": null
+    },
+    {
+      "lap_number": 6,
+      "QR_s": 87.51863802068138,
+      "mean_s": 85.6747777777778,
+      "actual_s": 88.741,
+      "eligible": null,
+      "status": "pending_final_reconciliation",
+      "criteria": {
+        "positive_measured_duration": {
+          "value": null,
+          "state": "pending",
+          "evidence": [],
+          "note": "Unknown generated-row metadata requires independent explicit source measurement evidence."
+        },
+        "lap_identity": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T16:06:33.331Z",
+              "received_utc": "2026-11-29T16:06:27.665685+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 5393,
+              "lap_number": 2,
+              "time_seconds": 88.938,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:08:01.877Z",
+              "received_utc": "2026-11-29T16:07:56.370538+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 6725,
+              "lap_number": 3,
+              "time_seconds": 88.645,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:23:23.24Z",
+              "received_utc": "2026-11-29T16:23:17.636084+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 19599,
+              "lap_number": 13,
+              "time_seconds": 88.502,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:26:20.913Z",
+              "received_utc": "2026-11-29T16:26:15.498471+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 22096,
+              "lap_number": 15,
+              "time_seconds": 88.23400000000001,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:27:48.423Z",
+              "received_utc": "2026-11-29T16:27:42.957917+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 23296,
+              "lap_number": 16,
+              "time_seconds": 87.67099999999999,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:56:08.338Z",
+              "received_utc": "2026-11-29T16:56:02.735582+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 45783,
+              "lap_number": 35,
+              "time_seconds": 86.533,
+              "agrees": true
+            }
+          ],
+          "note": null
+        },
+        "complete_consistent_sectors": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "sector_s": [
+                32.656,
+                29.816,
+                26.269
+              ],
+              "duration_s": 88.741
+            }
+          ],
+          "note": null
+        },
+        "not_deleted": {
+          "value": null,
+          "state": "pending",
+          "evidence": [],
+          "note": "Latest observed deletion state: not deleted; final control stream required."
+        },
+        "whole_lap_interval": {
+          "value": null,
+          "state": "pending",
+          "evidence": [
+            {
+              "start_utc": "2026-11-29T16:10:59.485000+00:00",
+              "end_utc": "2026-11-29T16:12:28.226000+00:00",
+              "elapsed_s": 88.741,
+              "measured_duration_s": 88.741,
+              "absolute_tolerance_s": 0.003,
+              "matches_duration": true
+            }
+          ],
+          "note": "Installed FastF1 source-time reconstruction, independently anchor-checked; provisional until post-session reconciliation. Nearest update reference is not asserted to be the exact boundary patch."
+        },
+        "green_track_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "",
+              "received_utc": "2026-11-29T15:15:07.959666+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 8,
+              "observed_value": "1"
+            }
+          ],
+          "note": "Entire interval plus boundary buffer checked."
+        },
+        "no_control_flag_overlap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [],
+          "note": null
+        },
+        "no_reported_rain_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T16:10:36.854Z",
+              "received_utc": "2026-11-29T16:10:31.179573+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 8982,
+              "observed_value": 0.0
+            },
+            {
+              "source_utc": "2026-11-29T16:11:36.835Z",
+              "received_utc": "2026-11-29T16:11:31.244444+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 9889,
+              "observed_value": 0.0
+            }
+          ],
+          "note": "Entire interval checked with an explicit predecessor state."
+        },
+        "non_pit_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:27:56.936Z",
+              "received_utc": "2026-11-29T15:27:51.161290+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 1656,
+              "observed_value": false
+            }
+          ],
+          "note": "Entire interval checked with an explicit predecessor state."
+        },
+        "known_slick_compound": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:55:14.466Z",
+              "received_utc": "2026-11-29T15:55:08.709798+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 2160
+            }
+          ],
+          "note": null
+        },
+        "known_tyre_age": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:55:14.466Z",
+              "received_utc": "2026-11-29T15:55:08.709798+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 2160
+            }
+          ],
+          "note": "First-stint age uses explicit StartLaps + verified lap identity; later-stint ages need archive confirmation.",
+          "required_for_primary": false
+        }
+      },
+      "source_lap": {
+        "lap_number": 6,
+        "duration_s": 88.741,
+        "start_utc": "2026-11-29T16:10:59.485000+00:00",
+        "end_utc": "2026-11-29T16:12:28.226000+00:00",
+        "sector_s": [
+          32.656,
+          29.816,
+          26.269
+        ],
+        "pit_in": false,
+        "pit_out": false,
+        "pit_in_utc": null,
+        "pit_out_utc": null,
+        "sector_evidence": [
+          {
+            "sector": 1,
+            "duration_s": 32.656,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:11:32.35Z",
+                "received_utc": "2026-11-29T16:11:26.641709+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 9836
+              }
+            ]
+          },
+          {
+            "sector": 2,
+            "duration_s": 29.816,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:12:02.105Z",
+                "received_utc": "2026-11-29T16:11:57.054591+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 10185
+              }
+            ]
+          },
+          {
+            "sector": 3,
+            "duration_s": 26.269,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:12:28.41Z",
+                "received_utc": "2026-11-29T16:12:22.869109+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 10565
+              }
+            ]
+          }
+        ],
+        "identity_verified": true,
+        "interval_confirmed": false,
+        "is_generated": null,
+        "independent_measurement_verified": false,
+        "independent_measurement_evidence": [],
+        "identity_evidence": [
+          {
+            "source_utc": "2026-11-29T16:06:33.331Z",
+            "received_utc": "2026-11-29T16:06:27.665685+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 5393,
+            "lap_number": 2,
+            "time_seconds": 88.938,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:08:01.877Z",
+            "received_utc": "2026-11-29T16:07:56.370538+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 6725,
+            "lap_number": 3,
+            "time_seconds": 88.645,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:23:23.24Z",
+            "received_utc": "2026-11-29T16:23:17.636084+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 19599,
+            "lap_number": 13,
+            "time_seconds": 88.502,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:26:20.913Z",
+            "received_utc": "2026-11-29T16:26:15.498471+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 22096,
+            "lap_number": 15,
+            "time_seconds": 88.23400000000001,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:27:48.423Z",
+            "received_utc": "2026-11-29T16:27:42.957917+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 23296,
+            "lap_number": 16,
+            "time_seconds": 87.67099999999999,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:56:08.338Z",
+            "received_utc": "2026-11-29T16:56:02.735582+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 45783,
+            "lap_number": 35,
+            "time_seconds": 86.533,
+            "agrees": true
+          }
+        ],
+        "source_and_receipt": {
+          "source_utc": "2026-11-29T16:12:28.139Z",
+          "received_utc": "2026-11-29T16:12:22.626034+00:00",
+          "connection": "20261129T151500Z_183bc7ff",
+          "raw_line": 10563
+        },
+        "boundary_note": "Installed FastF1 source-time reconstruction, independently anchor-checked; provisional until post-session reconciliation. Nearest update reference is not asserted to be the exact boundary patch."
+      },
+      "actual_compound": "MEDIUM",
+      "actual_tyre_age": 6.0,
+      "provisional_eligible": null
+    },
+    {
+      "lap_number": 7,
+      "QR_s": 87.44478983549197,
+      "mean_s": 85.6747777777778,
+      "actual_s": 88.673,
+      "eligible": null,
+      "status": "pending_final_reconciliation",
+      "criteria": {
+        "positive_measured_duration": {
+          "value": null,
+          "state": "pending",
+          "evidence": [],
+          "note": "Unknown generated-row metadata requires independent explicit source measurement evidence."
+        },
+        "lap_identity": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T16:06:33.331Z",
+              "received_utc": "2026-11-29T16:06:27.665685+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 5393,
+              "lap_number": 2,
+              "time_seconds": 88.938,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:08:01.877Z",
+              "received_utc": "2026-11-29T16:07:56.370538+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 6725,
+              "lap_number": 3,
+              "time_seconds": 88.645,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:23:23.24Z",
+              "received_utc": "2026-11-29T16:23:17.636084+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 19599,
+              "lap_number": 13,
+              "time_seconds": 88.502,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:26:20.913Z",
+              "received_utc": "2026-11-29T16:26:15.498471+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 22096,
+              "lap_number": 15,
+              "time_seconds": 88.23400000000001,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:27:48.423Z",
+              "received_utc": "2026-11-29T16:27:42.957917+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 23296,
+              "lap_number": 16,
+              "time_seconds": 87.67099999999999,
+              "agrees": true
+            },
+            {
+              "source_utc": "2026-11-29T16:56:08.338Z",
+              "received_utc": "2026-11-29T16:56:02.735582+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 45783,
+              "lap_number": 35,
+              "time_seconds": 86.533,
+              "agrees": true
+            }
+          ],
+          "note": null
+        },
+        "complete_consistent_sectors": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "sector_s": [
+                32.642,
+                29.732,
+                26.299
+              ],
+              "duration_s": 88.673
+            }
+          ],
+          "note": null
+        },
+        "not_deleted": {
+          "value": null,
+          "state": "pending",
+          "evidence": [],
+          "note": "Latest observed deletion state: not deleted; final control stream required."
+        },
+        "whole_lap_interval": {
+          "value": null,
+          "state": "pending",
+          "evidence": [
+            {
+              "start_utc": "2026-11-29T16:12:28.226000+00:00",
+              "end_utc": "2026-11-29T16:13:56.899000+00:00",
+              "elapsed_s": 88.673,
+              "measured_duration_s": 88.673,
+              "absolute_tolerance_s": 0.003,
+              "matches_duration": true
+            }
+          ],
+          "note": "Installed FastF1 source-time reconstruction, independently anchor-checked; provisional until post-session reconciliation. Nearest update reference is not asserted to be the exact boundary patch."
+        },
+        "green_track_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "",
+              "received_utc": "2026-11-29T15:15:07.959666+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 8,
+              "observed_value": "1"
+            }
+          ],
+          "note": "Entire interval plus boundary buffer checked."
+        },
+        "no_control_flag_overlap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [],
+          "note": null
+        },
+        "no_reported_rain_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T16:11:36.835Z",
+              "received_utc": "2026-11-29T16:11:31.244444+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 9889,
+              "observed_value": 0.0
+            },
+            {
+              "source_utc": "2026-11-29T16:12:36.844Z",
+              "received_utc": "2026-11-29T16:12:32.052340+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 10707,
+              "observed_value": 0.0
+            },
+            {
+              "source_utc": "2026-11-29T16:13:36.843Z",
+              "received_utc": "2026-11-29T16:13:31.562119+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 11504,
+              "observed_value": 0.0
+            }
+          ],
+          "note": "Entire interval checked with an explicit predecessor state."
+        },
+        "non_pit_entire_lap": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:27:56.936Z",
+              "received_utc": "2026-11-29T15:27:51.161290+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 1656,
+              "observed_value": false
+            }
+          ],
+          "note": "Entire interval checked with an explicit predecessor state."
+        },
+        "known_slick_compound": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:55:14.466Z",
+              "received_utc": "2026-11-29T15:55:08.709798+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 2160
+            }
+          ],
+          "note": null
+        },
+        "known_tyre_age": {
+          "value": true,
+          "state": "pass",
+          "evidence": [
+            {
+              "source_utc": "2026-11-29T15:55:14.466Z",
+              "received_utc": "2026-11-29T15:55:08.709798+00:00",
+              "connection": "20261129T151500Z_183bc7ff",
+              "raw_line": 2160
+            }
+          ],
+          "note": "First-stint age uses explicit StartLaps + verified lap identity; later-stint ages need archive confirmation.",
+          "required_for_primary": false
+        }
+      },
+      "source_lap": {
+        "lap_number": 7,
+        "duration_s": 88.673,
+        "start_utc": "2026-11-29T16:12:28.226000+00:00",
+        "end_utc": "2026-11-29T16:13:56.899000+00:00",
+        "sector_s": [
+          32.642,
+          29.732,
+          26.299
+        ],
+        "pit_in": false,
+        "pit_out": false,
+        "pit_in_utc": null,
+        "pit_out_utc": null,
+        "sector_evidence": [
+          {
+            "sector": 1,
+            "duration_s": 32.642,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:13:00.935Z",
+                "received_utc": "2026-11-29T16:12:55.200456+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 11078
+              }
+            ]
+          },
+          {
+            "sector": 2,
+            "duration_s": 29.732,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:13:30.729Z",
+                "received_utc": "2026-11-29T16:13:25.075345+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 11427
+              }
+            ]
+          },
+          {
+            "sector": 3,
+            "duration_s": 26.299,
+            "matching_source_updates": [
+              {
+                "source_utc": "2026-11-29T16:13:56.981Z",
+                "received_utc": "2026-11-29T16:13:51.276810+00:00",
+                "connection": "20261129T151500Z_183bc7ff",
+                "raw_line": 11797
+              }
+            ]
+          }
+        ],
+        "identity_verified": true,
+        "interval_confirmed": false,
+        "is_generated": null,
+        "independent_measurement_verified": false,
+        "independent_measurement_evidence": [],
+        "identity_evidence": [
+          {
+            "source_utc": "2026-11-29T16:06:33.331Z",
+            "received_utc": "2026-11-29T16:06:27.665685+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 5393,
+            "lap_number": 2,
+            "time_seconds": 88.938,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:08:01.877Z",
+            "received_utc": "2026-11-29T16:07:56.370538+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 6725,
+            "lap_number": 3,
+            "time_seconds": 88.645,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:23:23.24Z",
+            "received_utc": "2026-11-29T16:23:17.636084+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 19599,
+            "lap_number": 13,
+            "time_seconds": 88.502,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:26:20.913Z",
+            "received_utc": "2026-11-29T16:26:15.498471+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 22096,
+            "lap_number": 15,
+            "time_seconds": 88.23400000000001,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:27:48.423Z",
+            "received_utc": "2026-11-29T16:27:42.957917+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 23296,
+            "lap_number": 16,
+            "time_seconds": 87.67099999999999,
+            "agrees": true
+          },
+          {
+            "source_utc": "2026-11-29T16:56:08.338Z",
+            "received_utc": "2026-11-29T16:56:02.735582+00:00",
+            "connection": "20261129T151500Z_183bc7ff",
+            "raw_line": 45783,
+            "lap_number": 35,
+            "time_seconds": 86.533,
+            "agrees": true
+          }
+        ],
+        "source_and_receipt": {
+          "source_utc": "2026-11-29T16:13:56.934Z",
+          "received_utc": "2026-11-29T16:13:51.271363+00:00",
+          "connection": "20261129T151500Z_183bc7ff",
+          "raw_line": 11796
+        },
+        "boundary_note": "Installed FastF1 source-time reconstruction, independently anchor-checked; provisional until post-session reconciliation. Nearest update reference is not asserted to be the exact boundary patch."
+      },
+      "actual_compound": "MEDIUM",
+      "actual_tyre_age": 7.0,
+      "provisional_eligible": null
+    }
+  ],
+  "unresolved_deletion_messages": []
+}

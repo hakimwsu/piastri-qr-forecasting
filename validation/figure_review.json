@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "review": "All17 authored PNGs visually inspected; public copies byte-identical.",
+  "figures": [
+    {
+      "file": "figures/01_fixed_target_windows.png",
+      "sha256": "93f41bb483a5ee09ac3f04bdbf2217ce4c8ae7937630d85d0a3c83934068e5e4",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/02_brazil_fit_and_heldout_errors.png",
+      "sha256": "2452393ced6651d57b71afba6a38462347401ffeac8e6182392f27046ce95452",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/03_vegas_unmatched_scenarios.png",
+      "sha256": "cb2eebf90af5d14145e89dc9bc22d104452917e41fde81e8345c83ca7d921b06",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/04_qatar_observed_target_differences.png",
+      "sha256": "0bcc6e05e3db959d4fb14e8d83ad0b784dd3f70a01fbcc939b7a1b4557610b58",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/05_qatar_full_race_and_detail.png",
+      "sha256": "b8a605f4b45a4dc34c10b0a395f2050d03218a58a65461cc3ab429df48287419",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/06_scored_historical_comparisons.png",
+      "sha256": "1785205e99903da4d0efa19a9e66ce9b4d6ea5dcc7160ebc114f03c8e8e7b447",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/07_practice_durations_and_recency_audit.png",
+      "sha256": "3340f4f2619b06eab91a844b27bdc1c8d1605db8032d7827fbecca10f84c83bb",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/08_captured_weather_and_sectors.png",
+      "sha256": "b6cdd948c9ffcab5fb17202fd1d13086159f720fd86b6fd33c1ab663ffea5268",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/09_constructor_points_provisional_context.png",
+      "sha256": "b3edab630d38df2a0e7e96ff7205196d377c3577d9497917798f0231689aedb8",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/10_abu_dhabi_recovered_observations.png",
+      "sha256": "b9e1121d1a1ec769b15bf5bf405c7bfe4f182ea92a3ffac7b0f99faff478ce8d",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/11_abu_final_position_errors.png",
+      "sha256": "45e519bfce3d53faeedafa8a5297556220fad1c610ee8f3d9f80524b80d88ebe",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/12_abu_complete_official_race.png",
+      "sha256": "271acac26c89824393fca822490863484ee0a10c9c68e15a9b275f47e5a87f32",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/abu_pre_race/01_historical_rank_validation.png",
+      "sha256": "9c807ec7a72b3d16eb203a738ce3cdacc327ca1bb537d739da6b8b206183a8d5",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/abu_pre_race/02_full_field_race_order.png",
+      "sha256": "9791347610215972e168b47564acec8cbd8c24722de4c0b4ca30ea74ee0668a1",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/abu_pre_race/03_mclaren_weekend_and_forecast.png",
+      "sha256": "3bd3ec71274e447f5227a1a541e48f7c2c5fb441ce89f272426b315c4eaae30f",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/abu_pre_race/04_fp2_hard_candidate_context.png",
+      "sha256": "58ea9dcde395aa4ca9d10c7324d2fe9645195e7e59620b01a45ba20c55cae122",
+      "status": "PASS"
+    },
+    {
+      "file": "figures/abu_pre_race/05_conditional_historical_lap_forecasts.png",
+      "sha256": "1bb7df543ef88e71cde33630d3042aa5ae76939fd811f3faa06070686154311f",
+      "status": "PASS"
+    }
+  ]
+}

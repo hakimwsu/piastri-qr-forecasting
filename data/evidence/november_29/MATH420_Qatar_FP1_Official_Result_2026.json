@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "published_official_classification_verified",
+  "recorded_utc": "2026-11-27T15:15:06.642591+00:00",
+  "event": "2026 Qatar Grand Prix",
+  "session": "FP1",
+  "driver": "PIA",
+  "driver_number": 81,
+  "source": {
+    "publisher": "FIA",
+    "document_number": 16,
+    "title": "Free Practice 1 Classification",
+    "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_1_classification.pdf",
+    "retrieved_utc": "2026-11-27T15:13:45.009050+00:00",
+    "document_date": "2026-11-27",
+    "document_time_qatar": "17:45",
+    "classification_page": 2,
+    "file": "math420_qatar_fp1_classification/FIA_Doc16_Qatar_2026_FP1_Classification.pdf",
+    "sha256": "99224a1ab87c55f1d7e2717d6e6aa3c2514f09ce71bf1c152af9b20bee45b745"
+  },
+  "official_classification": {
+    "position": 5,
+    "number": 81,
+    "name": "Oscar Piastri",
+    "best_lap_s": 84.077,
+    "best_lap_clock": "1:24.077",
+    "laps": 30,
+    "gap_to_fastest_s": 0.86,
+    "interval_to_preceding_s": 0.01
+  },
+  "fastest": {
+    "position": 1,
+    "number": 12,
+    "name": "Kimi Antonelli",
+    "best_lap_s": 83.217,
+    "best_lap_clock": "1:23.217",
+    "laps": 31
+  },
+  "initial_prediction_file": "math420_qatar_runs/user_predictions_20261127T122634471680Z.json",
+  "initial_prediction_sha256": "4c6ab270c06e147288f84fafee59457d64f9aa4da97abdc89e8b1ba0df11be89",
+  "immutable_capture_file": "MATH420_Qatar_FP1_2026.json",
+  "immutable_capture_sha256": "77e8093bd10a3698efa6b03ddf2f7b19ee51515962ac8768abcb072204be6de7",
+  "hypothesis_evaluation": {
+    "H1": {
+      "prediction": "Oscar fastest in FP1",
+      "criterion": "Official timed classification position equals 1",
+      "official_score": "miss",
+      "matched": false
+    },
+    "H2": {
+      "prediction": "Oscar timed FP1 rank in {7,2,5}",
+      "candidate_ranks": [
+        7,
+        2,
+        5
+      ],
+      "criterion": "Official timed classification position belongs to the saved set",
+      "official_score": "hit",
+      "matched": true,
+      "interpretation": "One unweighted set prediction; not three independent tests or a probability forecast."
+    }
+  },
+  "capture_comparison": {
+    "position_agrees": true,
+    "best_duration_agrees": true,
+    "lap_count_agrees_with_reconstructed_rows": true,
+    "limits": "The classification confirms rank, best duration and total laps. It does not validate every reconstructed lap duration, identity or eligibility. Best-lap identity 17 remains captured timing evidence, not a field from this classification."
+  },
+  "unchanged_sunday_race_forecast_file": "math420_qatar_runs/issued_20261127T044213147762Z.json",
+  "unchanged_sunday_race_forecast_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+  "model_scope": "These FP1 rank hypotheses are distinct from the QR forecasts of Sunday race-lap durations. This result does not validate that QR model, issue an FP2 forecast or imply a causal track-condition adjustment."
+}

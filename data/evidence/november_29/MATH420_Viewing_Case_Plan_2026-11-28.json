@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "record_type": "dated_viewing_diary_revision_and_forecast_comparison_plan",
+  "recorded_utc": "2026-11-29T04:28:39.063840+00:00",
+  "recorded_pst": "2026-11-28T20:28:39.063840-08:00",
+  "source": "Student's November 28, 2026 Pacific-time chat request; completed viewing remains self-reported.",
+  "prior_diary_file": "MATH420_Viewing_Diary_2026.json",
+  "prior_diary_sha256": "d8d20c81f7ff9e7670e278d0aaa7fdcf3ca3d78e7ad47ec1fcb91a0fcb81f652",
+  "revision": "The November 27 plan recorded Qatar FP1-only and Abu Dhabi qualifying-only viewing. This new entry adds planned Grand Prix viewing at both events and records the missed Vegas Grand Prix. The original diary is retained.",
+  "purpose": "Describe race-specific forecast performance alongside the viewing diary. The diary is contextual; this is not an experiment estimating a viewing effect on drivers.",
+  "personal_impression": {
+    "student_report": "The student reports a personal superstition that watching certain sessions might strongly affect drivers' lap times or performance.",
+    "evidence_status": "The project provides no evidence that the student's watching affects drivers. The impression is recorded as motivation for keeping a diary, not as an established mechanism.",
+    "viewing_is_model_predictor": false,
+    "viewing_effect_estimated": false
+  },
+  "cases": [
+    {
+      "event_id": "brazil_2026",
+      "event": "2026 Sao Paulo Grand Prix (Brazil)",
+      "viewing_label": "Grand Prix race only",
+      "completed_viewing": "Student reports watching the Grand Prix race only.",
+      "viewing_status": "retrospective_self_report",
+      "planned_viewing": null,
+      "forecast_evaluation_status": "Retrospective replay of race laps 12-14 after training on laps 2-11; not a live issued prediction."
+    },
+    {
+      "event_id": "vegas_2026",
+      "event": "2026 Las Vegas Grand Prix",
+      "viewing_label": "Grand Prix missed live",
+      "completed_viewing": "Student reported not realizing the Grand Prix had happened the previous day. Race timing was recovered afterward. Practice and qualifying viewing are unconfirmed.",
+      "viewing_status": "retrospective_self_report_of_missed_Grand_Prix",
+      "planned_viewing": null,
+      "forecast_evaluation_status": "Saved Medium/Hard starting scenarios have zero eligible target laps because Oscar started on Soft. MAE/RMSE/percentage errors remain undefined."
+    },
+    {
+      "event_id": "qatar_2026",
+      "event": "2026 Qatar Grand Prix",
+      "viewing_label": "FP1 and Grand Prix",
+      "completed_viewing": "FP1 watched and FP2 missed, per the student. FP3 and qualifying viewing remain unconfirmed.",
+      "viewing_status": "partly_completed_self_report_plus_future_Grand_Prix_plan",
+      "planned_viewing": "Watch the Grand Prix on November 29. Actual Grand Prix viewing is not yet recorded.",
+      "forecast_evaluation_status": "Preserve the pre-FP1 Sunday race-lap 5-7 forecasts and their eligibility rules. Actual race outcomes remain pending."
+    },
+    {
+      "event_id": "abu_dhabi_2026",
+      "event": "2026 Abu Dhabi Grand Prix",
+      "viewing_label": "Qualifying and Grand Prix",
+      "completed_viewing": null,
+      "viewing_status": "prospective_viewing_plan",
+      "planned_viewing": "Watch qualifying and the Grand Prix. Record actual viewing after the sessions.",
+      "forecast_evaluation_status": "No Abu Dhabi forecast has been issued in this project. Specify the circuit-specific model, data cutoff, targets and eligibility, then issue it before its target outcomes."
+    }
+  ],
+  "planned_back_to_back_Grand_Prix_viewing": [
+    "Qatar 2026",
+    "Abu Dhabi 2026"
+  ],
+  "practice_viewing_and_data": {
+    "FP2_FP3_viewing": "The act of watching these broadcasts is not an input to the current QR calculation. With model specification and input arrays fixed, changing a diary entry does not change its computed forecasts.",
+    "practice_sessions": "This statement does not mean that drivers' practice running, setup work or practice timing cannot matter. Practice and qualifying records may inform an explicitly defined future model.",
+    "unwatched_data": "Timing may be captured or recovered without watching the broadcast. Keep the actual source, availability time, coverage and missing values.",
+    "cutoff": "Only data available before a forecast's recorded issue time may enter that forecast. A later fit needs its own new issue; previously saved predictions stay unchanged."
+  },
+  "comparison_rules": {
+    "primary": "For each event, score its specified QR predictor and its own baseline on identical eligible predetermined target laps. Report MAE, RMSE and the scored count separately for every event.",
+    "optional_percentage_metric": "MAPE = 100/m * sum(abs(predicted_i - observed_i)/observed_i), for positive observed durations and m > 0. Scale normalization does not control circuit, tyre or weather differences.",
+    "cross_circuit": "Do not interpret raw Qatar-versus-Vegas lap-time differences as changes in pace caused by viewing. Circuit configuration, conditions and the sampled laps differ.",
+    "empty_targets": "For m = 0, errors are undefined rather than zero. Vegas cannot be used as evidence of better or worse forecast accuracy under its unmatched saved scenarios.",
+    "future_and_historical": "Mark future cases pending. Identify the Brazil replay as retrospective and keep it separate from prospectively issued forecasts.",
+    "inference": "One missed Grand Prix and a few self-selected viewing patterns do not identify a causal effect. No viewing-effect coefficient, significance test, causal time penalty or claim about watching back-to-back races is estimated."
+  },
+  "unchanged_Qatar_race_forecast_file": "math420_qatar_runs/issued_20261127T044213147762Z.json",
+  "unchanged_Qatar_race_forecast_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+  "additional_personal_context": {
+    "recorded_utc": "2026-11-29T04:29:46.206692+00:00",
+    "student_report": "The student also reports a superstition that watching qualifying highlights on YouTube is necessary for drivers to perform optimally.",
+    "report_interpretation": "This is a reported personal impression. The project provides no evidence that the student viewing highlights is necessary for or changes driver performance. Viewing is not a model input or a recommended requirement.",
+    "actual_highlights_viewing_confirmed": false
+  }
+}

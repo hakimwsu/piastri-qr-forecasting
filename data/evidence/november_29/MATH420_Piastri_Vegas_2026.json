@@ -1,0 +1,557 @@
+{
+  "event": "2026 Las Vegas Grand Prix",
+  "year": 2026,
+  "session": "Race",
+  "driver": "PIA",
+  "driver_name": "Oscar Piastri",
+  "driver_number": "81",
+  "retrieved_utc": "2026-11-22T16:07:26.488421+00:00",
+  "sources": {
+    "event_timing": "https://api.fia.com/events/fia-formula-one-world-championship/season-2026/las-vegas-grand-prix/eventtiming-information",
+    "lap_analysis": "https://www.fia.com/sites/default/files/2026_21_usa_f1_r0_timing_racelapanalysis_v01.pdf",
+    "history_chart": "https://www.fia.com/sites/default/files/2026_21_usa_f1_r0_timing_racehistorychart_v01.pdf",
+    "provisional_classification": "https://www.fia.com/sites/default/files/2026_21_usa_f1_r0_timing_raceprovisionalclassification_v01_0.pdf",
+    "tyre_strategy": "https://press.pirelli.com/verstappen-wins-overtaking-spectacle-on-the-strip/",
+    "tyre_strategy_chart": "https://content.presspage.com/uploads/2363/8d64a1d8-6a34-425d-a088-f7f94168c645/1920_21-lv26-pitstop-en.jpg?10000"
+  },
+  "source_files": [
+    {
+      "file": "fia_2026_vegas_racelapanalysis.pdf",
+      "sha256": "726a989efcdea615cfc15237c3d59dd8d06dab2432ad1207f8ec1340ea41cb66"
+    },
+    {
+      "file": "fia_2026_vegas_racehistorychart.pdf",
+      "sha256": "541f1ade6ad81b6c015965a644d7d27d08554084fe9412afb818457e9d76676b"
+    },
+    {
+      "file": "fia_2026_vegas_raceprovisionalclassification.pdf",
+      "sha256": "e49d3ea3320cf977e2c960ffd08f0d3fde17de8ceef0ccd21e692cf1bbdce84d"
+    }
+  ],
+  "lap_count": 50,
+  "verified_analysis_history_laps": 49,
+  "notes": [
+    "The Race Lap Analysis page 7 prints a clock time on lap 1. It is excluded from duration extraction.",
+    "Lap 1 duration comes from car 81 on Race History Chart page 1.",
+    "All 49 durations on laps 2 through 50 match between both official documents to the millisecond.",
+    "P in the Race Lap Analysis marks a pit entry. Only lap 19 has that marker for car 81.",
+    "These documents supply elapsed lap durations and pit markers. Tyre compounds, tyre ages, rainfall, detailed track state, and deleted-lap eligibility need separate sources before conditional forecast scoring.",
+    "Data recovered from official published timing after the race, rather than collected live.",
+    "The sum of all 50 recovered lap durations is 5261.153 s, matching the official provisional classification race duration for car 81 (1:27:41.153)."
+  ],
+  "laps": [
+    {
+      "lap_number": 1,
+      "lap_time": "1:48.963",
+      "lap_time_s": 108.963,
+      "history_chart_page": 1
+    },
+    {
+      "lap_number": 2,
+      "lap_time": "1:40.209",
+      "lap_time_s": 100.209,
+      "history_chart_page": 1,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 3,
+      "lap_time": "1:40.449",
+      "lap_time_s": 100.449,
+      "history_chart_page": 1,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 4,
+      "lap_time": "1:38.420",
+      "lap_time_s": 98.42,
+      "history_chart_page": 1,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 5,
+      "lap_time": "1:38.851",
+      "lap_time_s": 98.851,
+      "history_chart_page": 1,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 6,
+      "lap_time": "1:38.021",
+      "lap_time_s": 98.021,
+      "history_chart_page": 2,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 7,
+      "lap_time": "1:38.200",
+      "lap_time_s": 98.2,
+      "history_chart_page": 2,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 8,
+      "lap_time": "1:38.503",
+      "lap_time_s": 98.503,
+      "history_chart_page": 2,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 9,
+      "lap_time": "1:38.810",
+      "lap_time_s": 98.81,
+      "history_chart_page": 2,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 10,
+      "lap_time": "1:38.692",
+      "lap_time_s": 98.692,
+      "history_chart_page": 2,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 11,
+      "lap_time": "1:39.802",
+      "lap_time_s": 99.802,
+      "history_chart_page": 3,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 12,
+      "lap_time": "1:39.593",
+      "lap_time_s": 99.593,
+      "history_chart_page": 3,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 13,
+      "lap_time": "1:38.878",
+      "lap_time_s": 98.878,
+      "history_chart_page": 3,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 14,
+      "lap_time": "1:37.333",
+      "lap_time_s": 97.333,
+      "history_chart_page": 3,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 15,
+      "lap_time": "1:37.340",
+      "lap_time_s": 97.34,
+      "history_chart_page": 3,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 16,
+      "lap_time": "1:38.036",
+      "lap_time_s": 98.036,
+      "history_chart_page": 4,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 17,
+      "lap_time": "1:37.541",
+      "lap_time_s": 97.541,
+      "history_chart_page": 4,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 18,
+      "lap_time": "1:38.214",
+      "lap_time_s": 98.214,
+      "history_chart_page": 4,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 19,
+      "lap_time": "2:06.089",
+      "lap_time_s": 126.089,
+      "history_chart_page": 4,
+      "pit_entry_marked": true,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 20,
+      "lap_time": "2:39.961",
+      "lap_time_s": 159.961,
+      "history_chart_page": 4,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 21,
+      "lap_time": "2:39.589",
+      "lap_time_s": 159.589,
+      "history_chart_page": 5,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 22,
+      "lap_time": "2:31.751",
+      "lap_time_s": 151.751,
+      "history_chart_page": 5,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 23,
+      "lap_time": "2:35.809",
+      "lap_time_s": 155.809,
+      "history_chart_page": 5,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 24,
+      "lap_time": "2:29.494",
+      "lap_time_s": 149.494,
+      "history_chart_page": 5,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 25,
+      "lap_time": "2:20.771",
+      "lap_time_s": 140.771,
+      "history_chart_page": 5,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 26,
+      "lap_time": "1:40.747",
+      "lap_time_s": 100.747,
+      "history_chart_page": 6,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 27,
+      "lap_time": "1:37.733",
+      "lap_time_s": 97.733,
+      "history_chart_page": 6,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 28,
+      "lap_time": "1:37.917",
+      "lap_time_s": 97.917,
+      "history_chart_page": 6,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 29,
+      "lap_time": "1:37.416",
+      "lap_time_s": 97.416,
+      "history_chart_page": 6,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 30,
+      "lap_time": "1:36.896",
+      "lap_time_s": 96.896,
+      "history_chart_page": 6,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 31,
+      "lap_time": "1:37.604",
+      "lap_time_s": 97.604,
+      "history_chart_page": 7,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 32,
+      "lap_time": "1:37.330",
+      "lap_time_s": 97.33,
+      "history_chart_page": 7,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 33,
+      "lap_time": "1:37.517",
+      "lap_time_s": 97.517,
+      "history_chart_page": 7,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 34,
+      "lap_time": "1:37.037",
+      "lap_time_s": 97.037,
+      "history_chart_page": 7,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 35,
+      "lap_time": "1:37.662",
+      "lap_time_s": 97.662,
+      "history_chart_page": 7,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 36,
+      "lap_time": "1:37.374",
+      "lap_time_s": 97.374,
+      "history_chart_page": 8,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 37,
+      "lap_time": "1:37.139",
+      "lap_time_s": 97.139,
+      "history_chart_page": 8,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 38,
+      "lap_time": "1:38.867",
+      "lap_time_s": 98.867,
+      "history_chart_page": 8,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 39,
+      "lap_time": "1:36.643",
+      "lap_time_s": 96.643,
+      "history_chart_page": 8,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 40,
+      "lap_time": "1:36.413",
+      "lap_time_s": 96.413,
+      "history_chart_page": 8,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 41,
+      "lap_time": "1:37.054",
+      "lap_time_s": 97.054,
+      "history_chart_page": 9,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 42,
+      "lap_time": "1:37.313",
+      "lap_time_s": 97.313,
+      "history_chart_page": 9,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 43,
+      "lap_time": "1:37.007",
+      "lap_time_s": 97.007,
+      "history_chart_page": 9,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 44,
+      "lap_time": "1:36.334",
+      "lap_time_s": 96.334,
+      "history_chart_page": 9,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 45,
+      "lap_time": "1:36.510",
+      "lap_time_s": 96.51,
+      "history_chart_page": 9,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 46,
+      "lap_time": "1:36.581",
+      "lap_time_s": 96.581,
+      "history_chart_page": 10,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 47,
+      "lap_time": "1:36.531",
+      "lap_time_s": 96.531,
+      "history_chart_page": 10,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 48,
+      "lap_time": "1:36.391",
+      "lap_time_s": 96.391,
+      "history_chart_page": 10,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 49,
+      "lap_time": "1:36.829",
+      "lap_time_s": 96.829,
+      "history_chart_page": 10,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    },
+    {
+      "lap_number": 50,
+      "lap_time": "1:36.989",
+      "lap_time_s": 96.989,
+      "history_chart_page": 10,
+      "pit_entry_marked": false,
+      "lap_analysis_page": 7
+    }
+  ],
+  "classification_check": {
+    "position": 3,
+    "race_duration_s": 5261.153,
+    "race_duration": "1:27:41.153",
+    "total_extracted_lap_duration_s": 5261.153,
+    "matches_to_ms": true
+  },
+  "observed_strategy": {
+    "starting_compound": "SOFT",
+    "first_pit_entry_lap": 19,
+    "following_compound": "MEDIUM",
+    "verification": "Pirelli race report and visual check of its pit-stop chart, with FIA pit-entry marker on lap 19.",
+    "chart_sha256": "cf8dcc23d3fe9bfcace7e3830e45399617fff2740bddcdf327c26114f036363e"
+  },
+  "forecast_evaluation": {
+    "issued_file": "issued_20261118T000124975409Z.json",
+    "issued_sha256": "001b0802e16a47d02b372bbb6da1f82642308da07e5f3e13d495e202a573efd4",
+    "status": "unscored_starting_compound_mismatch",
+    "targets": [
+      {
+        "lap_number": 5,
+        "compound": "MEDIUM",
+        "tyre_age": 5.0,
+        "actual_s": 98.851,
+        "mean_s": 98.8930909090909,
+        "QR_s": 99.92177390195366,
+        "eligible": false,
+        "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+        "outside_training_range": false,
+        "observed_compound": "SOFT"
+      },
+      {
+        "lap_number": 6,
+        "compound": "MEDIUM",
+        "tyre_age": 6.0,
+        "actual_s": 98.021,
+        "mean_s": 98.8930909090909,
+        "QR_s": 99.8760826156473,
+        "eligible": false,
+        "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+        "outside_training_range": false,
+        "observed_compound": "SOFT"
+      },
+      {
+        "lap_number": 7,
+        "compound": "MEDIUM",
+        "tyre_age": 7.0,
+        "actual_s": 98.2,
+        "mean_s": 98.8930909090909,
+        "QR_s": 99.83039132934097,
+        "eligible": false,
+        "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+        "outside_training_range": false,
+        "observed_compound": "SOFT"
+      },
+      {
+        "lap_number": 5,
+        "compound": "HARD",
+        "tyre_age": 5.0,
+        "actual_s": 98.851,
+        "mean_s": 98.24421874999999,
+        "QR_s": 99.95635854668228,
+        "eligible": false,
+        "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+        "outside_training_range": true,
+        "observed_compound": "SOFT"
+      },
+      {
+        "lap_number": 6,
+        "compound": "HARD",
+        "tyre_age": 6.0,
+        "actual_s": 98.021,
+        "mean_s": 98.24421874999999,
+        "QR_s": 99.91066726037593,
+        "eligible": false,
+        "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+        "outside_training_range": true,
+        "observed_compound": "SOFT"
+      },
+      {
+        "lap_number": 7,
+        "compound": "HARD",
+        "tyre_age": 7.0,
+        "actual_s": 98.2,
+        "mean_s": 98.24421874999999,
+        "QR_s": 99.8649759740696,
+        "eligible": false,
+        "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+        "outside_training_range": false,
+        "observed_compound": "SOFT"
+      }
+    ],
+    "metrics": {
+      "mean": {
+        "n": 0,
+        "mae_s": null,
+        "rmse_s": null,
+        "bias_s": null
+      },
+      "QR": {
+        "n": 0,
+        "mae_s": null,
+        "rmse_s": null,
+        "bias_s": null
+      }
+    },
+    "notes": [
+      "The six scenario rows refer to the same three numbered laps under two alternative starting compounds.",
+      "All actual target durations were recovered. No target meets the saved starting-compound condition.",
+      "MAE, RMSE, and bias remain undefined for this primary comparison because n=0.",
+      "A numerical gap from a medium or hard scenario does not isolate the contribution of track conditions.",
+      "The available evidence does not establish an improvement of at least 0.8 seconds caused by better track conditions.",
+      "Detailed lap-level weather and track flags were not downloaded. The compound mismatch already rules out every saved target."
+    ]
+  }
+}

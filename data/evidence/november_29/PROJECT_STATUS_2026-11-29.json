@@ -1,0 +1,20 @@
+{
+  "saved_utc": "2026-11-29T17:54:50.807525+00:00",
+  "continuous_monitoring": "stopped_at_user_request",
+  "raw_capture": "saved;56 supplied durations,laps2\u201357",
+  "notebook_cells": 38,
+  "race_evaluation_pdf_pages": 7,
+  "frozen_predictions": "preserved unchanged",
+  "official_evidence": "FIA Doc46 PROVISIONAL,PiastriP3,57laps,15points",
+  "formal_eligible_lap_scores": null,
+  "formal_final_rank_scores": null,
+  "provisional_diagnostics": "saved separately;not a final eligible/official score",
+  "abu_data": "174 FIA lap durations recovered;all training eligibilityunknown;no new forecast issued",
+  "pending": [
+    "Final/amended race classification and formal order score",
+    "Official lap analysis/opening-lap duration recovery",
+    "Final eligible-lap audit and primary/M0 metrics",
+    "Abu Dhabi tyre/flag/weather metadata before declaring training rows eligible"
+  ],
+  "resume_notes": "STOP and STOP_RACE_ANALYSIS controls remain in the Qatar working capture folder; no automatic continuation is scheduled. Saved sources/diagnostics allow a later update."
+}

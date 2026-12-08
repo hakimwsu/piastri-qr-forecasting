@@ -1,0 +1,779 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-08T14:45:08.314233+00:00",
+  "event": "2026 Qatar Grand Prix",
+  "status": "closed_with_final_classification_and_explicit_unscorable_lap_experiment",
+  "classification_status": "official_final_FIA_Doc50",
+  "final_classification": [
+    {
+      "acronym": "ANT",
+      "driver_number": 12,
+      "driver_name": "Kimi ANTONELLI",
+      "entrant": "Mercedes-AMG PETRONAS F1 Team",
+      "classified": true,
+      "position": 1,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:23:58.209",
+      "source_page": 2,
+      "published_row": "1   12 Kimi ANTONELLI                        Mercedes-AMG PETRONAS F1 Team        57     1:23:58.209                      220.514   1:25.407   37   25"
+    },
+    {
+      "acronym": "RUS",
+      "driver_number": 63,
+      "driver_name": "George RUSSELL",
+      "entrant": "Mercedes-AMG PETRONAS F1 Team",
+      "classified": true,
+      "position": 2,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:29.685",
+      "source_page": 2,
+      "published_row": "2   63 George RUSSELL                        Mercedes-AMG PETRONAS F1 Team        57     1:24:29.685   31.476    31.476   219.145   1:26.444   37   18"
+    },
+    {
+      "acronym": "PIA",
+      "driver_number": 81,
+      "driver_name": "Oscar PIASTRI",
+      "entrant": "McLaren Mastercard F1 Team",
+      "classified": true,
+      "position": 3,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:31.226",
+      "source_page": 2,
+      "published_row": "3   81 Oscar PIASTRI                         McLaren Mastercard F1 Team           57     1:24:31.226   33.017     1.541   219.079   1:26.533   35   15"
+    },
+    {
+      "acronym": "VER",
+      "driver_number": 3,
+      "driver_name": "Max VERSTAPPEN",
+      "entrant": "Oracle Red Bull Racing",
+      "classified": true,
+      "position": 4,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:32.463",
+      "source_page": 2,
+      "published_row": "4    3 Max VERSTAPPEN                        Oracle Red Bull Racing               57     1:24:32.463   34.254     1.237   219.025   1:26.142   57   12"
+    },
+    {
+      "acronym": "NOR",
+      "driver_number": 1,
+      "driver_name": "Lando NORRIS",
+      "entrant": "McLaren Mastercard F1 Team",
+      "classified": true,
+      "position": 5,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:37.340",
+      "source_page": 2,
+      "published_row": "5    1 Lando NORRIS                          McLaren Mastercard F1 Team           57     1:24:37.340   39.131     4.877   218.815   1:26.171   41   10"
+    },
+    {
+      "acronym": "HAM",
+      "driver_number": 44,
+      "driver_name": "Lewis HAMILTON",
+      "entrant": "Scuderia Ferrari HP",
+      "classified": true,
+      "position": 6,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:55.727",
+      "source_page": 2,
+      "published_row": "6   44 Lewis HAMILTON                        Scuderia Ferrari HP                  57     1:24:55.727   57.518    18.387   218.025   1:26.693   42   8"
+    },
+    {
+      "acronym": "LEC",
+      "driver_number": 16,
+      "driver_name": "Charles LECLERC",
+      "entrant": "Scuderia Ferrari HP",
+      "classified": true,
+      "position": 7,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:56.210",
+      "source_page": 2,
+      "published_row": "7   16 Charles LECLERC                       Scuderia Ferrari HP                  57     1:24:56.210   58.001     0.483   218.005   1:26.471   52   6"
+    },
+    {
+      "acronym": "HAD",
+      "driver_number": 6,
+      "driver_name": "Isack HADJAR",
+      "entrant": "Oracle Red Bull Racing",
+      "classified": true,
+      "position": 8,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 57,
+      "published_elapsed_time": "1:24:57.532",
+      "source_page": 2,
+      "published_row": "8    6 Isack HADJAR                          Oracle Red Bull Racing               57     1:24:57.532   59.323     1.322   217.948   1:26.406   53   4"
+    },
+    {
+      "acronym": "LAW",
+      "driver_number": 30,
+      "driver_name": "Liam LAWSON",
+      "entrant": "Visa Cash App Racing Bulls F1 Team",
+      "classified": true,
+      "position": 9,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:24:20.688",
+      "source_page": 2,
+      "published_row": "9   30 Liam LAWSON                           Visa Cash App Racing Bulls F1 Team   56     1:24:20.688    1 LAP     1 LAP   215.680   1:27.296   56   2"
+    },
+    {
+      "acronym": "BOR",
+      "driver_number": 5,
+      "driver_name": "Gabriel BORTOLETO",
+      "entrant": "Audi Revolut F1 Team",
+      "classified": true,
+      "position": 10,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:24:25.224",
+      "source_page": 2,
+      "published_row": "10     5 Gabriel BORTOLETO                     Audi Revolut F1 Team                 56     1:24:25.224    1 LAP     4.536   215.487   1:27.928   49   1"
+    },
+    {
+      "acronym": "BEA",
+      "driver_number": 87,
+      "driver_name": "Oliver BEARMAN",
+      "entrant": "TGR Haas F1 Team",
+      "classified": true,
+      "position": 11,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:24:27.619",
+      "source_page": 2,
+      "published_row": "11    87 Oliver BEARMAN                        TGR Haas F1 Team                     56     1:24:27.619    1 LAP     2.395   215.385   1:27.744   33"
+    },
+    {
+      "acronym": "HUL",
+      "driver_number": 27,
+      "driver_name": "Nico HULKENBERG",
+      "entrant": "Audi Revolut F1 Team",
+      "classified": true,
+      "position": 12,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:24:34.820",
+      "source_page": 2,
+      "published_row": "12    27 Nico HULKENBERG                       Audi Revolut F1 Team                 56     1:24:34.820    1 LAP     7.201   215.079   1:27.533   39"
+    },
+    {
+      "acronym": "COL",
+      "driver_number": 43,
+      "driver_name": "Franco COLAPINTO",
+      "entrant": "BWT Alpine F1 Team",
+      "classified": true,
+      "position": 13,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:24:43.337",
+      "source_page": 2,
+      "published_row": "13    43 Franco COLAPINTO                      BWT Alpine F1 Team                   56     1:24:43.337    1 LAP     8.517   214.719   1:26.722   48"
+    },
+    {
+      "acronym": "GAS",
+      "driver_number": 10,
+      "driver_name": "Pierre GASLY",
+      "entrant": "BWT Alpine F1 Team",
+      "classified": true,
+      "position": 14,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:24:44.212",
+      "source_page": 2,
+      "published_row": "14    10 Pierre GASLY                          BWT Alpine F1 Team                   56     1:24:44.212    1 LAP     0.875   214.682   1:27.292   43"
+    },
+    {
+      "acronym": "SAI",
+      "driver_number": 55,
+      "driver_name": "Carlos SAINZ",
+      "entrant": "Atlassian Williams F1 Team",
+      "classified": true,
+      "position": 15,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:25:16.502",
+      "source_page": 2,
+      "published_row": "15    55 Carlos SAINZ                          Atlassian Williams F1 Team           56     1:25:16.502    1 LAP    32.290   213.327   1:28.539   56"
+    },
+    {
+      "acronym": "CAM",
+      "driver_number": 51,
+      "driver_name": "Rafael CAMARA",
+      "entrant": "TGR Haas F1 Team",
+      "classified": true,
+      "position": 16,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 56,
+      "published_elapsed_time": "1:25:33.871",
+      "source_page": 2,
+      "published_row": "16    51 Rafael CAMARA                         TGR Haas F1 Team                     56     1:25:33.871    1 LAP    17.369   212.605   1:27.596   39"
+    },
+    {
+      "acronym": "ALB",
+      "driver_number": 23,
+      "driver_name": "Alexander ALBON",
+      "entrant": "Atlassian Williams F1 Team",
+      "classified": true,
+      "position": 17,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 55,
+      "published_elapsed_time": "1:24:15.053",
+      "source_page": 2,
+      "published_row": "17    23 Alexander ALBON                       Atlassian Williams F1 Team           55     1:24:15.053   2 LAPS     1 LAP   212.061   1:28.498   40"
+    },
+    {
+      "acronym": "PER",
+      "driver_number": 11,
+      "driver_name": "Sergio PEREZ",
+      "entrant": "Cadillac Formula 1 Team",
+      "classified": true,
+      "position": 18,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 55,
+      "published_elapsed_time": "1:25:08.070",
+      "source_page": 2,
+      "published_row": "18    11 Sergio PEREZ                          Cadillac Formula 1 Team              55     1:25:08.070   2 LAPS    53.017   209.860   1:28.557   47"
+    },
+    {
+      "acronym": "BOT",
+      "driver_number": 77,
+      "driver_name": "Valtteri BOTTAS",
+      "entrant": "Cadillac Formula 1 Team",
+      "classified": true,
+      "position": 19,
+      "status": "CLASSIFIED",
+      "published_retirement_status": null,
+      "laps": 54,
+      "published_elapsed_time": "1:24:14.530",
+      "source_page": 2,
+      "published_row": "19    77 Valtteri BOTTAS                       Cadillac Formula 1 Team              54     1:24:14.530   3 LAPS     1 LAP   208.223   1:30.563   12"
+    },
+    {
+      "acronym": "ALO",
+      "driver_number": 14,
+      "driver_name": "Fernando ALONSO",
+      "entrant": "Aston Martin Aramco F1 Team",
+      "classified": false,
+      "position": null,
+      "status": "NOT CLASSIFIED",
+      "published_retirement_status": "DNF",
+      "laps": 34,
+      "published_elapsed_time": "52:10.516",
+      "source_page": 2,
+      "published_row": "14 Fernando ALONSO                       Aston Martin Aramco F1 Team          34       52:10.516     DNF              211.564   1:29.309   20"
+    },
+    {
+      "acronym": "STR",
+      "driver_number": 18,
+      "driver_name": "Lance STROLL",
+      "entrant": "Aston Martin Aramco F1 Team",
+      "classified": false,
+      "position": null,
+      "status": "NOT CLASSIFIED",
+      "published_retirement_status": "DNF",
+      "laps": 25,
+      "published_elapsed_time": "40:46.454",
+      "source_page": 2,
+      "published_row": "18 Lance STROLL                          Aston Martin Aramco F1 Team          25       40:46.454     DNF              198.953   1:30.214   12"
+    },
+    {
+      "acronym": "LIN",
+      "driver_number": 41,
+      "driver_name": "Arvid LINDBLAD",
+      "entrant": "Visa Cash App Racing Bulls F1 Team",
+      "classified": false,
+      "position": null,
+      "status": "NOT CLASSIFIED",
+      "published_retirement_status": "DNF",
+      "laps": 12,
+      "published_elapsed_time": "18:47.749",
+      "source_page": 2,
+      "published_row": "41 Arvid LINDBLAD                        Visa Cash App Racing Bulls F1 Team   12       18:47.749     DNF              206.714   1:30.561    6"
+    }
+  ],
+  "official_source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf",
+  "official_source_sha256": "b352e624a8d164b6adb33677a6160e0836c38b9718808633908403388da81168",
+  "Piastri_position": 3,
+  "Norris_position": 5,
+  "McLaren_race_points": 25,
+  "human_exact_order": {
+    "exact_position_hits": {
+      "hits": 0,
+      "denominator": 10
+    },
+    "top_ten_membership_hits": {
+      "hits": 8,
+      "denominator": 10
+    },
+    "driver_results": [
+      {
+        "predicted_position": 1,
+        "driver": "Lewis Hamilton",
+        "acronym": "HAM",
+        "actual_classified_position": 6,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 2,
+        "driver": "Isack Hadjar",
+        "acronym": "HAD",
+        "actual_classified_position": 8,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 3,
+        "driver": "Max Verstappen",
+        "acronym": "VER",
+        "actual_classified_position": 4,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 4,
+        "driver": "Lando Norris",
+        "acronym": "NOR",
+        "actual_classified_position": 5,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 5,
+        "driver": "George Russell",
+        "acronym": "RUS",
+        "actual_classified_position": 2,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 6,
+        "driver": "Kimi Antonelli",
+        "acronym": "ANT",
+        "actual_classified_position": 1,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 7,
+        "driver": "Oscar Piastri",
+        "acronym": "PIA",
+        "actual_classified_position": 3,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 8,
+        "driver": "Charles Leclerc",
+        "acronym": "LEC",
+        "actual_classified_position": 7,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": true
+      },
+      {
+        "predicted_position": 9,
+        "driver": "Pierre Gasly",
+        "acronym": "GAS",
+        "actual_classified_position": 14,
+        "official_status": "CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": false
+      },
+      {
+        "predicted_position": 10,
+        "driver": "Arvid Lindblad",
+        "acronym": "LIN",
+        "actual_classified_position": null,
+        "official_status": "NOT CLASSIFIED",
+        "exact_position_hit": false,
+        "top_ten_membership_hit": false
+      }
+    ]
+  },
+  "human_historical_predicates": {
+    "status": "scored_historical_superseded_version_not_headline",
+    "source_forecast": "math420_qatar_runs/user_race_predictions_20261129T145827977628Z.json",
+    "source_forecast_sha256": "10abff72fb1ee605b69aae5e4b2501580d9c7d0dba7aff4b039ae9be1bad3e3d",
+    "issued_at_utc": "2026-11-29T14:58:27.977628+00:00",
+    "version_rule": "Preserved historical qualitative version; latest 15:04:33 exact order is the headline. No best-version selection.",
+    "Hamilton_podium": {
+      "actual_position": 6,
+      "hit": false
+    },
+    "Piastri_top_ten": {
+      "actual_position": 3,
+      "hit": true
+    },
+    "Norris_primary_podium": {
+      "actual_position": 5,
+      "hit": false
+    },
+    "ordered_fallback_chain": {
+      "activated_fallback": "ANT",
+      "Antonelli_position": 1,
+      "hit": true,
+      "Leclerc_fallback_activated": false,
+      "interpretation": "Norris primary failed; Antonelli first fallback succeeded. One broad chain, not independent successful picks."
+    }
+  },
+  "lap_experiment": {
+    "status": "closed_unverified_unscorable_required_boundary_and_archive_metadata",
+    "closure_date": "2026-12-08",
+    "fixed_targets": [
+      5,
+      6,
+      7
+    ],
+    "formal_accepted_n": null,
+    "formal_metrics": null,
+    "secondary_M0_formal_metrics": null,
+    "reason": "Official durations and deletion evidence were recovered, but the original required independent whole-lap UTC boundary reconciliation and explicitly complete post-session metadata archive were not. Unknown eligibility is not a zero accepted-lap count. The experiment is closed as unverified/unscorable, with no relaxed criteria or substituted targets.",
+    "recovered_evidence": [
+      "FIA Race Lap Analysis page 7 independently confirms all three target durations; OpenF1 agrees to 0.001 s and sector sums agree.",
+      "FIA Doc 47 lists Piastri's 1:28.954 deletion; FIA final Race Control Messages identifies it as lap 25, not laps 5–7. No target deletion appears in those final documents.",
+      "Public OpenF1 identifies the 2026 Qatar Race/session 11428 and a MEDIUM stint 1 with starting age 0 covering laps 1–11; source pit records locate stops after laps 11 and 33.",
+      "Original captured audit found green/no-control-overlap/no-reported-rain/nonpit/slick states on reconstructed target intervals; those intervals remain provisional."
+    ],
+    "unrecovered_required_evidence": [
+      "No independent complete post-session archive supplies the required verified precise UTC start/end boundaries and source generated/measurement metadata for all targets.",
+      "OpenF1 explicitly documents lap date_start as approximate. Consecutive start intervals disagree with measured durations beyond the original 0.003 s absolute boundary tolerance; adding duration to approximate start would manufacture a confirming interval.",
+      "The original final-audit gate requires explicit completeness of laps, sectors, pit, track, weather, tyres, race_control, plus source-matched whole-lap pit continuity and independent anchor checks. No qualifying final archive exists in the local postrace cache.",
+      "Bounded unauthenticated requests to the verified F1 static SessionInfo/TimingData paths returned 401; the standard FastF1 mirror SessionInfo path returned 404. No authentication renewal, token use or access-control workarounds were attempted."
+    ],
+    "original_audit": "outputs\\MATH420_QR_Project\\math420_qatar_race_verification\\audit_20261129T173635616681Z.json",
+    "original_audit_sha256": "4aaea2cc8c9ce8cbcd5611ebaddcda52739811fc601a68addfb27a7bd4aa1cb5",
+    "original_frozen_issue": "outputs\\MATH420_QR_Project\\math420_qatar_runs\\issued_20261127T044213147762Z.json",
+    "original_frozen_issue_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+    "original_secondary_selection": "work\\MATH420_Qatar_2026\\race_secondary_selection.json",
+    "original_secondary_selection_sha256": "d44c63b4ede6cb1381162e96c9460d1bbe7baa7e297745bfd0c1af60f64a3fc0",
+    "secondary_selection_chronology": "Selected after witnessed start but before the first received positive measured duration and conservative guard; retain original selection provenance. Hashes do not independently authenticate the clock.",
+    "targets": [
+      {
+        "lap_number": 5,
+        "actual_s": 88.743,
+        "official_duration_source": "FIA_Race_Lap_Analysis.pdf page7, third driver block",
+        "openf1_duration_agrees": true,
+        "source_sectors_agree": true,
+        "formal_eligible": null,
+        "formal_status": "closed_unverified_unscorable",
+        "primary_QR_s": 87.59248620587078,
+        "primary_mean_s": 85.6747777777778,
+        "secondary_M0_QR_s": 87.68357630623832,
+        "secondary_M0_mean_s": 86.38130232558137,
+        "openf1_approximate_start": "2026-11-29T16:09:30.941000+00:00",
+        "next_openf1_approximate_start": "2026-11-29T16:10:59.640000+00:00",
+        "consecutive_approximate_start_interval_s": 88.699,
+        "interval_minus_measured_duration_s": -0.04399999999999693,
+        "required_boundary_tolerance_s": 0.003,
+        "whole_lap_boundary_verified": false
+      },
+      {
+        "lap_number": 6,
+        "actual_s": 88.741,
+        "official_duration_source": "FIA_Race_Lap_Analysis.pdf page7, third driver block",
+        "openf1_duration_agrees": true,
+        "source_sectors_agree": true,
+        "formal_eligible": null,
+        "formal_status": "closed_unverified_unscorable",
+        "primary_QR_s": 87.51863802068138,
+        "primary_mean_s": 85.6747777777778,
+        "secondary_M0_QR_s": 87.58944093287872,
+        "secondary_M0_mean_s": 86.38130232558137,
+        "openf1_approximate_start": "2026-11-29T16:10:59.640000+00:00",
+        "next_openf1_approximate_start": "2026-11-29T16:12:28.410000+00:00",
+        "consecutive_approximate_start_interval_s": 88.77,
+        "interval_minus_measured_duration_s": 0.028999999999996362,
+        "required_boundary_tolerance_s": 0.003,
+        "whole_lap_boundary_verified": false
+      },
+      {
+        "lap_number": 7,
+        "actual_s": 88.673,
+        "official_duration_source": "FIA_Race_Lap_Analysis.pdf page7, third driver block",
+        "openf1_duration_agrees": true,
+        "source_sectors_agree": true,
+        "formal_eligible": null,
+        "formal_status": "closed_unverified_unscorable",
+        "primary_QR_s": 87.44478983549197,
+        "primary_mean_s": 85.6747777777778,
+        "secondary_M0_QR_s": 87.49530555951912,
+        "secondary_M0_mean_s": 86.38130232558137,
+        "openf1_approximate_start": "2026-11-29T16:12:28.410000+00:00",
+        "next_openf1_approximate_start": "2026-11-29T16:13:56.981000+00:00",
+        "consecutive_approximate_start_interval_s": 88.571,
+        "interval_minus_measured_duration_s": -0.10200000000000387,
+        "required_boundary_tolerance_s": 0.003,
+        "whole_lap_boundary_verified": false
+      }
+    ],
+    "descriptive_observed_differences": [
+      {
+        "comparison": "primary",
+        "method": "QR",
+        "observed_n": 3,
+        "mean_absolute_observed_difference_s": 1.2003619793186193,
+        "root_mean_square_observed_difference_s": 1.200881760369738,
+        "mean_signed_observed_difference_s": -1.2003619793186193,
+        "formal_accepted_n": null,
+        "label": "Descriptive fixed-target differences; not formal eligible-lap MAE/RMSE."
+      },
+      {
+        "comparison": "primary",
+        "method": "mean",
+        "observed_n": 3,
+        "mean_absolute_observed_difference_s": 3.0442222222221935,
+        "root_mean_square_observed_difference_s": 3.044396098561765,
+        "mean_signed_observed_difference_s": -3.0442222222221935,
+        "formal_accepted_n": null,
+        "label": "Descriptive fixed-target differences; not formal eligible-lap MAE/RMSE."
+      },
+      {
+        "comparison": "secondary_M0",
+        "method": "QR",
+        "observed_n": 3,
+        "mean_absolute_observed_difference_s": 1.1295590671212778,
+        "root_mean_square_observed_difference_s": 1.130697578652582,
+        "mean_signed_observed_difference_s": -1.1295590671212778,
+        "formal_accepted_n": null,
+        "label": "Descriptive fixed-target differences; not formal eligible-lap MAE/RMSE."
+      },
+      {
+        "comparison": "secondary_M0",
+        "method": "mean",
+        "observed_n": 3,
+        "mean_absolute_observed_difference_s": 2.3376976744186257,
+        "root_mean_square_observed_difference_s": 2.337924097067507,
+        "mean_signed_observed_difference_s": -2.3376976744186257,
+        "formal_accepted_n": null,
+        "label": "Descriptive fixed-target differences; not formal eligible-lap MAE/RMSE."
+      }
+    ],
+    "new_model_fitted": false,
+    "criteria_relaxed": false,
+    "forecasts_changed": false,
+    "no_target_substitution": true,
+    "no_outcome_or_error_filter": true,
+    "authentication_or_live_collection_used": false
+  },
+  "primary_sources": [
+    {
+      "file": "FIA_Doc50_Final_Race_Classification.pdf",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf",
+      "retrieved_utc": "2026-12-08T14:39:44.755314+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 569887,
+      "sha256": "b352e624a8d164b6adb33677a6160e0836c38b9718808633908403388da81168"
+    },
+    {
+      "file": "FIA_Doc47_Race_Deleted_Lap_Times.pdf",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf",
+      "retrieved_utc": "2026-12-08T14:39:44.616352+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 421460,
+      "sha256": "4a33a95da7bfbfe194be08a6090a1b720c30b00c906755972429723ddda5a384"
+    },
+    {
+      "file": "fia_event_documents.html",
+      "url": "https://www.fia.com/documents/event/Qatar%20Grand%20Prix",
+      "retrieved_utc": "2026-12-08T14:39:43.907249+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 133583,
+      "sha256": "969172fee3cef38955d007ad852f0aba169734db698f99ff78f5306c6cbf3e4a"
+    },
+    {
+      "file": "fia_event_timing.html",
+      "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/qatar-grand-prix/eventtiming-information",
+      "retrieved_utc": "2026-12-08T14:39:43.439695+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 88532,
+      "sha256": "d3b77879eddceaa7a1cdee23292fb1696033e7027f412380a304690cfb29b588"
+    },
+    {
+      "file": "FIA_Race_Lap_Analysis.pdf",
+      "url": "https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_racelapanalysis_v01.pdf",
+      "retrieved_utc": "2026-12-08T14:41:01.629294+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 406154,
+      "sha256": "e132ab3b89210afb2c2f865bac671f593bc6930f1e541d59146ceeb9484d7639"
+    },
+    {
+      "file": "FIA_Race_History_Chart.pdf",
+      "url": "https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_racehistorychart_v01.pdf",
+      "retrieved_utc": "2026-12-08T14:41:01.515173+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 411555,
+      "sha256": "2cde1339a4079047b11071bf2b0026b171d6107967280baf804157aeb452c1d9"
+    },
+    {
+      "file": "FIA_Race_Control_Messages.pdf",
+      "url": "https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_raceracecontrolmessages_v01.pdf",
+      "retrieved_utc": "2026-12-08T14:41:01.421723+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 344444,
+      "sha256": "a455b08d79a4df39d045c6c68c6f8ab2b91a45d128b4839fcd805ab658c906c6"
+    },
+    {
+      "file": "openf1_race_control.json",
+      "url": "https://api.openf1.org/v1/race_control?session_key=11428",
+      "retrieved_utc": "2026-12-08T14:41:01.720514+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 34197,
+      "sha256": "20245e2f9cf01391f176d04df86caa71dba8565b0d005a7b74025f5375cbb659"
+    },
+    {
+      "file": "openf1_weather.json",
+      "url": "https://api.openf1.org/v1/weather?session_key=11428",
+      "retrieved_utc": "2026-12-08T14:41:01.720835+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 31095,
+      "sha256": "48885862cdde934e7be8ea99d46f08c0017cc2a070e2a703d9371ff59b6342c8"
+    },
+    {
+      "file": "openf1_pit.json",
+      "url": "https://api.openf1.org/v1/pit?session_key=11428&driver_number=81",
+      "retrieved_utc": "2026-12-08T14:41:01.713169+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 367,
+      "sha256": "7b0313d9134c32a4a4d38db635f1c934ecf49efc7b973c110406313e1f1e8ebc"
+    },
+    {
+      "file": "openf1_documentation.html",
+      "url": "https://openf1.org/docs/",
+      "retrieved_utc": "2026-12-08T14:41:01.514792+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 176776,
+      "sha256": "42663b662f3d359ef22911dd158063f9bba38ebdcf904d6aa02e2ace8420abdb"
+    },
+    {
+      "file": "openf1_laps.json",
+      "url": "https://api.openf1.org/v1/laps?session_key=11428&driver_number=81",
+      "retrieved_utc": "2026-12-08T14:40:11.961390+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 27957,
+      "sha256": "515bc167629181f5aba34d2a687e4806963df19a0227600787d25d243b90d180",
+      "rows": 57
+    },
+    {
+      "file": "openf1_stints.json",
+      "url": "https://api.openf1.org/v1/stints?session_key=11428&driver_number=81",
+      "retrieved_utc": "2026-12-08T14:40:11.938559+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 439,
+      "sha256": "703dc671eb6c11968bfa18d502266fdc54291dbfa3154e454dc7a99d3525fabc",
+      "rows": 3
+    },
+    {
+      "file": "openf1_sessions.json",
+      "url": "https://api.openf1.org/v1/sessions?session_key=11428",
+      "retrieved_utc": "2026-12-08T14:40:11.936065+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 353,
+      "sha256": "81b28cbaf83e43b689ee635ae46101773ff4b69477b55ac97ce71ec1f8c1619b",
+      "rows": 1
+    }
+  ],
+  "evidence_directory": "data/qatar",
+  "frozen_input_manifest": [
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\math420_qatar_runs\\issued_20261127T044213147762Z.json",
+      "snapshot": "frozen_inputs\\issued_20261127T044213147762Z.json",
+      "sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91"
+    },
+    {
+      "original_path": "work\\MATH420_Qatar_2026\\race_secondary_selection.json",
+      "snapshot": "frozen_inputs\\race_secondary_selection.json",
+      "sha256": "d44c63b4ede6cb1381162e96c9460d1bbe7baa7e297745bfd0c1af60f64a3fc0"
+    },
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\math420_qatar_race_verification\\audit_20261129T173635616681Z.json",
+      "snapshot": "frozen_inputs\\audit_20261129T173635616681Z.json",
+      "sha256": "4aaea2cc8c9ce8cbcd5611ebaddcda52739811fc601a68addfb27a7bd4aa1cb5"
+    },
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\math420_qatar_runs\\user_race_order_20261129T150433109718Z.json",
+      "snapshot": "frozen_inputs\\user_race_order_20261129T150433109718Z.json",
+      "sha256": "a18b8412ba03ff212926ef92915e7e29793a28c74d1424761273153746687c62"
+    },
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\math420_qatar_runs\\user_race_predictions_20261129T145827977628Z.json",
+      "snapshot": "frozen_inputs\\user_race_predictions_20261129T145827977628Z.json",
+      "sha256": "10abff72fb1ee605b69aae5e4b2501580d9c7d0dba7aff4b039ae9be1bad3e3d"
+    },
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\math420_qatar_runs\\race_student_prediction_index.json",
+      "snapshot": "frozen_inputs\\race_student_prediction_index.json",
+      "sha256": "cf7669d7cfd3d0fbbddd7dfaa1474b95cdd012c3e46f6a7f1905709cfe7eb187"
+    },
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\math420_qatar_race_verification\\download_failure_handoff_20261129T173804244596Z.json",
+      "snapshot": "frozen_inputs\\download_failure_handoff_20261129T173804244596Z.json",
+      "sha256": "d36798991905fd4f319d2945577b5d7f87beb200e8d587025024c8fdabef39fa"
+    },
+    {
+      "original_path": "work\\math420_qatar_lap_audit.py",
+      "snapshot": "frozen_inputs\\math420_qatar_lap_audit.py",
+      "sha256": "c27f22ccaf6ee4c957de8268cf5bd10897fedd90053478e5d673fc5ab6062d9d"
+    },
+    {
+      "original_path": "work\\math420_qatar_secondary_audit.py",
+      "snapshot": "frozen_inputs\\math420_qatar_secondary_audit.py",
+      "sha256": "f1ec8812de194c7a3a41ab2066c603662cd2ddf8a2d1c223569da5a16da64790"
+    },
+    {
+      "original_path": "work\\math420_qatar_final_archive.py",
+      "snapshot": "frozen_inputs\\math420_qatar_final_archive.py",
+      "sha256": "f3a4538cb892c0c9838d2d8f0b0fa01bc98e0a411ae5d0b55d8d1014f4887885"
+    },
+    {
+      "original_path": "outputs\\MATH420_QR_Project\\MATH420_Qatar_Race_Order_Scorer.py",
+      "snapshot": "frozen_inputs\\MATH420_Qatar_Race_Order_Scorer.py",
+      "sha256": "91f6d925c2d2e41e087a6a240cbda5d0dfc2cf73851c7d224623cfcd7f2c9678"
+    }
+  ],
+  "summary_for_report": "Qatar's final FIA classification gives Piastri third and Norris fifth. The latest human ordered top ten scores 0/10 exact positions and 8/10 top-ten membership. Official timing confirms the fixed target durations, but required precise boundary/archive reconciliation remains unavailable; therefore the lap experiment is closed unverified/unscorable and formal scores remain null. The three-target QR–mean differences are descriptive only."
+}

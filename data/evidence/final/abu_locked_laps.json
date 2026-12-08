@@ -1,0 +1,107 @@
+{
+  "issued_utc": "2026-12-06T03:20:09.104371+00:00",
+  "race_start_utc": "2026-12-06T13:00:00+00:00",
+  "status": "locked_conditional_historical_transfer_forecast",
+  "driver": "PIA",
+  "driver_number": 81,
+  "target": "Race laps5,6,7 conditional on fresh-start MEDIUM or HARD, unchanged stint and green/nonpit/nondeleted/accurate laps",
+  "scenarios": [
+    {
+      "compound": "MEDIUM",
+      "condition": "Starts on a fresh set and remains on it through lap7",
+      "predictions": [
+        {
+          "LapNumber": 5,
+          "TyreLife": 5,
+          "Compound": "MEDIUM",
+          "forecast_seconds": 90.28272214646421,
+          "display_seconds": 90.3
+        },
+        {
+          "LapNumber": 6,
+          "TyreLife": 6,
+          "Compound": "MEDIUM",
+          "forecast_seconds": 90.25818664009994,
+          "display_seconds": 90.3
+        },
+        {
+          "LapNumber": 7,
+          "TyreLife": 7,
+          "Compound": "MEDIUM",
+          "forecast_seconds": 90.23365113373566,
+          "display_seconds": 90.2
+        }
+      ]
+    },
+    {
+      "compound": "HARD",
+      "condition": "Starts on a fresh set and remains on it through lap7",
+      "predictions": [
+        {
+          "LapNumber": 5,
+          "TyreLife": 5,
+          "Compound": "HARD",
+          "forecast_seconds": 90.26519240372367,
+          "display_seconds": 90.3
+        },
+        {
+          "LapNumber": 6,
+          "TyreLife": 6,
+          "Compound": "HARD",
+          "forecast_seconds": 90.24065689735939,
+          "display_seconds": 90.2
+        },
+        {
+          "LapNumber": 7,
+          "TyreLife": 7,
+          "Compound": "HARD",
+          "forecast_seconds": 90.21612139099511,
+          "display_seconds": 90.2
+        }
+      ]
+    }
+  ],
+  "model": {
+    "coefficients": [
+      90.16004461464286,
+      -0.5171975664068855,
+      0.2718425027641865,
+      -0.017529742740542763
+    ],
+    "features": [
+      "constant",
+      "(race_lap-10)/10",
+      "(tyre_age-10)/10",
+      "HARD_indicator"
+    ],
+    "n": 151,
+    "rank": 4,
+    "condition_number": 10.955485182084535,
+    "checks": {
+      "orthonormal_Q": true,
+      "QR_reconstructs_X": true,
+      "residual_orthogonality": true
+    }
+  },
+  "validation": {
+    "train_years": [
+      2023,
+      2024
+    ],
+    "test_year": 2025,
+    "train_n": 97,
+    "test_n": 54,
+    "QR_MAE_seconds": 1.0517092037448519,
+    "compound_mean_MAE_seconds": 1.3120944326990882,
+    "fixed_laps_5_7_n": 3,
+    "fixed_laps_5_7_QR_MAE_seconds": 0.5217792950684318,
+    "note": "One held-out historical year; not a 2026 prediction interval. Actual tyre age/compound are conditional inputs."
+  },
+  "evaluation_rule": "Choose scenario only from actual starting compound/freshness, never by lower forecast error. Score each target only if predeclared source eligibility holds. SOFT, used tyres, earlier stops or unavailable fields are unscorable; do not substitute later laps.",
+  "limitations": [
+    "Historical2023-2025 transfer to2026 is uncertain; car/tyre/regulation/fuel/traffic changes not modeled.",
+    "No practice-offset correction applied: 2026 FP2 long run was HARD, prior FP2 long runs were MEDIUM.",
+    "Uses historical races only; the separate finishing-order model uses all four current weekend sessions.",
+    "No claim about all58laps, exact tyre strategy or a weather-caused time gain."
+  ]
+}

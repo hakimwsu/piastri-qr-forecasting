@@ -1,0 +1,1310 @@
+{
+  "schema_version": 1,
+  "status": "provisional_offline_reconstruction",
+  "recovered_at_utc": "2026-11-27T14:36:47.652816+00:00",
+  "event": "2026 Qatar Grand Prix",
+  "session": "FP1",
+  "session_key": "11421",
+  "driver": "PIA",
+  "driver_number": 81,
+  "source_journal": "[private local path]/feed.jsonl",
+  "source_journal_sha256": "e97f2951125bb90563f036f60edc5f269a2689172383e2736540a5a51d780a22",
+  "source_journal_snapshot_bytes": 7044347,
+  "metadata_sha256": "5f69035f4d7519e5e0229d55f04dc5bdc6c04ad8af2d6e88ff043c2d79170851",
+  "parsed_journal_records": 21169,
+  "malformed_or_partial_journal_lines": 0,
+  "input_timing_patches": 1040,
+  "skipped_subscription_timing_snapshots": 0,
+  "connections": [
+    "20261127T131433Z_bb3a1379"
+  ],
+  "latest_input_source_utc": "2026-11-27T14:33:17.215000+00:00",
+  "session_scheduled_end_utc": "2026-11-27T14:30:00+00:00",
+  "latest_source_session_status": {
+    "status": "Finalised",
+    "source_utc": "2026-11-27T14:36:30.946Z",
+    "received_utc": "2026-11-27T14:36:22.482521+00:00"
+  },
+  "trailing_activity": {
+    "last_reconstructed_end_utc": "2026-11-27T14:33:15.855000+00:00",
+    "sector_updates_after_last_reconstructed_end": [],
+    "interpretation": "Unassigned trailing sector updates may belong to an incomplete ongoing lap. No completed lap or duration is manufactured from them."
+  },
+  "recovered_before_scheduled_end": false,
+  "fastf1_version": "3.9.2",
+  "parser": "fastf1._api._laps_data_driver",
+  "parser_source_sha256": "4e58b04afc1763c89432b20962d09bfb4487bf6db582d9ea21a7357f0fddd78a",
+  "parser_time_origin_utc": "2026-11-27T00:00:00+00:00",
+  "assumptions_and_limits": [
+    "Raw NumberOfLaps is context only; exported lap identities come from the installed FastF1 algorithm.",
+    "FastF1 may synchronize completion timestamps and fill limited missing durations/sectors; reconstructed times are not raw receipt times.",
+    "FastF1 can reject LastLapTime values >=150s unless complete sectors agree. All raw positive duration intervals remain separately preserved, including long pit/stopped intervals.",
+    "The live journal can be incomplete at recovery time. A partial ongoing lap may be omitted by FastF1; absence is not a fabricated completed lap.",
+    "No pace, flag/deletion eligibility, final classification or official reconciliation is established here."
+  ],
+  "counts": {
+    "reconstructed_lap_rows": 30,
+    "rows_with_duration": 28,
+    "missing_duration_rows": 2,
+    "sector_sum_agreements": 28,
+    "sector_sum_disagreements": 0,
+    "explicit_best_anchors": 4,
+    "anchor_mismatches": 0
+  },
+  "opening_lap_duration": {
+    "time_seconds": null,
+    "status": "missing"
+  },
+  "laps": [
+    {
+      "lap_number": 1,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": null,
+      "sector1_seconds": null,
+      "sector2_seconds": 33.444,
+      "sector3_seconds": 41.399,
+      "sectors_complete": false,
+      "sector_sum_seconds": null,
+      "sector_sum_agrees": null,
+      "reconstructed_end_utc": "2026-11-27T13:33:25.885000+00:00",
+      "pit_in": false,
+      "pit_out": true,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": "2026-11-27T13:31:00.284000+00:00",
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [],
+      "notes": [
+        "No duration accepted by the FastF1 reconstruction; retain as missing.",
+        "At least one sector duration is missing.",
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 2,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 87.122,
+      "sector1_seconds": 31.986,
+      "sector2_seconds": 29.105,
+      "sector3_seconds": 26.031,
+      "sectors_complete": true,
+      "sector_sum_seconds": 87.122,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:34:53.007000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:34:53.007Z",
+          "received_utc": "2026-11-27T13:34:44.534662+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 1997,
+          "time_seconds": 87.122,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 3,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 3,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 145.777,
+      "sector1_seconds": 50.843,
+      "sector2_seconds": 51.907,
+      "sector3_seconds": 43.027,
+      "sectors_complete": true,
+      "sector_sum_seconds": 145.777,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:37:18.784000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:37:18.996Z",
+          "received_utc": "2026-11-27T13:37:10.459997+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 2951,
+          "time_seconds": 145.777,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 4,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 4,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 87.566,
+      "sector1_seconds": 31.476,
+      "sector2_seconds": 28.763,
+      "sector3_seconds": 27.327,
+      "sectors_complete": true,
+      "sector_sum_seconds": 87.566,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:38:46.350000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:38:46.515Z",
+          "received_utc": "2026-11-27T13:38:37.976131+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 3579,
+          "time_seconds": 87.566,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 5,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 5,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 133.608,
+      "sector1_seconds": 50.372,
+      "sector2_seconds": 42.46,
+      "sector3_seconds": 40.776,
+      "sectors_complete": true,
+      "sector_sum_seconds": 133.608,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:40:59.958000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:41:00.088Z",
+          "received_utc": "2026-11-27T13:40:51.644559+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 4450,
+          "time_seconds": 133.608,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 6,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 6,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 93.713,
+      "sector1_seconds": 31.147,
+      "sector2_seconds": 28.471,
+      "sector3_seconds": 34.095,
+      "sectors_complete": true,
+      "sector_sum_seconds": 93.713,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:42:33.671000+00:00",
+      "pit_in": true,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": "2026-11-27T13:42:28.878000+00:00",
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:42:33.723Z",
+          "received_utc": "2026-11-27T13:42:25.233992+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 5006,
+          "time_seconds": 93.713,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 6,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 7,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 157.842,
+      "sector1_seconds": 83.88,
+      "sector2_seconds": 38.114,
+      "sector3_seconds": 35.848,
+      "sectors_complete": true,
+      "sector_sum_seconds": 157.84199999999998,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:45:11.513000+00:00",
+      "pit_in": false,
+      "pit_out": true,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": "2026-11-27T13:43:11.892000+00:00",
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:45:11.632Z",
+          "received_utc": "2026-11-27T13:45:03.128874+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 5984,
+          "time_seconds": 157.84199999999998,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 8,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 8,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 85.113,
+      "sector1_seconds": 31.275,
+      "sector2_seconds": 28.454,
+      "sector3_seconds": 25.384,
+      "sectors_complete": true,
+      "sector_sum_seconds": 85.113,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:46:36.626000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:46:36.707Z",
+          "received_utc": "2026-11-27T13:46:28.223093+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 6525,
+          "time_seconds": 85.113,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 9,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 9,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 133.636,
+      "sector1_seconds": 51.655,
+      "sector2_seconds": 42.259,
+      "sector3_seconds": 39.722,
+      "sectors_complete": true,
+      "sector_sum_seconds": 133.636,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:48:50.262000+00:00",
+      "pit_in": true,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": "2026-11-27T13:48:44.956000+00:00",
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:48:50.375Z",
+          "received_utc": "2026-11-27T13:48:41.880240+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 7324,
+          "time_seconds": 133.636,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 9,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 10,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 136.255,
+      "sector1_seconds": 73.619,
+      "sector2_seconds": 32.95,
+      "sector3_seconds": 29.686,
+      "sectors_complete": true,
+      "sector_sum_seconds": 136.255,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:51:06.517000+00:00",
+      "pit_in": false,
+      "pit_out": true,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": "2026-11-27T13:49:18.455000+00:00",
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:51:06.693Z",
+          "received_utc": "2026-11-27T13:50:58.175510+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 8084,
+          "time_seconds": 136.255,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 11,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 11,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 84.651,
+      "sector1_seconds": 31.127,
+      "sector2_seconds": 28.376,
+      "sector3_seconds": 25.148,
+      "sectors_complete": true,
+      "sector_sum_seconds": 84.651,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:52:31.168000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:52:31.203Z",
+          "received_utc": "2026-11-27T13:52:22.740246+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 8484,
+          "time_seconds": 84.651,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 12,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 12,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 117.191,
+      "sector1_seconds": 46.372,
+      "sector2_seconds": 39.351,
+      "sector3_seconds": 31.468,
+      "sectors_complete": true,
+      "sector_sum_seconds": 117.191,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:54:28.359000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:54:28.766Z",
+          "received_utc": "2026-11-27T13:54:20.242847+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 8747,
+          "time_seconds": 117.191,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 13,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 13,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 102.883,
+      "sector1_seconds": 34.19,
+      "sector2_seconds": 37.539,
+      "sector3_seconds": 31.154,
+      "sectors_complete": true,
+      "sector_sum_seconds": 102.883,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:56:11.242000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:56:11.393Z",
+          "received_utc": "2026-11-27T13:56:02.854667+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 8909,
+          "time_seconds": 102.88300000000001,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 14,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 14,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 90.501,
+      "sector1_seconds": 30.962,
+      "sector2_seconds": 28.344,
+      "sector3_seconds": 31.195,
+      "sectors_complete": true,
+      "sector_sum_seconds": 90.501,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T13:57:41.743000+00:00",
+      "pit_in": true,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": "2026-11-27T13:57:37.746000+00:00",
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T13:57:41.869Z",
+          "received_utc": "2026-11-27T13:57:33.364122+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 9130,
+          "time_seconds": 90.501,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 14,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 15,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 150.423,
+      "sector1_seconds": 79.548,
+      "sector2_seconds": 36.011,
+      "sector3_seconds": 34.864,
+      "sectors_complete": true,
+      "sector_sum_seconds": 150.423,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:00:12.166000+00:00",
+      "pit_in": true,
+      "pit_out": true,
+      "reconstructed_pit_in_utc": "2026-11-27T14:00:08.031000+00:00",
+      "reconstructed_pit_out_utc": "2026-11-27T13:58:21.140000+00:00",
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:00:12.306Z",
+          "received_utc": "2026-11-27T14:00:03.782445+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 9652,
+          "time_seconds": 150.423,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 15,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 16,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": null,
+      "sector1_seconds": null,
+      "sector2_seconds": 30.992,
+      "sector3_seconds": 32.419,
+      "sectors_complete": false,
+      "sector_sum_seconds": null,
+      "sector_sum_agrees": null,
+      "reconstructed_end_utc": "2026-11-27T14:10:43.375000+00:00",
+      "pit_in": false,
+      "pit_out": true,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": "2026-11-27T14:09:02.018000+00:00",
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [],
+      "notes": [
+        "No duration accepted by the FastF1 reconstruction; retain as missing.",
+        "At least one sector duration is missing.",
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    },
+    {
+      "lap_number": 17,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 84.077,
+      "sector1_seconds": 30.865,
+      "sector2_seconds": 28.093,
+      "sector3_seconds": 25.119,
+      "sectors_complete": true,
+      "sector_sum_seconds": 84.077,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:12:07.452000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:12:07.452Z",
+          "received_utc": "2026-11-27T14:11:58.964512+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 13152,
+          "time_seconds": 84.077,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 18,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 18,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 129.688,
+      "sector1_seconds": 50.562,
+      "sector2_seconds": 44.049,
+      "sector3_seconds": 35.077,
+      "sectors_complete": true,
+      "sector_sum_seconds": 129.688,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:14:17.140000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:14:17.244Z",
+          "received_utc": "2026-11-27T14:14:08.729893+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 13718,
+          "time_seconds": 129.688,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 19,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 19,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 126.709,
+      "sector1_seconds": 48.113,
+      "sector2_seconds": 45.204,
+      "sector3_seconds": 33.392,
+      "sectors_complete": true,
+      "sector_sum_seconds": 126.709,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:16:23.849000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:16:23.937Z",
+          "received_utc": "2026-11-27T14:16:15.459134+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 14198,
+          "time_seconds": 126.709,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 20,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 20,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 84.327,
+      "sector1_seconds": 31.076,
+      "sector2_seconds": 28.162,
+      "sector3_seconds": 25.089,
+      "sectors_complete": true,
+      "sector_sum_seconds": 84.327,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:17:48.176000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:17:48.275Z",
+          "received_utc": "2026-11-27T14:17:39.815391+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 14496,
+          "time_seconds": 84.327,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 21,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 21,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 106.086,
+      "sector1_seconds": 40.953,
+      "sector2_seconds": 37.482,
+      "sector3_seconds": 27.651,
+      "sectors_complete": true,
+      "sector_sum_seconds": 106.086,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:19:34.262000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:19:34.346Z",
+          "received_utc": "2026-11-27T14:19:25.834930+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 14980,
+          "time_seconds": 106.086,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 22,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 22,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 86.317,
+      "sector1_seconds": 31.218,
+      "sector2_seconds": 29.174,
+      "sector3_seconds": 25.925,
+      "sectors_complete": true,
+      "sector_sum_seconds": 86.31700000000001,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:21:00.579000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:21:00.732Z",
+          "received_utc": "2026-11-27T14:20:52.227602+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 15439,
+          "time_seconds": 86.31700000000001,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 23,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 23,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 88.313,
+      "sector1_seconds": 32.752,
+      "sector2_seconds": 29.624,
+      "sector3_seconds": 25.937,
+      "sectors_complete": true,
+      "sector_sum_seconds": 88.313,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:22:28.892000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:22:29.038Z",
+          "received_utc": "2026-11-27T14:22:20.572252+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 16034,
+          "time_seconds": 88.313,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 24,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 24,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 88.233,
+      "sector1_seconds": 32.302,
+      "sector2_seconds": 29.767,
+      "sector3_seconds": 26.164,
+      "sectors_complete": true,
+      "sector_sum_seconds": 88.233,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:23:57.125000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:23:57.188Z",
+          "received_utc": "2026-11-27T14:23:48.717098+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 16658,
+          "time_seconds": 88.233,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 25,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 25,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 89.352,
+      "sector1_seconds": 32.675,
+      "sector2_seconds": 30.141,
+      "sector3_seconds": 26.536,
+      "sectors_complete": true,
+      "sector_sum_seconds": 89.352,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:25:26.477000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:25:26.59Z",
+          "received_utc": "2026-11-27T14:25:18.086594+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 17329,
+          "time_seconds": 89.352,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 26,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 26,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 90.056,
+      "sector1_seconds": 33.066,
+      "sector2_seconds": 30.053,
+      "sector3_seconds": 26.937,
+      "sectors_complete": true,
+      "sector_sum_seconds": 90.05600000000001,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:26:56.533000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:26:56.622Z",
+          "received_utc": "2026-11-27T14:26:48.166726+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 18006,
+          "time_seconds": 90.056,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 27,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 27,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 90.13,
+      "sector1_seconds": 33.612,
+      "sector2_seconds": 30.171,
+      "sector3_seconds": 26.347,
+      "sectors_complete": true,
+      "sector_sum_seconds": 90.13,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:28:26.663000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:28:26.808Z",
+          "received_utc": "2026-11-27T14:28:18.378341+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 18695,
+          "time_seconds": 90.13,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 28,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 28,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 89.495,
+      "sector1_seconds": 33.191,
+      "sector2_seconds": 29.918,
+      "sector3_seconds": 26.386,
+      "sectors_complete": true,
+      "sector_sum_seconds": 89.495,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:29:56.158000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:29:56.232Z",
+          "received_utc": "2026-11-27T14:29:47.775684+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 19366,
+          "time_seconds": 89.495,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 29,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 29,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 89.634,
+      "sector1_seconds": 33.276,
+      "sector2_seconds": 29.864,
+      "sector3_seconds": 26.494,
+      "sectors_complete": true,
+      "sector_sum_seconds": 89.634,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:31:25.792000+00:00",
+      "pit_in": false,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": null,
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:31:25.801Z",
+          "received_utc": "2026-11-27T14:31:17.317003+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 19998,
+          "time_seconds": 89.634,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 30,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "lap_number": 30,
+      "lap_identity": "FastF1 algorithmic reconstruction, provisional",
+      "time_seconds": 110.063,
+      "sector1_seconds": 38.919,
+      "sector2_seconds": 36.996,
+      "sector3_seconds": 34.148,
+      "sectors_complete": true,
+      "sector_sum_seconds": 110.063,
+      "sector_sum_agrees": true,
+      "reconstructed_end_utc": "2026-11-27T14:33:15.855000+00:00",
+      "pit_in": true,
+      "pit_out": false,
+      "reconstructed_pit_in_utc": "2026-11-27T14:33:11.715000+00:00",
+      "reconstructed_pit_out_utc": null,
+      "pace_status": "not_established",
+      "matched_source_duration_updates": [
+        {
+          "source_utc": "2026-11-27T14:33:15.911Z",
+          "received_utc": "2026-11-27T14:33:07.410129+00:00",
+          "connection": "20261127T131433Z_bb3a1379",
+          "raw_line": 20493,
+          "time_seconds": 110.063,
+          "lap_number": null,
+          "raw_counter_context_not_lap_identity": 30,
+          "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+        }
+      ],
+      "notes": [
+        "Pit-in/out crossing; do not treat as representative flying-lap pace."
+      ]
+    }
+  ],
+  "explicit_best_anchor_checks": [
+    {
+      "source_utc": "2026-11-27T13:34:53.007Z",
+      "received_utc": "2026-11-27T13:34:44.534662+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 1997,
+      "lap_number": 2,
+      "time_seconds": 87.122,
+      "identity_source": "explicit BestLapTime.Lap",
+      "reconstructed_time_seconds": 87.122,
+      "agrees_with_reconstruction": true
+    },
+    {
+      "source_utc": "2026-11-27T13:46:36.707Z",
+      "received_utc": "2026-11-27T13:46:28.223093+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 6525,
+      "lap_number": 8,
+      "time_seconds": 85.113,
+      "identity_source": "explicit BestLapTime.Lap",
+      "reconstructed_time_seconds": 85.113,
+      "agrees_with_reconstruction": true
+    },
+    {
+      "source_utc": "2026-11-27T13:52:31.203Z",
+      "received_utc": "2026-11-27T13:52:22.740246+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 8484,
+      "lap_number": 11,
+      "time_seconds": 84.651,
+      "identity_source": "explicit BestLapTime.Lap",
+      "reconstructed_time_seconds": 84.651,
+      "agrees_with_reconstruction": true
+    },
+    {
+      "source_utc": "2026-11-27T14:12:07.452Z",
+      "received_utc": "2026-11-27T14:11:58.964512+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 13152,
+      "lap_number": 17,
+      "time_seconds": 84.077,
+      "identity_source": "explicit BestLapTime.Lap",
+      "reconstructed_time_seconds": 84.077,
+      "agrees_with_reconstruction": true
+    }
+  ],
+  "source_reported_duration_intervals": [
+    {
+      "source_utc": "2026-11-27T13:34:53.007Z",
+      "received_utc": "2026-11-27T13:34:44.534662+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 1997,
+      "time_seconds": 87.122,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 3,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:37:18.996Z",
+      "received_utc": "2026-11-27T13:37:10.459997+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 2951,
+      "time_seconds": 145.777,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 4,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:38:46.515Z",
+      "received_utc": "2026-11-27T13:38:37.976131+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 3579,
+      "time_seconds": 87.566,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 5,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:41:00.088Z",
+      "received_utc": "2026-11-27T13:40:51.644559+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 4450,
+      "time_seconds": 133.608,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 6,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:42:33.723Z",
+      "received_utc": "2026-11-27T13:42:25.233992+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 5006,
+      "time_seconds": 93.713,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 6,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:45:11.632Z",
+      "received_utc": "2026-11-27T13:45:03.128874+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 5984,
+      "time_seconds": 157.84199999999998,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 8,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:46:36.707Z",
+      "received_utc": "2026-11-27T13:46:28.223093+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 6525,
+      "time_seconds": 85.113,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 9,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:48:50.375Z",
+      "received_utc": "2026-11-27T13:48:41.880240+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 7324,
+      "time_seconds": 133.636,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 9,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:51:06.693Z",
+      "received_utc": "2026-11-27T13:50:58.175510+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 8084,
+      "time_seconds": 136.255,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 11,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:52:31.203Z",
+      "received_utc": "2026-11-27T13:52:22.740246+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 8484,
+      "time_seconds": 84.651,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 12,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:54:28.766Z",
+      "received_utc": "2026-11-27T13:54:20.242847+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 8747,
+      "time_seconds": 117.191,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 13,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:56:11.393Z",
+      "received_utc": "2026-11-27T13:56:02.854667+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 8909,
+      "time_seconds": 102.88300000000001,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 14,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T13:57:41.869Z",
+      "received_utc": "2026-11-27T13:57:33.364122+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 9130,
+      "time_seconds": 90.501,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 14,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:00:12.306Z",
+      "received_utc": "2026-11-27T14:00:03.782445+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 9652,
+      "time_seconds": 150.423,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 15,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:10:43.484Z",
+      "received_utc": "2026-11-27T14:10:34.959724+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 12710,
+      "time_seconds": 631.079,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 17,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:12:07.452Z",
+      "received_utc": "2026-11-27T14:11:58.964512+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 13152,
+      "time_seconds": 84.077,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 18,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:14:17.244Z",
+      "received_utc": "2026-11-27T14:14:08.729893+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 13718,
+      "time_seconds": 129.688,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 19,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:16:23.937Z",
+      "received_utc": "2026-11-27T14:16:15.459134+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 14198,
+      "time_seconds": 126.709,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 20,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:17:48.275Z",
+      "received_utc": "2026-11-27T14:17:39.815391+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 14496,
+      "time_seconds": 84.327,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 21,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:19:34.346Z",
+      "received_utc": "2026-11-27T14:19:25.834930+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 14980,
+      "time_seconds": 106.086,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 22,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:21:00.732Z",
+      "received_utc": "2026-11-27T14:20:52.227602+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 15439,
+      "time_seconds": 86.31700000000001,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 23,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:22:29.038Z",
+      "received_utc": "2026-11-27T14:22:20.572252+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 16034,
+      "time_seconds": 88.313,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 24,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:23:57.188Z",
+      "received_utc": "2026-11-27T14:23:48.717098+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 16658,
+      "time_seconds": 88.233,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 25,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:25:26.59Z",
+      "received_utc": "2026-11-27T14:25:18.086594+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 17329,
+      "time_seconds": 89.352,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 26,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:26:56.622Z",
+      "received_utc": "2026-11-27T14:26:48.166726+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 18006,
+      "time_seconds": 90.056,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 27,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:28:26.808Z",
+      "received_utc": "2026-11-27T14:28:18.378341+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 18695,
+      "time_seconds": 90.13,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 28,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:29:56.232Z",
+      "received_utc": "2026-11-27T14:29:47.775684+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 19366,
+      "time_seconds": 89.495,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 29,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:31:25.801Z",
+      "received_utc": "2026-11-27T14:31:17.317003+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 19998,
+      "time_seconds": 89.634,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 30,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    },
+    {
+      "source_utc": "2026-11-27T14:33:15.911Z",
+      "received_utc": "2026-11-27T14:33:07.410129+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 20493,
+      "time_seconds": 110.063,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 30,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    }
+  ],
+  "unmatched_source_duration_intervals": [
+    {
+      "source_utc": "2026-11-27T14:10:43.484Z",
+      "received_utc": "2026-11-27T14:10:34.959724+00:00",
+      "connection": "20261127T131433Z_bb3a1379",
+      "raw_line": 12710,
+      "time_seconds": 631.079,
+      "lap_number": null,
+      "raw_counter_context_not_lap_identity": 17,
+      "pace_status": "not_established; includes pit, preparation, cooldown or stopped intervals"
+    }
+  ]
+}

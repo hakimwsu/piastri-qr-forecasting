@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "locked_at_utc": "2026-11-29T16:05:06.174066+00:00",
+  "forecast_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+  "compound": "MEDIUM",
+  "starting_age": 0,
+  "stint_index": 0,
+  "raw_starting_stint": {
+    "LapFlags": 0,
+    "Compound": "MEDIUM",
+    "New": "true",
+    "TyresNotChanged": "0",
+    "TotalLaps": 1,
+    "StartLaps": 0
+  },
+  "feature_evidence": {
+    "LapFlags": {
+      "source_utc": "2026-11-29T15:55:14.466Z",
+      "received_utc": "2026-11-29T15:55:08.709798+00:00",
+      "connection": "20261129T151500Z_183bc7ff",
+      "raw_line": 2160,
+      "initial_snapshot": false
+    },
+    "Compound": {
+      "source_utc": "2026-11-29T15:55:14.466Z",
+      "received_utc": "2026-11-29T15:55:08.709798+00:00",
+      "connection": "20261129T151500Z_183bc7ff",
+      "raw_line": 2160,
+      "initial_snapshot": false
+    },
+    "New": {
+      "source_utc": "2026-11-29T15:55:14.466Z",
+      "received_utc": "2026-11-29T15:55:08.709798+00:00",
+      "connection": "20261129T151500Z_183bc7ff",
+      "raw_line": 2160,
+      "initial_snapshot": false
+    },
+    "TyresNotChanged": {
+      "source_utc": "2026-11-29T15:55:14.466Z",
+      "received_utc": "2026-11-29T15:55:08.709798+00:00",
+      "connection": "20261129T151500Z_183bc7ff",
+      "raw_line": 2160,
+      "initial_snapshot": false
+    },
+    "TotalLaps": {
+      "source_utc": "2026-11-29T16:05:04.529Z",
+      "received_utc": "2026-11-29T16:04:59.593786+00:00",
+      "connection": "20261129T151500Z_183bc7ff",
+      "raw_line": 4048,
+      "initial_snapshot": false
+    },
+    "StartLaps": {
+      "source_utc": "2026-11-29T15:55:14.466Z",
+      "received_utc": "2026-11-29T15:55:08.709798+00:00",
+      "connection": "20261129T151500Z_183bc7ff",
+      "raw_line": 2160,
+      "initial_snapshot": false
+    }
+  },
+  "first_start_received_utc": "2026-11-29T16:03:27.828627+00:00",
+  "capture_cutoff_received_utc": "2026-11-29T16:05:06.040066+00:00",
+  "pretarget_guard": null,
+  "selection_rule": "Actual first stint only; explicit StartLaps, never TotalLaps-minus-counter. Lock before conservative lap-4 guard; frozen target durations are laps5--7.",
+  "decision": "selected",
+  "reason": "Explicit first-stint compound and StartLaps observed before the conservative pretarget guard.",
+  "targets": [
+    {
+      "lap_number": 5,
+      "compound": "MEDIUM",
+      "tyre_age": 5,
+      "actual_s": null,
+      "QR_s": 87.68357630623832,
+      "mean_s": 86.38130232558137,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "starting_age": 0
+    },
+    {
+      "lap_number": 6,
+      "compound": "MEDIUM",
+      "tyre_age": 6,
+      "actual_s": null,
+      "QR_s": 87.58944093287872,
+      "mean_s": 86.38130232558137,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "starting_age": 0
+    },
+    {
+      "lap_number": 7,
+      "compound": "MEDIUM",
+      "tyre_age": 7,
+      "actual_s": null,
+      "QR_s": 87.49530555951912,
+      "mean_s": 86.38130232558137,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "starting_age": 0
+    }
+  ],
+  "session": {
+    "tag": "R",
+    "session_key": "11428",
+    "source": "verified F1 SessionInfo",
+    "directory": "[private local path]/11428_R"
+  }
+}

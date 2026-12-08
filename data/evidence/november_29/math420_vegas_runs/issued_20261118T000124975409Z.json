@@ -1,0 +1,97 @@
+{
+  "protocol": "MATH420-Vegas-2026-fixed-laps-5-7-v1",
+  "issued_utc": "2026-11-18T00:01:24.975409+00:00",
+  "race_start_utc": "2026-11-22T04:00:00+00:00",
+  "schedule_source": "https://www.formula1.com/en/latest/article/formula-1-heineken-las-vegas-grand-prix-2026.1qmWzcBwKK5hkTbYbhVC22",
+  "driver": "PIA",
+  "historical_snapshot": "MATH420_Piastri_Historical_Data.json",
+  "historical_sha256": "4815a78aaeaca61e9080c80ad5dff6b0add9af8a478d0b8c7c0a515d83dcd7a0",
+  "training_years": [
+    2023,
+    2024
+  ],
+  "conditions": "Each target lap 5\u20137 must be green with no reported rain and on the same fresh medium or hard starting set through that lap. Tyre age equals lap number.",
+  "QR_features": [
+    "intercept",
+    "(race lap - 10) / 10",
+    "(tyre age - 10) / 10",
+    "hard compound indicator"
+  ],
+  "QR_coefficients": [
+    99.69331747042193,
+    -0.8726725331227039,
+    0.4157596700592582,
+    0.034584644728625734
+  ],
+  "analysis_code_sha256": "029dd4890c5afc605fd9b836e5ea414c1f000beef134fc8dfbb8a0dbb835de62",
+  "historical_targets": [
+    {
+      "lap_number": 5,
+      "compound": "MEDIUM",
+      "tyre_age": 5.0,
+      "actual_s": null,
+      "mean_s": 98.8930909090909,
+      "QR_s": 99.92177390195366,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "outside_training_range": false
+    },
+    {
+      "lap_number": 6,
+      "compound": "MEDIUM",
+      "tyre_age": 6.0,
+      "actual_s": null,
+      "mean_s": 98.8930909090909,
+      "QR_s": 99.8760826156473,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "outside_training_range": false
+    },
+    {
+      "lap_number": 7,
+      "compound": "MEDIUM",
+      "tyre_age": 7.0,
+      "actual_s": null,
+      "mean_s": 98.8930909090909,
+      "QR_s": 99.83039132934097,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "outside_training_range": false
+    },
+    {
+      "lap_number": 5,
+      "compound": "HARD",
+      "tyre_age": 5.0,
+      "actual_s": null,
+      "mean_s": 98.24421874999999,
+      "QR_s": 99.95635854668228,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "outside_training_range": true
+    },
+    {
+      "lap_number": 6,
+      "compound": "HARD",
+      "tyre_age": 6.0,
+      "actual_s": null,
+      "mean_s": 98.24421874999999,
+      "QR_s": 99.91066726037593,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "outside_training_range": true
+    },
+    {
+      "lap_number": 7,
+      "compound": "HARD",
+      "tyre_age": 7.0,
+      "actual_s": null,
+      "mean_s": 98.24421874999999,
+      "QR_s": 99.8649759740696,
+      "eligible": false,
+      "reason": "Awaiting race outcome.",
+      "outside_training_range": false
+    }
+  ],
+  "practice_snapshot": null,
+  "practice_adjustment": null
+}

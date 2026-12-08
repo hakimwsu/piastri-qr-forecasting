@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pyc
+*.aux
+*.log
+*.out
+*.synctex.gz
+.reproduction/
+math420_notebook_outputs/

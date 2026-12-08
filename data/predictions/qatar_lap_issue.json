@@ -1,0 +1,2084 @@
+{
+  "schema_version": 1,
+  "status": "issued_awaiting_observations",
+  "issued_at_utc": "2026-11-27T04:42:13.147762+00:00",
+  "event": "2026 Qatar Grand Prix",
+  "driver": {
+    "name": "Oscar Piastri",
+    "abbreviation": "PIA",
+    "number": 81
+  },
+  "history_file": "MATH420_Piastri_Qatar_Historical_Data.json",
+  "provenance_sha256": {
+    "MATH420_Piastri_Qatar_Historical_Data.json": "cc46d3838f9132778379ac9ecee38a6d0bc0156f9357e3e4379085c038b27634",
+    "MATH420_Piastri_Code.py": "029dd4890c5afc605fd9b836e5ea414c1f000beef134fc8dfbb8a0dbb835de62",
+    "MATH420_Qatar_Model.py": "ba4efe7c6ea8005766c103133f23250b1696e4cf6c9526dd7d33408e780793cb",
+    "issue_math420_qatar.py": "189f015d73cc17d9e3b9c70ef1298be7b6d44a8402349789254fbdda75021dbb"
+  },
+  "sources": {
+    "history": "https://openf1.org/",
+    "schedule": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG",
+    "tyres": "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
+    "race_director": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_race_directors_competition_notes.pdf",
+    "warm_up": "https://www.youtube.com/watch?v=_qugJO9lRNM&t=1712s"
+  },
+  "published_schedule_utc": {
+    "FP1": [
+      "2026-11-27T13:30:00+00:00",
+      "2026-11-27T14:30:00+00:00"
+    ],
+    "FP2": [
+      "2026-11-27T17:00:00+00:00",
+      "2026-11-27T18:00:00+00:00"
+    ],
+    "FP3": [
+      "2026-11-28T14:30:00+00:00",
+      "2026-11-28T15:30:00+00:00"
+    ],
+    "Q": [
+      "2026-11-28T18:00:00+00:00",
+      "2026-11-28T19:00:00+00:00"
+    ],
+    "R_start": "2026-11-29T16:00:00+00:00"
+  },
+  "issued_before_FP1": true,
+  "experiment": {
+    "purpose": "Prospective race-lap prediction; this is not a practice-lap forecast.",
+    "primary": "QR with intercept and scaled race lap; compare with historical global mean on identical accepted targets.",
+    "secondary": "QR with race lap, tyre age and Hard indicator; compare with compound mean on identical accepted targets.",
+    "target_race_laps": [
+      5,
+      6,
+      7
+    ],
+    "selection_and_eligibility": "Primary scores recorded, eligible laps 5--7 for any known slick compound. Secondary selects the grid row matching the actual first-stint starting compound and starting tyre age, before using any target duration. It abstains on Soft, starting ages outside the integer grid 0--20, or targets no longer on the selected starting set or not matching its compound and predicted tyre age. Both models share the same accepted outcomes within each comparison. No replacement target laps are selected.",
+    "outcome_filter": "Use the historical archive's documented dry, green, measured, non-pit, non-deleted slick-lap checks when final session records are available. Preserve every target and exclusion reason. Live timing is provisional and must be reconciled.",
+    "secondary_selection_deadline": "Log the actual starting set's compound and starting tyre age before receiving any target lap duration. Do not select a scenario by its prediction error.",
+    "practice_update": "None issued. Any later practice-informed forecast must be a separately timestamped version with a frozen update rule and no race-target outcomes.",
+    "track_condition_adjustment_s": 0,
+    "causal_note": "No measured 0.8-second track-condition effect is assumed.",
+    "uncertainty": "Point estimates only. No calibrated prediction interval has been validated."
+  },
+  "warm_up_notes": {
+    "prediction_segment": "28:32 onward",
+    "kind": "Panel podium opinions, not lap-time forecasts or QR model input.",
+    "montoya_podium": [
+      "Lando Norris",
+      "Max Verstappen",
+      "Oscar Piastri"
+    ],
+    "calum_nicholas_podium": [
+      "Max Verstappen",
+      "Kimi Antonelli",
+      "Lando Norris"
+    ]
+  },
+  "analysis": {
+    "protocol": "MATH420-Qatar-2026-pre-FP1-fixed-laps-5-7-v1",
+    "driver": "PIA",
+    "training_years": [
+      2023,
+      2024,
+      2025
+    ],
+    "target_laps": [
+      5,
+      6,
+      7
+    ],
+    "coverage": {
+      "2023": {
+        "recorded": 57,
+        "eligible": 42,
+        "compound_counts": {
+          "MEDIUM": 29,
+          "HARD": 13
+        },
+        "excluded": [
+          {
+            "lap_number": 1,
+            "reasons": [
+              "Standing-start lap",
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 2,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 3,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 4,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 12,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 13,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 16,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          },
+          {
+            "lap_number": 21,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          },
+          {
+            "lap_number": 22,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          },
+          {
+            "lap_number": 25,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 26,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 33,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 41,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 43,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 44,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          }
+        ]
+      },
+      "2024": {
+        "recorded": 57,
+        "eligible": 37,
+        "compound_counts": {
+          "MEDIUM": 23,
+          "HARD": 14
+        },
+        "excluded": [
+          {
+            "lap_number": 1,
+            "reasons": [
+              "Standing-start lap",
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 2,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 3,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 4,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 5,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 16,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          },
+          {
+            "lap_number": 17,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          },
+          {
+            "lap_number": 29,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 30,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 31,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 34,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 35,
+            "reasons": [
+              "Pit-in or pit-out lap",
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 36,
+            "reasons": [
+              "Pit-in or pit-out lap",
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 37,
+            "reasons": [
+              "Pit-in or pit-out lap",
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 38,
+            "reasons": [
+              "Pit-in or pit-out lap",
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 39,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 40,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 41,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 42,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 48,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          }
+        ]
+      },
+      "2025": {
+        "recorded": 57,
+        "eligible": 47,
+        "compound_counts": {
+          "MEDIUM": 34,
+          "HARD": 13
+        },
+        "excluded": [
+          {
+            "lap_number": 1,
+            "reasons": [
+              "Standing-start lap"
+            ]
+          },
+          {
+            "lap_number": 7,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 8,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 9,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 10,
+            "reasons": [
+              "Overlaps recorded safety-car, red, or yellow interval"
+            ]
+          },
+          {
+            "lap_number": 24,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 25,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 42,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 43,
+            "reasons": [
+              "Pit-in or pit-out lap"
+            ]
+          },
+          {
+            "lap_number": 54,
+            "reasons": [
+              "Deleted lap per race-control message"
+            ]
+          }
+        ]
+      }
+    },
+    "validations": [
+      {
+        "training_years": [
+          2023
+        ],
+        "testing_year": 2024,
+        "primary": {
+          "targets": [
+            {
+              "lap_number": 5,
+              "compound": "MEDIUM",
+              "tyre_age": 5,
+              "actual_s": 87.603,
+              "QR_s": 89.92923899408555,
+              "mean_s": 87.15395238095238,
+              "eligible": false,
+              "reason": "Overlaps recorded safety-car, red, or yellow interval"
+            },
+            {
+              "lap_number": 6,
+              "compound": "MEDIUM",
+              "tyre_age": 6,
+              "actual_s": 87.02,
+              "QR_s": 89.82672181048696,
+              "mean_s": 87.15395238095238,
+              "eligible": true,
+              "reason": ""
+            },
+            {
+              "lap_number": 7,
+              "compound": "MEDIUM",
+              "tyre_age": 7,
+              "actual_s": 86.851,
+              "QR_s": 89.72420462688838,
+              "mean_s": 87.15395238095238,
+              "eligible": true,
+              "reason": ""
+            }
+          ],
+          "metrics": {
+            "mean": {
+              "n": 2,
+              "mae_s": 0.21845238095237818,
+              "rmse_s": 0.23422573031962715,
+              "bias_s": 0.21845238095237818
+            },
+            "QR": {
+              "n": 2,
+              "mae_s": 2.8399632186876715,
+              "rmse_s": 2.8401577552519868,
+              "bias_s": 2.8399632186876715
+            }
+          }
+        },
+        "secondary": {
+          "targets": [
+            {
+              "lap_number": 5,
+              "compound": "MEDIUM",
+              "tyre_age": 5,
+              "actual_s": 87.603,
+              "QR_s": 89.66889667214555,
+              "mean_s": 87.99041379310344,
+              "eligible": false,
+              "reason": "Overlaps recorded safety-car, red, or yellow interval"
+            },
+            {
+              "lap_number": 6,
+              "compound": "MEDIUM",
+              "tyre_age": 6,
+              "actual_s": 87.02,
+              "QR_s": 89.61023269789308,
+              "mean_s": 87.99041379310344,
+              "eligible": true,
+              "reason": ""
+            },
+            {
+              "lap_number": 7,
+              "compound": "MEDIUM",
+              "tyre_age": 7,
+              "actual_s": 86.851,
+              "QR_s": 89.55156872364063,
+              "mean_s": 87.99041379310344,
+              "eligible": true,
+              "reason": ""
+            }
+          ],
+          "metrics": {
+            "mean": {
+              "n": 2,
+              "mae_s": 1.0549137931034451,
+              "rmse_s": 1.0582926631513128,
+              "bias_s": 1.0549137931034451
+            },
+            "QR": {
+              "n": 2,
+              "mae_s": 2.6454007107668573,
+              "rmse_s": 2.645975893724324,
+              "bias_s": 2.6454007107668573
+            }
+          }
+        }
+      },
+      {
+        "training_years": [
+          2023,
+          2024
+        ],
+        "testing_year": 2025,
+        "primary": {
+          "targets": [
+            {
+              "lap_number": 5,
+              "compound": "MEDIUM",
+              "tyre_age": 5,
+              "actual_s": 86.899,
+              "QR_s": 88.22890001293334,
+              "mean_s": 86.1200253164557,
+              "eligible": true,
+              "reason": ""
+            },
+            {
+              "lap_number": 6,
+              "compound": "MEDIUM",
+              "tyre_age": 6,
+              "actual_s": 86.72,
+              "QR_s": 88.14868763882562,
+              "mean_s": 86.1200253164557,
+              "eligible": true,
+              "reason": ""
+            },
+            {
+              "lap_number": 7,
+              "compound": "MEDIUM",
+              "tyre_age": 7,
+              "actual_s": 98.466,
+              "QR_s": 88.06847526471789,
+              "mean_s": 86.1200253164557,
+              "eligible": false,
+              "reason": "Overlaps recorded safety-car, red, or yellow interval"
+            }
+          ],
+          "metrics": {
+            "mean": {
+              "n": 2,
+              "mae_s": 0.6894746835443044,
+              "rmse_s": 0.6952593683284813,
+              "bias_s": -0.6894746835443044
+            },
+            "QR": {
+              "n": 2,
+              "mae_s": 1.3792938258794791,
+              "rmse_s": 1.380177962027582,
+              "bias_s": 1.3792938258794791
+            }
+          }
+        },
+        "secondary": {
+          "targets": [
+            {
+              "lap_number": 5,
+              "compound": "MEDIUM",
+              "tyre_age": 5,
+              "actual_s": 86.899,
+              "QR_s": 88.71398466070919,
+              "mean_s": 86.96546153846154,
+              "eligible": true,
+              "reason": ""
+            },
+            {
+              "lap_number": 6,
+              "compound": "MEDIUM",
+              "tyre_age": 6,
+              "actual_s": 86.72,
+              "QR_s": 88.56853274108069,
+              "mean_s": 86.96546153846154,
+              "eligible": true,
+              "reason": ""
+            },
+            {
+              "lap_number": 7,
+              "compound": "MEDIUM",
+              "tyre_age": 7,
+              "actual_s": 98.466,
+              "QR_s": 88.42308082145216,
+              "mean_s": 86.96546153846154,
+              "eligible": false,
+              "reason": "Overlaps recorded safety-car, red, or yellow interval"
+            }
+          ],
+          "metrics": {
+            "mean": {
+              "n": 2,
+              "mae_s": 0.15596153846153982,
+              "rmse_s": 0.17981727247205856,
+              "bias_s": 0.15596153846153982
+            },
+            "QR": {
+              "n": 2,
+              "mae_s": 1.8317587008949374,
+              "rmse_s": 1.8318355020930406,
+              "bias_s": 1.8317587008949374
+            }
+          }
+        }
+      }
+    ],
+    "primary": {
+      "coefficients": [
+        87.22324527992377,
+        -0.7384818518940086
+      ],
+      "checks": {
+        "rank": 2,
+        "condition_number": 4.737025262601362,
+        "qr_reconstructs_X": true,
+        "Q_has_orthonormal_columns": true,
+        "residual_orthogonality_norm": 3.992734137823468e-12
+      },
+      "means_s": {
+        "ALL": 85.6747777777778
+      },
+      "training_n": 126,
+      "conditional": false,
+      "targets": [
+        {
+          "lap_number": 5,
+          "compound": null,
+          "tyre_age": null,
+          "actual_s": null,
+          "QR_s": 87.59248620587078,
+          "mean_s": 85.6747777777778,
+          "eligible": false,
+          "reason": "Awaiting race outcome."
+        },
+        {
+          "lap_number": 6,
+          "compound": null,
+          "tyre_age": null,
+          "actual_s": null,
+          "QR_s": 87.51863802068138,
+          "mean_s": 85.6747777777778,
+          "eligible": false,
+          "reason": "Awaiting race outcome."
+        },
+        {
+          "lap_number": 7,
+          "compound": null,
+          "tyre_age": null,
+          "actual_s": null,
+          "QR_s": 87.44478983549197,
+          "mean_s": 85.6747777777778,
+          "eligible": false,
+          "reason": "Awaiting race outcome."
+        }
+      ]
+    },
+    "secondary": {
+      "coefficients": [
+        87.21289943944032,
+        -0.6015003110773678,
+        -0.33985342251864087,
+        -0.5926442395493913
+      ],
+      "checks": {
+        "rank": 4,
+        "condition_number": 11.525894690488759,
+        "qr_reconstructs_X": true,
+        "Q_has_orthonormal_columns": true,
+        "residual_orthogonality_norm": 1.2746450809196611e-12
+      },
+      "means_s": {
+        "MEDIUM": 86.38130232558137,
+        "HARD": 84.15575
+      },
+      "training_n": 126,
+      "conditional": true,
+      "targets": [
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 5,
+          "actual_s": null,
+          "QR_s": 87.68357630623832,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 0
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 6,
+          "actual_s": null,
+          "QR_s": 87.58944093287872,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 0
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 7,
+          "actual_s": null,
+          "QR_s": 87.49530555951912,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 0
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 6,
+          "actual_s": null,
+          "QR_s": 87.64959096398645,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 1
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 7,
+          "actual_s": null,
+          "QR_s": 87.55545559062685,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 1
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 8,
+          "actual_s": null,
+          "QR_s": 87.46132021726727,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 1
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 7,
+          "actual_s": null,
+          "QR_s": 87.61560562173459,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 2
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 8,
+          "actual_s": null,
+          "QR_s": 87.521470248375,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 2
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 9,
+          "actual_s": null,
+          "QR_s": 87.4273348750154,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 2
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 8,
+          "actual_s": null,
+          "QR_s": 87.58162027948273,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 3
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 9,
+          "actual_s": null,
+          "QR_s": 87.48748490612313,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 3
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 10,
+          "actual_s": null,
+          "QR_s": 87.39334953276354,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 3
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 9,
+          "actual_s": null,
+          "QR_s": 87.54763493723087,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 4
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 10,
+          "actual_s": null,
+          "QR_s": 87.45349956387126,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 4
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 11,
+          "actual_s": null,
+          "QR_s": 87.35936419051167,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 4
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 10,
+          "actual_s": null,
+          "QR_s": 87.513649594979,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 5
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 11,
+          "actual_s": null,
+          "QR_s": 87.4195142216194,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 5
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 12,
+          "actual_s": null,
+          "QR_s": 87.3253788482598,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 5
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 11,
+          "actual_s": null,
+          "QR_s": 87.47966425272713,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 6
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 12,
+          "actual_s": null,
+          "QR_s": 87.38552887936753,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 6
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 13,
+          "actual_s": null,
+          "QR_s": 87.29139350600795,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 6
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 12,
+          "actual_s": null,
+          "QR_s": 87.44567891047527,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 7
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 13,
+          "actual_s": null,
+          "QR_s": 87.35154353711567,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 7
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 14,
+          "actual_s": null,
+          "QR_s": 87.25740816375608,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 7
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 13,
+          "actual_s": null,
+          "QR_s": 87.41169356822341,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 8
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 14,
+          "actual_s": null,
+          "QR_s": 87.3175581948638,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 8
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 15,
+          "actual_s": null,
+          "QR_s": 87.22342282150422,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 8
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 14,
+          "actual_s": null,
+          "QR_s": 87.37770822597155,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 9
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 15,
+          "actual_s": null,
+          "QR_s": 87.28357285261194,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 9
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 16,
+          "actual_s": null,
+          "QR_s": 87.18943747925235,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 9
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 15,
+          "actual_s": null,
+          "QR_s": 87.34372288371968,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 10
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 16,
+          "actual_s": null,
+          "QR_s": 87.24958751036007,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 10
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 17,
+          "actual_s": null,
+          "QR_s": 87.1554521370005,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 10
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 16,
+          "actual_s": null,
+          "QR_s": 87.30973754146781,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 11
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 17,
+          "actual_s": null,
+          "QR_s": 87.21560216810822,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 11
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 18,
+          "actual_s": null,
+          "QR_s": 87.12146679474863,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 11
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 17,
+          "actual_s": null,
+          "QR_s": 87.27575219921596,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 12
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 18,
+          "actual_s": null,
+          "QR_s": 87.18161682585635,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 12
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 19,
+          "actual_s": null,
+          "QR_s": 87.08748145249676,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 12
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 18,
+          "actual_s": null,
+          "QR_s": 87.24176685696409,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 13
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 19,
+          "actual_s": null,
+          "QR_s": 87.14763148360448,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 13
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 20,
+          "actual_s": null,
+          "QR_s": 87.0534961102449,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 13
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 19,
+          "actual_s": null,
+          "QR_s": 87.20778151471222,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 14
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 20,
+          "actual_s": null,
+          "QR_s": 87.11364614135262,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 14
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 21,
+          "actual_s": null,
+          "QR_s": 87.01951076799303,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 14
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 20,
+          "actual_s": null,
+          "QR_s": 87.17379617246036,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 15
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 21,
+          "actual_s": null,
+          "QR_s": 87.07966079910075,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 15
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 22,
+          "actual_s": null,
+          "QR_s": 86.98552542574117,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 15
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 21,
+          "actual_s": null,
+          "QR_s": 87.13981083020849,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 16
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 22,
+          "actual_s": null,
+          "QR_s": 87.0456754568489,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 16
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 23,
+          "actual_s": null,
+          "QR_s": 86.9515400834893,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 16
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 22,
+          "actual_s": null,
+          "QR_s": 87.10582548795664,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 17
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 23,
+          "actual_s": null,
+          "QR_s": 87.01169011459703,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 17
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 24,
+          "actual_s": null,
+          "QR_s": 86.91755474123744,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 17
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 23,
+          "actual_s": null,
+          "QR_s": 87.07184014570477,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 18
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 24,
+          "actual_s": null,
+          "QR_s": 86.97770477234516,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 18
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 25,
+          "actual_s": null,
+          "QR_s": 86.88356939898557,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 18
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 24,
+          "actual_s": null,
+          "QR_s": 87.0378548034529,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 19
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 25,
+          "actual_s": null,
+          "QR_s": 86.9437194300933,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 19
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 26,
+          "actual_s": null,
+          "QR_s": 86.84958405673372,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 19
+        },
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 25,
+          "actual_s": null,
+          "QR_s": 87.00386946120103,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 20
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 26,
+          "actual_s": null,
+          "QR_s": 86.90973408784144,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 20
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 27,
+          "actual_s": null,
+          "QR_s": 86.81559871448185,
+          "mean_s": 86.38130232558137,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 20
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 5,
+          "actual_s": null,
+          "QR_s": 87.09093206668894,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 0
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 6,
+          "actual_s": null,
+          "QR_s": 86.99679669332933,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 0
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 7,
+          "actual_s": null,
+          "QR_s": 86.90266131996972,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 0
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 6,
+          "actual_s": null,
+          "QR_s": 87.05694672443707,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 1
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 7,
+          "actual_s": null,
+          "QR_s": 86.96281135107746,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 1
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 8,
+          "actual_s": null,
+          "QR_s": 86.86867597771787,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 1
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 7,
+          "actual_s": null,
+          "QR_s": 87.0229613821852,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 2
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 8,
+          "actual_s": null,
+          "QR_s": 86.92882600882561,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 2
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 9,
+          "actual_s": null,
+          "QR_s": 86.834690635466,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 2
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 8,
+          "actual_s": null,
+          "QR_s": 86.98897603993335,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 3
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 9,
+          "actual_s": null,
+          "QR_s": 86.89484066657374,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 3
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 10,
+          "actual_s": null,
+          "QR_s": 86.80070529321414,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 3
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 9,
+          "actual_s": null,
+          "QR_s": 86.95499069768148,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 4
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 10,
+          "actual_s": null,
+          "QR_s": 86.86085532432188,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 4
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 11,
+          "actual_s": null,
+          "QR_s": 86.76671995096227,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 4
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 10,
+          "actual_s": null,
+          "QR_s": 86.92100535542961,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 5
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 11,
+          "actual_s": null,
+          "QR_s": 86.82686998207001,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 5
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 12,
+          "actual_s": null,
+          "QR_s": 86.7327346087104,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 5
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 11,
+          "actual_s": null,
+          "QR_s": 86.88702001317775,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 6
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 12,
+          "actual_s": null,
+          "QR_s": 86.79288463981814,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 6
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 13,
+          "actual_s": null,
+          "QR_s": 86.69874926645855,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 6
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 12,
+          "actual_s": null,
+          "QR_s": 86.85303467092588,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 7
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 13,
+          "actual_s": null,
+          "QR_s": 86.75889929756629,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 7
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 14,
+          "actual_s": null,
+          "QR_s": 86.66476392420668,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 7
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 13,
+          "actual_s": null,
+          "QR_s": 86.81904932867403,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 8
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 14,
+          "actual_s": null,
+          "QR_s": 86.72491395531442,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 8
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 15,
+          "actual_s": null,
+          "QR_s": 86.63077858195481,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 8
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 14,
+          "actual_s": null,
+          "QR_s": 86.78506398642216,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 9
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 15,
+          "actual_s": null,
+          "QR_s": 86.69092861306255,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 9
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 16,
+          "actual_s": null,
+          "QR_s": 86.59679323970295,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 9
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 15,
+          "actual_s": null,
+          "QR_s": 86.75107864417029,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 10
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 16,
+          "actual_s": null,
+          "QR_s": 86.65694327081069,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 10
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 17,
+          "actual_s": null,
+          "QR_s": 86.5628078974511,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 10
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 16,
+          "actual_s": null,
+          "QR_s": 86.71709330191842,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 11
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 17,
+          "actual_s": null,
+          "QR_s": 86.62295792855883,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 11
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 18,
+          "actual_s": null,
+          "QR_s": 86.52882255519923,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 11
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 17,
+          "actual_s": null,
+          "QR_s": 86.68310795966657,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 12
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 18,
+          "actual_s": null,
+          "QR_s": 86.58897258630697,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 12
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 19,
+          "actual_s": null,
+          "QR_s": 86.49483721294736,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 12
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 18,
+          "actual_s": null,
+          "QR_s": 86.6491226174147,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 13
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 19,
+          "actual_s": null,
+          "QR_s": 86.5549872440551,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 13
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 20,
+          "actual_s": null,
+          "QR_s": 86.46085187069549,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 13
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 19,
+          "actual_s": null,
+          "QR_s": 86.61513727516284,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 14
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 20,
+          "actual_s": null,
+          "QR_s": 86.52100190180323,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 14
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 21,
+          "actual_s": null,
+          "QR_s": 86.42686652844363,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 14
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 20,
+          "actual_s": null,
+          "QR_s": 86.58115193291097,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 15
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 21,
+          "actual_s": null,
+          "QR_s": 86.48701655955136,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 15
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 22,
+          "actual_s": null,
+          "QR_s": 86.39288118619177,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 15
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 21,
+          "actual_s": null,
+          "QR_s": 86.5471665906591,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 16
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 22,
+          "actual_s": null,
+          "QR_s": 86.45303121729951,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 16
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 23,
+          "actual_s": null,
+          "QR_s": 86.3588958439399,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 16
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 22,
+          "actual_s": null,
+          "QR_s": 86.51318124840725,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 17
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 23,
+          "actual_s": null,
+          "QR_s": 86.41904587504764,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 17
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 24,
+          "actual_s": null,
+          "QR_s": 86.32491050168804,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 17
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 23,
+          "actual_s": null,
+          "QR_s": 86.47919590615538,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 18
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 24,
+          "actual_s": null,
+          "QR_s": 86.38506053279578,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 18
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 25,
+          "actual_s": null,
+          "QR_s": 86.29092515943617,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 18
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 24,
+          "actual_s": null,
+          "QR_s": 86.44521056390352,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 19
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 25,
+          "actual_s": null,
+          "QR_s": 86.35107519054391,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 19
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 26,
+          "actual_s": null,
+          "QR_s": 86.25693981718432,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 19
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 25,
+          "actual_s": null,
+          "QR_s": 86.41122522165165,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 20
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 26,
+          "actual_s": null,
+          "QR_s": 86.31708984829206,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 20
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 27,
+          "actual_s": null,
+          "QR_s": 86.22295447493245,
+          "mean_s": 84.15575,
+          "eligible": false,
+          "reason": "Awaiting race outcome.",
+          "starting_age": 20
+        }
+      ]
+    },
+    "primary_features": [
+      "1",
+      "(race_lap-10)/10"
+    ],
+    "secondary_features": [
+      "1",
+      "(race_lap-10)/10",
+      "(tyre_age-10)/10",
+      "hard_indicator"
+    ],
+    "scoring_rule": "Primary scores recorded, eligible laps 5--7 for any known slick compound. Secondary selects the grid row matching the actual first-stint starting compound and starting tyre age, before using any target duration. It abstains on Soft, starting ages outside the integer grid 0--20, or targets no longer on the selected starting set or not matching its compound and predicted tyre age. Both models share the same accepted outcomes within each comparison. No replacement target laps are selected.",
+    "limitations": [
+      "Historical Oscar race training has medium and hard observations, with no soft observations. The primary omits compound and can be evaluated on softs, with this lack of training support disclosed. The secondary has no soft prediction.",
+      "The primary omits fuel, traffic, car development, tyre compound and age. The secondary coefficients are descriptive associations rather than measured causal tyre or fuel effects.",
+      "The 2026 generation of cars and tyres can differ systematically from 2023--2025. Tyre-life limits changed from 18 laps in 2023 and 25 in 2025 to 27 in 2026. The same circuit does not guarantee the same lap-time distribution.",
+      "Only three target laps are fixed. Flags, rain, pit crossings, missing timing or deletions can reduce the evaluated denominator, including to zero.",
+      "OpenF1 lap-start timestamps are approximate. Historical eligibility conservatively excludes any recorded yellow/red/safety-car interval overlapping the lap with a one-second buffer. It checks complete sector timing, while FastF1 generated/accuracy flags are unavailable.",
+      "The compound-age grid includes extrapolation outside historical joint support. A grid entry is not evidence that its tyre and race-lap combination occurred in training.",
+      "2023-to-2024 and 2023/24-to-2025 validation uses measured test-race features for the secondary model. Its chronological estimates are retrospective conditional tests."
+    ]
+  }
+}

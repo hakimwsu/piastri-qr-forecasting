@@ -1,0 +1,32 @@
+{
+  "issued_utc": "2026-12-06T12:24:21.648927+00:00",
+  "scheduled_start_utc": "2026-12-06T13:00:00+00:00",
+  "issued_before_race": true,
+  "status": "locked_human_race_prediction",
+  "event": "Abu Dhabi Grand Prix2026",
+  "target": "Final official race classification ordering; provisional live ranks are not final outcomes",
+  "original_user_words": "okay can you start everything for the race and get the live graphs and lap times ready so we can check our predictions? also i predict norris top 3, piastri top 7, and competitors hadjar and verstatpen behing both or at least one in between predicted",
+  "norris": {
+    "maximum_position": 3,
+    "target": "top3"
+  },
+  "piastri": {
+    "maximum_position": 7,
+    "target": "top7"
+  },
+  "rivals": [
+    "HAD",
+    "VER"
+  ],
+  "relational_claim": {
+    "status": "wording_preserved_clarification_pending",
+    "original": "hadjar and verstatpen behing both or at least one in between predicted",
+    "candidate_rules": {
+      "both_behind_both_mclarens": "HAD>max(NOR,PIA) AND VER>max(NOR,PIA)",
+      "at_least_one_between": "min(NOR,PIA)<HAD<max(NOR,PIA) OR min(NOR,PIA)<VER<max(NOR,PIA)"
+    },
+    "combined_rule": null,
+    "note": "Record distinct predicates separately; do not choose a favourable interpretation after results."
+  },
+  "evaluation": "TopN thresholds and relational predicates are scored separately against published final order. Missing publication remains pending. Preserve original issue and any later clarification as separate records."
+}

@@ -1,0 +1,63 @@
+{
+  "reviewed_utc": "2026-12-08T15:51:25.507206+00:00",
+  "scope": "Read-only static integration review of public documentation, scripts, paths and evidence archive structure. Fresh dependency installation and full public notebook execution remain root responsibilities.",
+  "status": "pass_static_no_blockers_pending_fresh_execution",
+  "document_sha256": {
+    "README.md": "872986905ea405872855709d308cd0e31771f81e06329c8f7f683c2d6ea97753",
+    "SOURCES.md": "deb56f09c610920afbfd5e0554ff086a0c33ddf707bff18c4ba594188f5b904d",
+    "AI_USE_RECORD.txt": "61af3a93b308e1a11c8e561cb4f2f387b638ef246760da651e51d40184f0f1bc"
+  },
+  "script_sha256": {
+    "run_notebook.py": "f1aea94bc543cf308f09b85f93e09aa0e601c8b39f8a061b92afbebc3f687b35",
+    "verify_repository.py": "13a587f11a51e45b86bf369d689085e96ce0a828992e5b882f37ffbb262c4881"
+  },
+  "checks": {
+    "all_document_relative_links_resolve": true,
+    "missing_relative_links": [],
+    "script_syntax_valid": true,
+    "documented_no_argument_entrypoints_supported": true,
+    "kernel_manager_retains_explicit_command_python": true,
+    "kernel_manager_behavior_verified_against_nbclient_0_11_source": true,
+    "requirements_cover_runtime_imports": true,
+    "jupyterlab_is_explicit_optional_install": true,
+    "report_source_relative_figure_exists": true,
+    "report_page_count_10_matches_documentation": true,
+    "embedded_archives_and_record_digests_match": true,
+    "embedded_record_counts": [
+      34,
+      6
+    ],
+    "total_embedded_records_match_verifier_40": true,
+    "standalone_notebook_imports": [
+      "IPython",
+      "base64",
+      "collections",
+      "decimal",
+      "hashlib",
+      "io",
+      "json",
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "platform",
+      "sympy",
+      "zipfile"
+    ],
+    "code_cells": 44,
+    "case_claims_checked_against_report_and_final_facts": true,
+    "ordinal_MAE_values_match_60_over_22_and_58_over_22": true,
+    "known_zero_eligibility_and_unknown_eligibility_distinguished": true,
+    "historical_and_saved_forecast_origins_distinguished": true,
+    "AI_and_reference_roles_explicit": true,
+    "no_new_license_grant": true,
+    "reproduction_and_generated_export_directories_ignored": true
+  },
+  "findings": [],
+  "pending_root_checks": [
+    "Finish clean environment package installation.",
+    "Execute the sanitized public notebook using the documented entry point.",
+    "Copy finalized executed notebook, scientific outputs and public verification record before generating PUBLIC_MANIFEST.json.",
+    "Run verify_repository.py against the complete published file set."
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "record_type": "viewing_annotated_event_cases_without_causal_viewing_inference",
+  "as_of_utc": "2026-11-29T04:28:21.051349+00:00",
+  "as_of_pst": "2026-11-28T20:28:21.051349-08:00",
+  "current_plan_source": "Latest student request: Brazil race only; Vegas Grand Prix missed; Qatar FP1 plus Grand Prix; Abu Dhabi qualifying plus Grand Prix.",
+  "prior_diary_note": "The earlier diary is retained unchanged. Its Qatar/Abu Dhabi plans are superseded here only by the latest user request; future viewing remains pending.",
+  "viewing_is_model_feature": false,
+  "causal_viewing_effect_estimated": false,
+  "metric_definitions": {
+    "error": "predicted minus observed, in seconds",
+    "n": "same accepted outcomes for both models within an event",
+    "mae_s": "mean(abs(predicted-observed))",
+    "rmse_s": "sqrt(mean((predicted-observed)^2))",
+    "bias_s": "mean(predicted-observed)",
+    "mape_pct": "100*mean(abs(predicted-observed)/observed), only positive eligible actual durations",
+    "undefined_vs_pending": "n=0 and null errors means evaluated coverage failure; n=null and null errors means pending or no issued forecast."
+  },
+  "comparison_rules": [
+    "Score models on identical accepted target identities within each event.",
+    "Keep event results separate. Do not pool raw lap times from different circuits or session types.",
+    "Report prospective versus retrospective status and exclusions alongside each error metric.",
+    "Viewing is a descriptive diary annotation, not a regression variable, randomized exposure, causal effect or success criterion.",
+    "The cases also differ in circuits, tyres, weather, model design, training information and selection conditions.",
+    "Timing data can be captured or recovered independently of broadcast viewing; keep information cutoffs and provenance."
+  ],
+  "source_files_sha256": {
+    "MATH420_Piastri_Code.py": "029dd4890c5afc605fd9b836e5ea414c1f000beef134fc8dfbb8a0dbb835de62",
+    "MATH420_Piastri_SaoPaulo_Retrospective.json": "747b3d8f9fb0c2d65313dfcf97a75d38255f68ae6d49b41fa4d913c8936d1325",
+    "MATH420_SaoPaulo_Source_Check.json": "d2c8accd6eb740b086cc3cda2e62fd5b35e4024df331eaf3a589f7abecb8d8c1",
+    "MATH420_Piastri_Vegas_2026.json": "b24ca2121e91e36746bd3b5f4f59a0b906351177db6f568a307dface7118d1db",
+    "math420_vegas_runs/issued_20261118T000124975409Z.json": "001b0802e16a47d02b372bbb6da1f82642308da07e5f3e13d495e202a573efd4",
+    "math420_qatar_runs/issued_20261127T044213147762Z.json": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+    "MATH420_Piastri_Qatar_Historical_Data.json": "cc46d3838f9132778379ac9ecee38a6d0bc0156f9357e3e4379085c038b27634",
+    "MATH420_Qatar_Model.py": "ba4efe7c6ea8005766c103133f23250b1696e4cf6c9526dd7d33408e780793cb",
+    "MATH420_Qatar_FP1_Official_Result_2026.json": "562e42dc3e6b22a57163992f97fb35da55cd7793286e85a1e8295eec7e630930",
+    "MATH420_Viewing_Diary_2026.json": "d8d20c81f7ff9e7670e278d0aaa7fdcf3ca3d78e7ad47ec1fcb91a0fcb81f652"
+  },
+  "cases": [
+    {
+      "event_id": "brazil_2026",
+      "event": "2026 Sao Paulo Grand Prix (Brazil)",
+      "viewing_label": "Grand Prix race only",
+      "viewing": {
+        "source": "student self-report",
+        "reported_completed_sessions": [
+          "Race"
+        ],
+        "planned_future_sessions": [],
+        "independently_verified": false
+      },
+      "comparison_status": "scored_retrospective_backtest",
+      "analysis_type": "retrospective_backtest",
+      "training_laps": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "target_laps": [
+        12,
+        13,
+        14
+      ],
+      "target_count_planned": 3,
+      "n_scored": 3,
+      "model_features": [
+        "1",
+        "race_lap - 2"
+      ],
+      "coefficients": [
+        88.76472727272724,
+        -0.25133939393938975
+      ],
+      "training_mean_s": 87.6337,
+      "targets": [
+        {
+          "lap_number": 12,
+          "actual_s": 87.643,
+          "mean_s": 87.6337,
+          "QR_s": 86.25133333333335,
+          "eligible": true,
+          "reason": "",
+          "absolute_error_s": {
+            "mean": 0.00929999999999609,
+            "QR": 1.3916666666666515
+          },
+          "absolute_percentage_error_pct": {
+            "mean": 0.010611229647542974,
+            "QR": 1.5878811390146976
+          }
+        },
+        {
+          "lap_number": 13,
+          "actual_s": 87.774,
+          "mean_s": 87.6337,
+          "QR_s": 85.99999393939396,
+          "eligible": true,
+          "reason": "",
+          "absolute_error_s": {
+            "mean": 0.14029999999999632,
+            "QR": 1.774006060606041
+          },
+          "absolute_percentage_error_pct": {
+            "mean": 0.1598423223277922,
+            "QR": 2.0211065470481477
+          }
+        },
+        {
+          "lap_number": 14,
+          "actual_s": 86.858,
+          "mean_s": 87.6337,
+          "QR_s": 85.74865454545457,
+          "eligible": true,
+          "reason": "",
+          "absolute_error_s": {
+            "mean": 0.7757000000000005,
+            "QR": 1.1093454545454335
+          },
+          "absolute_percentage_error_pct": {
+            "mean": 0.8930668447350854,
+            "QR": 1.2771943339075658
+          }
+        }
+      ],
+      "metrics": {
+        "mean": {
+          "n": 3,
+          "mae_s": 0.30843333333333095,
+          "rmse_s": 0.45514871928488004,
+          "bias_s": 0.2087000000000027,
+          "mape_pct": 0.3545067989034735
+        },
+        "QR": {
+          "n": 3,
+          "mae_s": 1.425006060606042,
+          "rmse_s": 1.4508021863436618,
+          "bias_s": -1.425006060606042,
+          "mape_pct": 1.628727339990137
+        }
+      },
+      "lower_mae_model": "mean",
+      "source_refs": [
+        "MATH420_Piastri_Code.py",
+        "MATH420_Piastri_SaoPaulo_Retrospective.json",
+        "MATH420_SaoPaulo_Source_Check.json"
+      ],
+      "limitations": [
+        "Only three held-out laps in one first stint.",
+        "Calculated after observing the race; not a live-issued forecast.",
+        "A correct QR least-squares solve does not guarantee lower future prediction error."
+      ]
+    },
+    {
+      "event_id": "vegas_2026",
+      "event": "2026 Las Vegas Grand Prix",
+      "viewing_label": "Missed Grand Prix",
+      "viewing": {
+        "source": "student self-report",
+        "grand_prix_watched": false,
+        "other_session_viewing": "not established in this case label",
+        "planned_future_sessions": [],
+        "independently_verified": false
+      },
+      "comparison_status": "unscored_starting_compound_mismatch",
+      "analysis_type": "prospectively_issued_conditional_forecast",
+      "forecast_file": "math420_vegas_runs/issued_20261118T000124975409Z.json",
+      "target_laps": [
+        5,
+        6,
+        7
+      ],
+      "target_count_planned": 3,
+      "scenario_count": 2,
+      "scenario_rows": 6,
+      "n_scored": 0,
+      "observed_starting_compound": "SOFT",
+      "saved_starting_compounds": [
+        "MEDIUM",
+        "HARD"
+      ],
+      "race_timing_recovery": {
+        "lap_durations": 50,
+        "method": "FIA publications recovered after the race"
+      },
+      "targets": [
+        {
+          "lap_number": 5,
+          "compound": "MEDIUM",
+          "tyre_age": 5.0,
+          "actual_s": 98.851,
+          "mean_s": 98.8930909090909,
+          "QR_s": 99.92177390195366,
+          "eligible": false,
+          "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+          "outside_training_range": false,
+          "observed_compound": "SOFT"
+        },
+        {
+          "lap_number": 6,
+          "compound": "MEDIUM",
+          "tyre_age": 6.0,
+          "actual_s": 98.021,
+          "mean_s": 98.8930909090909,
+          "QR_s": 99.8760826156473,
+          "eligible": false,
+          "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+          "outside_training_range": false,
+          "observed_compound": "SOFT"
+        },
+        {
+          "lap_number": 7,
+          "compound": "MEDIUM",
+          "tyre_age": 7.0,
+          "actual_s": 98.2,
+          "mean_s": 98.8930909090909,
+          "QR_s": 99.83039132934097,
+          "eligible": false,
+          "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+          "outside_training_range": false,
+          "observed_compound": "SOFT"
+        },
+        {
+          "lap_number": 5,
+          "compound": "HARD",
+          "tyre_age": 5.0,
+          "actual_s": 98.851,
+          "mean_s": 98.24421874999999,
+          "QR_s": 99.95635854668228,
+          "eligible": false,
+          "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+          "outside_training_range": true,
+          "observed_compound": "SOFT"
+        },
+        {
+          "lap_number": 6,
+          "compound": "HARD",
+          "tyre_age": 6.0,
+          "actual_s": 98.021,
+          "mean_s": 98.24421874999999,
+          "QR_s": 99.91066726037593,
+          "eligible": false,
+          "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+          "outside_training_range": true,
+          "observed_compound": "SOFT"
+        },
+        {
+          "lap_number": 7,
+          "compound": "HARD",
+          "tyre_age": 7.0,
+          "actual_s": 98.2,
+          "mean_s": 98.24421874999999,
+          "QR_s": 99.8649759740696,
+          "eligible": false,
+          "reason": "Pirelli confirms a SOFT starting stint. The saved scenario assumes a fresh MEDIUM or HARD starting set.",
+          "outside_training_range": false,
+          "observed_compound": "SOFT"
+        }
+      ],
+      "metrics": {
+        "mean": {
+          "n": 0,
+          "mae_s": null,
+          "rmse_s": null,
+          "bias_s": null,
+          "mape_pct": null
+        },
+        "QR": {
+          "n": 0,
+          "mae_s": null,
+          "rmse_s": null,
+          "bias_s": null,
+          "mape_pct": null
+        }
+      },
+      "scenario_evaluations": [
+        {
+          "compound": "MEDIUM",
+          "n_scored": 0,
+          "metrics": {
+            "mean": {
+              "n": 0,
+              "mae_s": null,
+              "rmse_s": null,
+              "bias_s": null,
+              "mape_pct": null
+            },
+            "QR": {
+              "n": 0,
+              "mae_s": null,
+              "rmse_s": null,
+              "bias_s": null,
+              "mape_pct": null
+            }
+          }
+        },
+        {
+          "compound": "HARD",
+          "n_scored": 0,
+          "metrics": {
+            "mean": {
+              "n": 0,
+              "mae_s": null,
+              "rmse_s": null,
+              "bias_s": null,
+              "mape_pct": null
+            },
+            "QR": {
+              "n": 0,
+              "mae_s": null,
+              "rmse_s": null,
+              "bias_s": null,
+              "mape_pct": null
+            }
+          }
+        }
+      ],
+      "lower_mae_model": null,
+      "source_refs": [
+        "MATH420_Piastri_Vegas_2026.json",
+        "math420_vegas_runs/issued_20261118T000124975409Z.json"
+      ],
+      "limitations": [
+        "All target durations exist, but none satisfy either frozen starting-compound scenario.",
+        "MAE, RMSE, bias and MAPE are undefined, not zero.",
+        "Six alternative scenario rows describe three numbered laps; they are not six independent outcomes.",
+        "Post-race data recovery does not turn an unsupported scenario into a valid prospective comparison."
+      ]
+    },
+    {
+      "event_id": "qatar_2026",
+      "event": "2026 Qatar Grand Prix",
+      "viewing_label": "FP1 watched + Grand Prix planned",
+      "viewing": {
+        "source": "student self-report and latest future plan",
+        "reported_completed_sessions": [
+          "FP1"
+        ],
+        "planned_future_sessions": [
+          "Race"
+        ],
+        "independently_verified": false
+      },
+      "comparison_status": "issued_awaiting_race_observations",
+      "analysis_type": "prospectively_issued_race_lap_forecast",
+      "forecast_file": "math420_qatar_runs/issued_20261127T044213147762Z.json",
+      "forecast_issued_at_utc": "2026-11-27T04:42:13.147762+00:00",
+      "race_start_utc": "2026-11-29T16:00:00+00:00",
+      "target_laps": [
+        5,
+        6,
+        7
+      ],
+      "target_count_planned": 3,
+      "n_scored": null,
+      "model_features": [
+        "1",
+        "(race_lap-10)/10"
+      ],
+      "targets": [
+        {
+          "lap_number": 5,
+          "compound": null,
+          "tyre_age": null,
+          "actual_s": null,
+          "QR_s": 87.59248620587078,
+          "mean_s": 85.6747777777778,
+          "eligible": null,
+          "reason": "Awaiting race outcome.",
+          "outcome_status": "pending_future_race"
+        },
+        {
+          "lap_number": 6,
+          "compound": null,
+          "tyre_age": null,
+          "actual_s": null,
+          "QR_s": 87.51863802068138,
+          "mean_s": 85.6747777777778,
+          "eligible": null,
+          "reason": "Awaiting race outcome.",
+          "outcome_status": "pending_future_race"
+        },
+        {
+          "lap_number": 7,
+          "compound": null,
+          "tyre_age": null,
+          "actual_s": null,
+          "QR_s": 87.44478983549197,
+          "mean_s": 85.6747777777778,
+          "eligible": null,
+          "reason": "Awaiting race outcome.",
+          "outcome_status": "pending_future_race"
+        }
+      ],
+      "metrics": {
+        "mean": {
+          "n": null,
+          "mae_s": null,
+          "rmse_s": null,
+          "bias_s": null,
+          "mape_pct": null
+        },
+        "QR": {
+          "n": null,
+          "mae_s": null,
+          "rmse_s": null,
+          "bias_s": null,
+          "mape_pct": null
+        }
+      },
+      "lower_mae_model": null,
+      "secondary_forecast": {
+        "status": "conditional_grid_issued_awaiting_race_observations",
+        "scoring_rule": "Primary scores recorded, eligible laps 5--7 for any known slick compound. Secondary selects the grid row matching the actual first-stint starting compound and starting tyre age, before using any target duration. It abstains on Soft, starting ages outside the integer grid 0--20, or targets no longer on the selected starting set or not matching its compound and predicted tyre age. Both models share the same accepted outcomes within each comparison. No replacement target laps are selected.",
+        "metrics": {
+          "mean": {
+            "n": null,
+            "mae_s": null,
+            "rmse_s": null,
+            "bias_s": null,
+            "mape_pct": null
+          },
+          "QR": {
+            "n": null,
+            "mae_s": null,
+            "rmse_s": null,
+            "bias_s": null,
+            "mape_pct": null
+          }
+        }
+      },
+      "additional_session_context": {
+        "session": "FP1",
+        "official_classification": {
+          "position": 5,
+          "number": 81,
+          "name": "Oscar Piastri",
+          "best_lap_s": 84.077,
+          "best_lap_clock": "1:24.077",
+          "laps": 30,
+          "gap_to_fastest_s": 0.86,
+          "interval_to_preceding_s": 0.01
+        },
+        "hypothesis_evaluation": {
+          "H1": {
+            "prediction": "Oscar fastest in FP1",
+            "criterion": "Official timed classification position equals 1",
+            "official_score": "miss",
+            "matched": false
+          },
+          "H2": {
+            "prediction": "Oscar timed FP1 rank in {7,2,5}",
+            "candidate_ranks": [
+              7,
+              2,
+              5
+            ],
+            "criterion": "Official timed classification position belongs to the saved set",
+            "official_score": "hit",
+            "matched": true,
+            "interpretation": "One unweighted set prediction; not three independent tests or a probability forecast."
+          }
+        },
+        "scope": "Rank hypotheses are separate from QR race-lap-duration forecasts; a three-rank set is one set prediction.",
+        "source_ref": "MATH420_Qatar_FP1_Official_Result_2026.json"
+      },
+      "source_refs": [
+        "math420_qatar_runs/issued_20261127T044213147762Z.json",
+        "MATH420_Piastri_Qatar_Historical_Data.json",
+        "MATH420_Qatar_Model.py",
+        "MATH420_Qatar_FP1_Official_Result_2026.json"
+      ],
+      "limitations": [
+        "The Grand Prix has not occurred at this snapshot time; planned viewing is not completed viewing.",
+        "Qatar practice/qualifying durations are not race-lap outcomes and cannot score this forecast.",
+        "Historical Oscar race training has medium and hard observations, with no soft observations. The primary omits compound and can be evaluated on softs, with this lack of training support disclosed. The secondary has no soft prediction.",
+        "The primary omits fuel, traffic, car development, tyre compound and age. The secondary coefficients are descriptive associations rather than measured causal tyre or fuel effects.",
+        "The 2026 generation of cars and tyres can differ systematically from 2023--2025. Tyre-life limits changed from 18 laps in 2023 and 25 in 2025 to 27 in 2026. The same circuit does not guarantee the same lap-time distribution.",
+        "Only three target laps are fixed. Flags, rain, pit crossings, missing timing or deletions can reduce the evaluated denominator, including to zero.",
+        "OpenF1 lap-start timestamps are approximate. Historical eligibility conservatively excludes any recorded yellow/red/safety-car interval overlapping the lap with a one-second buffer. It checks complete sector timing, while FastF1 generated/accuracy flags are unavailable.",
+        "The compound-age grid includes extrapolation outside historical joint support. A grid entry is not evidence that its tyre and race-lap combination occurred in training.",
+        "2023-to-2024 and 2023/24-to-2025 validation uses measured test-race features for the secondary model. Its chronological estimates are retrospective conditional tests."
+      ]
+    },
+    {
+      "event_id": "abu_dhabi_2026",
+      "event": "2026 Abu Dhabi Grand Prix",
+      "viewing_label": "Qualifying + Grand Prix planned",
+      "viewing": {
+        "source": "student future viewing plan",
+        "reported_completed_sessions": [],
+        "planned_future_sessions": [
+          "Qualifying",
+          "Race"
+        ],
+        "independently_verified": false
+      },
+      "comparison_status": "forecast_not_yet_issued",
+      "analysis_type": "future_case_plan",
+      "forecast_file": null,
+      "forecast_issued_at_utc": null,
+      "target_laps": null,
+      "target_count_planned": null,
+      "n_scored": null,
+      "targets": [],
+      "metrics": {
+        "mean": {
+          "n": null,
+          "mae_s": null,
+          "rmse_s": null,
+          "bias_s": null,
+          "mape_pct": null
+        },
+        "QR": {
+          "n": null,
+          "mae_s": null,
+          "rmse_s": null,
+          "bias_s": null,
+          "mape_pct": null
+        }
+      },
+      "lower_mae_model": null,
+      "source_refs": [],
+      "limitations": [
+        "No Abu Dhabi numerical forecast or target-lap protocol has been issued in this project snapshot.",
+        "Qualifying and race viewing are plans until reported afterward.",
+        "Freeze a new forecast, information cutoff, target identities and eligibility rules before the target outcomes."
+      ]
+    }
+  ]
+}

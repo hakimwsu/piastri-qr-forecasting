@@ -1,0 +1,75 @@
+{
+  "as_of_utc": "2026-11-29T17:41:30.291116+00:00",
+  "status": "provisional_arithmetic_on_observed_targets_not_final_eligible_scores",
+  "scope": "All three observed fixed targets 5,6,7; eligibility not applied or presumed. Final accepted sample and final metrics remain null.",
+  "forecast_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+  "selection_sha256": "d44c63b4ede6cb1381162e96c9460d1bbe7baa7e297745bfd0c1af60f64a3fc0",
+  "observed_n": 3,
+  "accepted_n": null,
+  "final_metrics": null,
+  "comparisons": {
+    "primary": {
+      "mean": {
+        "forecast_minus_observed_s": [
+          -3.0682222222221895,
+          -3.066222222222194,
+          -2.9982222222221964
+        ],
+        "observed_target_mean_absolute_difference_s": 3.0442222222221935,
+        "observed_target_root_mean_square_difference_s": 3.044396098561765,
+        "observed_target_mean_signed_difference_s": -3.0442222222221935
+      },
+      "QR": {
+        "forecast_minus_observed_s": [
+          -1.1505137941292105,
+          -1.2223619793186202,
+          -1.2282101645080274
+        ],
+        "observed_target_mean_absolute_difference_s": 1.2003619793186193,
+        "observed_target_root_mean_square_difference_s": 1.200881760369738,
+        "observed_target_mean_signed_difference_s": -1.2003619793186193
+      }
+    },
+    "secondary": {
+      "mean": {
+        "forecast_minus_observed_s": [
+          -2.3616976744186218,
+          -2.3596976744186264,
+          -2.2916976744186286
+        ],
+        "observed_target_mean_absolute_difference_s": 2.3376976744186257,
+        "observed_target_root_mean_square_difference_s": 2.337924097067507,
+        "observed_target_mean_signed_difference_s": -2.3376976744186257
+      },
+      "QR": {
+        "forecast_minus_observed_s": [
+          -1.0594236937616728,
+          -1.1515590671212834,
+          -1.1776944404808773
+        ],
+        "observed_target_mean_absolute_difference_s": 1.1295590671212778,
+        "observed_target_root_mean_square_difference_s": 1.130697578652582,
+        "observed_target_mean_signed_difference_s": -1.1295590671212778
+      }
+    }
+  },
+  "observed_input_audit": "math420_qatar_race_verification/audit_20261129T173635616681Z.json",
+  "observed_input_audit_sha256": "4aaea2cc8c9ce8cbcd5611ebaddcda52739811fc601a68addfb27a7bd4aa1cb5",
+  "observed_targets": [
+    {
+      "lap_number": 5,
+      "actual_s": 88.743,
+      "formal_eligible": null
+    },
+    {
+      "lap_number": 6,
+      "actual_s": 88.741,
+      "formal_eligible": null
+    },
+    {
+      "lap_number": 7,
+      "actual_s": 88.673,
+      "formal_eligible": null
+    }
+  ]
+}

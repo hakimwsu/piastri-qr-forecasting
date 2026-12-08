@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "record_type": "student_qualitative_race_classification_predictions",
+  "issued_at_utc": "2026-11-29T14:58:27.977628+00:00",
+  "event": "2026 Qatar Grand Prix",
+  "session": "Race",
+  "scheduled_start_utc": "2026-11-29T16:00:00+00:00",
+  "issued_before_scheduled_race_start": true,
+  "user_statement": "okay my predictions will be hamilton top 3, piastri top 10, and lando on podium, if not lando, antonelli top 3, if not antonelli top 3 then leclerc top 3.",
+  "predictions": [
+    {
+      "id": "H1",
+      "driver": "Lewis Hamilton",
+      "acronym": "HAM",
+      "criterion": "Official final classification position in {1,2,3}",
+      "target": "podium",
+      "official_score": null
+    },
+    {
+      "id": "H2",
+      "driver": "Oscar Piastri",
+      "acronym": "PIA",
+      "criterion": "Official final classification position in {1,2,3,4,5,6,7,8,9,10}",
+      "target": "top 10",
+      "official_score": null
+    },
+    {
+      "id": "H3",
+      "primary": {
+        "driver": "Lando Norris",
+        "acronym": "NOR",
+        "criterion": "Official final classification position in {1,2,3}",
+        "official_score": null
+      },
+      "ordered_fallbacks": [
+        {
+          "activate_if": "Norris is not on the podium",
+          "driver": "Kimi Antonelli",
+          "acronym": "ANT",
+          "criterion": "Official final classification position in {1,2,3}",
+          "official_score": null
+        },
+        {
+          "activate_if": "Neither Norris nor Antonelli is on the podium",
+          "driver": "Charles Leclerc",
+          "acronym": "LEC",
+          "criterion": "Official final classification position in {1,2,3}",
+          "official_score": null
+        }
+      ],
+      "primary_official_score": null,
+      "chain_official_score": null,
+      "scoring_note": "Evaluate the Norris primary separately from the ordered fallback chain. A fallback success does not make the Norris primary correct. The chain is one broad prediction that at least one of NOR, ANT or LEC makes the podium; do not count the three names as three independent successful picks."
+    }
+  ],
+  "probabilities_assigned": false,
+  "evaluation_source": "Published official final race classification, preserving any later correction with a new outcome record. Do not score old qualifying or a provisional live board as final.",
+  "QR_model_scope": "Separate from the frozen QR race-lap-duration forecasts; no QR forecasts, source data, target laps or eligibility rules are changed.",
+  "viewing_scope": "These are race-result predictions, not evidence that viewing changes driver performance."
+}

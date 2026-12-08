@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "event": "2026 Qatar Grand Prix",
+  "session": "Race",
+  "recorded_utc": "2026-11-29T16:11:50.041590+00:00",
+  "selection": {
+    "index_file": "[private local path]/race_student_prediction_index.json",
+    "index_sha256": "cf7669d7cfd3d0fbbddd7dfaa1474b95cdd012c3e46f6a7f1905709cfe7eb187",
+    "forecast_file": "math420_qatar_runs/user_race_order_20261129T150433109718Z.json",
+    "forecast_sha256": "a18b8412ba03ff212926ef92915e7e29793a28c74d1424761273153746687c62",
+    "issued_at_utc": "2026-11-29T15:04:33.109718+00:00",
+    "prior_versions_not_scored": [
+      {
+        "file": "[private local path]/user_race_predictions_20261129T145827977628Z.json",
+        "project_relative_file": "math420_qatar_runs/user_race_predictions_20261129T145827977628Z.json",
+        "sha256": "10abff72fb1ee605b69aae5e4b2501580d9c7d0dba7aff4b039ae9be1bad3e3d",
+        "issued_at_utc": "2026-11-29T14:58:27.977628+00:00",
+        "recorded_before_scheduled_start": true
+      }
+    ],
+    "version_policy": "Preserve and label both versions by their pre-race issue times. Use this latest order for the current forecast evaluation; do not choose whichever version scores best afterward."
+  },
+  "prediction_unit": "One ordered top-ten forecast, with ten specified positions; not ten independent hypotheses.",
+  "status": "pending_published_official_final_classification",
+  "official_scores": null,
+  "interpretation": "Two descriptive counts for one ordered forecast, not independent tests or calibrated probabilities. Earlier qualitative versions are historical, not alternate headline scores. QR lap-time models are unchanged."
+}

@@ -1,0 +1,48 @@
+{
+  "status": "unscorable_starting_compound_and_freshness_mismatch",
+  "n": 0,
+  "target_laps": [
+    5,
+    6,
+    7
+  ],
+  "actual_starting_compound": "SOFT",
+  "actual_starting_set_fresh": false,
+  "first_pit_entry_lap": 34,
+  "following_compound": "MEDIUM",
+  "following_set_fresh": true,
+  "scenario_selected": null,
+  "metrics": {
+    "QR": {
+      "n": 0,
+      "MAE_seconds": null,
+      "RMSE_seconds": null,
+      "bias_seconds": null
+    }
+  },
+  "targets": [
+    {
+      "lap_number": 5,
+      "actual_seconds": 89.4,
+      "eligible": false,
+      "error_seconds": null,
+      "reason": "Authoritative Pirelli report confirms used SOFT start; frozen scenarios require a fresh MEDIUM or HARD starting set."
+    },
+    {
+      "lap_number": 6,
+      "actual_seconds": 89.586,
+      "eligible": false,
+      "error_seconds": null,
+      "reason": "Authoritative Pirelli report confirms used SOFT start; frozen scenarios require a fresh MEDIUM or HARD starting set."
+    },
+    {
+      "lap_number": 7,
+      "actual_seconds": 89.683,
+      "eligible": false,
+      "error_seconds": null,
+      "reason": "Authoritative Pirelli report confirms used SOFT start; frozen scenarios require a fresh MEDIUM or HARD starting set."
+    }
+  ],
+  "later_lap_substitution": false,
+  "source_url": "https://press.pirelli.com/verstappen-takes-abu-dhabi-win-with-a-two-stop-strategy/"
+}

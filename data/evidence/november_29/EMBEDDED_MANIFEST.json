@@ -1,0 +1,206 @@
+[
+  {
+    "alias": "brazil",
+    "file": "MATH420_Piastri_SaoPaulo_Retrospective.json",
+    "sha256": "747b3d8f9fb0c2d65313dfcf97a75d38255f68ae6d49b41fa4d913c8936d1325",
+    "bytes": 81847
+  },
+  {
+    "alias": "brazil_source_check",
+    "file": "MATH420_SaoPaulo_Source_Check.json",
+    "sha256": "d2c8accd6eb740b086cc3cda2e62fd5b35e4024df331eaf3a589f7abecb8d8c1",
+    "bytes": 864
+  },
+  {
+    "alias": "vegas_history",
+    "file": "MATH420_Piastri_Historical_Data.json",
+    "sha256": "4815a78aaeaca61e9080c80ad5dff6b0add9af8a478d0b8c7c0a515d83dcd7a0",
+    "bytes": 641290
+  },
+  {
+    "alias": "vegas_actual",
+    "file": "MATH420_Piastri_Vegas_2026.json",
+    "sha256": "b24ca2121e91e36746bd3b5f4f59a0b906351177db6f568a307dface7118d1db",
+    "bytes": 16556
+  },
+  {
+    "alias": "vegas_issue",
+    "file": "math420_vegas_runs/issued_20261118T000124975409Z.json",
+    "sha256": "001b0802e16a47d02b372bbb6da1f82642308da07e5f3e13d495e202a573efd4",
+    "bytes": 2914
+  },
+  {
+    "alias": "qatar_history",
+    "file": "MATH420_Piastri_Qatar_Historical_Data.json",
+    "sha256": "cc46d3838f9132778379ac9ecee38a6d0bc0156f9357e3e4379085c038b27634",
+    "bytes": 530312
+  },
+  {
+    "alias": "qatar_issue",
+    "file": "math420_qatar_runs/issued_20261127T044213147762Z.json",
+    "sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+    "bytes": 62685
+  },
+  {
+    "alias": "qatar_selection",
+    "file": "math420_qatar_race_snapshots/secondary_selection_20261129T160506174066Z.json",
+    "sha256": "55870dd9ee387e1a22640fb9263109e1ad91c4e2faf2239414434d8bd4cfdf23",
+    "bytes": 3292
+  },
+  {
+    "alias": "qatar_capture",
+    "file": "math420_qatar_race_live/MATH420_Qatar_Race_Live_Graphs.json",
+    "sha256": "dccaaa623cc91457ad8389b532de8b73a938e2021bb0fd6a157db8dabc7339bf",
+    "bytes": 188156
+  },
+  {
+    "alias": "qatar_summary",
+    "file": "math420_qatar_race_live/MATH420_Qatar_Captured_Race_Summary.json",
+    "sha256": "27df4ebc43cd8829ca9ff5619a43bc9a159093f870dc24ccd1c83359d14e9d02",
+    "bytes": 2544
+  },
+  {
+    "alias": "qatar_observed_diagnostics",
+    "file": "math420_qatar_race_live/observed_target_diagnostics_provisional.json",
+    "sha256": "3c7dc4052f4fa49df2c2f0f68246dc2abbf9a7d32130c18b6d75fdc2821a8d6a",
+    "bytes": 2722
+  },
+  {
+    "alias": "qatar_target_audit",
+    "file": "math420_qatar_race_verification/audit_20261129T173635616681Z.json",
+    "sha256": "e0852b22f188a1d17c1b36b2c4eae641865729c42f02e0077ce4a79e33189732",
+    "bytes": 37140
+  },
+  {
+    "alias": "qatar_classification",
+    "file": "math420_qatar_race_verification/Qatar_2026_Provisional_Classification_Doc46_Normalized_20261129T174646362127Z.json",
+    "sha256": "070719fa6fdd3689db2d114f161cc31163eab13636ad2b452d2fad1febf1532a",
+    "bytes": 14694
+  },
+  {
+    "alias": "qatar_classification_source",
+    "file": "math420_qatar_race_verification/FIA_Doc46_Qatar_2026_Provisional_Race_Classification_20261129T174549654188Z.source.json",
+    "sha256": "7ef7e184a9a4b96a19ddcd4bae8a58e55d1a34348d9d30c387a26c2515fb87d8",
+    "bytes": 1100
+  },
+  {
+    "alias": "constructors",
+    "file": "math420_qatar_race_verification/constructor_points_after_qatar_provisional.json",
+    "sha256": "b8f52fd9aec6311b7d377a62e075281b95152e614c3ab5983e399a65c5199271",
+    "bytes": 2689
+  },
+  {
+    "alias": "rank_diagnostics",
+    "file": "math420_qatar_race_verification/timing_board_order_diagnostic_provisional.json",
+    "sha256": "1a198af39ba0f43d8994754062dcfaf9bd76b6a7a489843a249dda9033aad4ed",
+    "bytes": 2153
+  },
+  {
+    "alias": "fp1_capture_summary",
+    "file": "MATH420_Qatar_FP1_2026.json",
+    "sha256": "77e8093bd10a3698efa6b03ddf2f7b19ee51515962ac8768abcb072204be6de7",
+    "bytes": 3874
+  },
+  {
+    "alias": "fp1_official",
+    "file": "MATH420_Qatar_FP1_Official_Result_2026.json",
+    "sha256": "562e42dc3e6b22a57163992f97fb35da55cd7793286e85a1e8295eec7e630930",
+    "bytes": 3087
+  },
+  {
+    "alias": "fp1_series",
+    "file": "math420_qatar_fp1_capture/observed_series.json",
+    "sha256": "1571de6d79384437a2e54cac36e82052986725ea2e89d1ae777508c2f4064d24",
+    "bytes": 80779
+  },
+  {
+    "alias": "fp1_laps",
+    "file": "math420_qatar_fp1_capture/recovered_laps.json",
+    "sha256": "c464f8da0f317b094302781e469e36fd75dedbc982466f5facd4fa7171f5a5ea",
+    "bytes": 49137
+  },
+  {
+    "alias": "fp1_hypotheses",
+    "file": "math420_qatar_runs/user_predictions_20261127T122634471680Z.json",
+    "sha256": "4c6ab270c06e147288f84fafee59457d64f9aa4da97abdc89e8b1ba0df11be89",
+    "bytes": 3876
+  },
+  {
+    "alias": "latest_human_order",
+    "file": "math420_qatar_runs/user_race_order_20261129T150433109718Z.json",
+    "sha256": "a18b8412ba03ff212926ef92915e7e29793a28c74d1424761273153746687c62",
+    "bytes": 3402
+  },
+  {
+    "alias": "earlier_podium_hypotheses",
+    "file": "math420_qatar_runs/user_race_predictions_20261129T145827977628Z.json",
+    "sha256": "10abff72fb1ee605b69aae5e4b2501580d9c7d0dba7aff4b039ae9be1bad3e3d",
+    "bytes": 2688
+  },
+  {
+    "alias": "rank_scoring_pending",
+    "file": "math420_qatar_runs/race_order_scoring_pending_20261129.json",
+    "sha256": "a6f2aba84e4833c34d75ca539b4c04c28ab035200b15612c33ea64b3a1f16270",
+    "bytes": 1647
+  },
+  {
+    "alias": "fp1_fp2_audit",
+    "file": "Piastri_FP1_FP2_Recency_Audit_2026-11-28.json",
+    "sha256": "eeae1275d0a3075eb1f312ada7935ad2681f89294c0df543792b47dca8c6c456",
+    "bytes": 55643
+  },
+  {
+    "alias": "viewing_diary",
+    "file": "MATH420_Viewing_Diary_2026.json",
+    "sha256": "d8d20c81f7ff9e7670e278d0aaa7fdcf3ca3d78e7ad47ec1fcb91a0fcb81f652",
+    "bytes": 3442
+  },
+  {
+    "alias": "viewing_plan",
+    "file": "MATH420_Viewing_Case_Plan_2026-11-28.json",
+    "sha256": "adc3bb7719abb7c4d220511fd86eb8aa47d333f619747768d683e0a512b21061",
+    "bytes": 6558
+  },
+  {
+    "alias": "viewing_context_analysis",
+    "file": "MATH420_Viewing_Case_Analysis_2026-11-28.json",
+    "sha256": "3c9b9516e20f3776a3171268ee26636e16bfa5863cd3f951d95e114a1d6705f1",
+    "bytes": 20374
+  },
+  {
+    "alias": "abu_observations",
+    "file": "math420_abu_dhabi_preparation/Abu_Dhabi_FIA_2023_2025_Observations_20261129T175119336908Z.json",
+    "sha256": "b13a9bc1b8b032fd4a59e46b737a11a4d9764273f4defdee7e57a4a5796da99c",
+    "bytes": 162619
+  },
+  {
+    "alias": "abu_recovery",
+    "file": "math420_abu_dhabi_preparation/recovery_summary_20261129T175119336908Z.json",
+    "sha256": "dbf0f24bf8d8d20b18dd13059ade76f73b6aa64abcf0024056b0de0dbab5a87a",
+    "bytes": 8736
+  },
+  {
+    "alias": "project_status",
+    "file": "PROJECT_STATUS_2026-11-29.json",
+    "sha256": "13a5faf8a3d710e83685b366167bbee3db7b5f4756851c3ff0cb811a32253615",
+    "bytes": 1101
+  },
+  {
+    "alias": "book_references",
+    "file": "evidence/bookshelf_reference_check.json",
+    "sha256": "df463fd0c3cceab578f74a217f214ee6ba6d544a8fb400e52af2b29dc5ad6183",
+    "bytes": 2659
+  },
+  {
+    "alias": "constructor_baseline",
+    "file": "evidence/constructor_context/baseline_before_qatar_2026.json",
+    "sha256": "df55d63d05cb654d101cdd622b874d1f2f4e3e6d0c3c0cf8dd0888273b301cb8",
+    "bytes": 7347
+  },
+  {
+    "alias": "countback_reference",
+    "file": "evidence/constructor_context/rule_link_check.json",
+    "sha256": "1b285bd2b80eae417b061426b8a13d5e1d0c2d6d1bf287c8f63ee79f8ec74260",
+    "bytes": 537
+  }
+]

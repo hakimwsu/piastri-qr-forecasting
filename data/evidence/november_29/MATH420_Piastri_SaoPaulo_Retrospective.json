@@ -1,0 +1,2013 @@
+{
+  "label": "RETROSPECTIVE BACKTEST — calculated after observed race, not live-issued forecast",
+  "analysis_type": "retrospective_backtest",
+  "protocol": "retrospective-v01-original-first10-consecutive-next3",
+  "generated_utc": "2026-11-08T18:41:34.350034+00:00",
+  "event": "2026 Sao Paulo Grand Prix",
+  "driver": "PIA",
+  "driver_number": 81,
+  "training_rule": "Earliest ten consecutive eligible first-stint laps, constant compound and rainfall proxy",
+  "target_rule": "Literal next three race laps; affected or missing targets retain their positions",
+  "records": [
+    {
+      "lap_number": 1,
+      "time_seconds": null,
+      "start_utc": null,
+      "end_utc": null,
+      "eligible": false,
+      "metadata_complete": false,
+      "stint": 0,
+      "compound": "UNKNOWN",
+      "rainfall_state": "unknown",
+      "reasons": [
+        "numeric lap 1 time was not supplied by the feed",
+        "Opening lap",
+        "Missing or invalid completed lap time",
+        "Incomplete condition metadata",
+        "Unknown compound",
+        "Unknown rainfall proxy"
+      ],
+      "reason": "numeric lap 1 time was not supplied by the feed; Opening lap; Missing or invalid completed lap time; Incomplete condition metadata; Unknown compound; Unknown rainfall proxy",
+      "provenance": {
+        "session_id": 11412,
+        "driver_number": "81",
+        "provider": "preserved journal availability audit"
+      },
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 2,
+      "time_seconds": 89.631,
+      "start_utc": "2026-11-08T17:04:59.615000+00:00",
+      "end_utc": "2026-11-08T17:06:29.246000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:06:29.246000+00:00",
+        "received_utc": "2026-11-08T17:06:31.342275+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 2676
+        },
+        "patch_sha256": "1f4c458a4a7d03076326ef67cdf25b1f19d72c99a5fefa05496b65d86c8e1501",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 3,
+      "time_seconds": 88.292,
+      "start_utc": "2026-11-08T17:06:29.097000+00:00",
+      "end_utc": "2026-11-08T17:07:57.389000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:07:57.389000+00:00",
+        "received_utc": "2026-11-08T17:07:59.557830+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 3718
+        },
+        "patch_sha256": "414d8472564ee112a0ba422d071beebc81ed76c48d91e5e8d23abb3ee3e8457d",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 4,
+      "time_seconds": 87.976,
+      "start_utc": "2026-11-08T17:07:57.429000+00:00",
+      "end_utc": "2026-11-08T17:09:25.405000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:09:25.405000+00:00",
+        "received_utc": "2026-11-08T17:09:27.881752+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 4775
+        },
+        "patch_sha256": "f97632b825c6f6667870274c6a4f963af31dba56936faca33c81e1eec042df3f",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 5,
+      "time_seconds": 88.366,
+      "start_utc": "2026-11-08T17:09:25.479000+00:00",
+      "end_utc": "2026-11-08T17:10:53.845000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:10:53.845000+00:00",
+        "received_utc": "2026-11-08T17:10:56.400018+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 5821
+        },
+        "patch_sha256": "cd493409e6e4860a8e56da506d6b24d633c94d959e720a4d185d6f64ab90d2e6",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 6,
+      "time_seconds": 87.673,
+      "start_utc": "2026-11-08T17:10:53.839000+00:00",
+      "end_utc": "2026-11-08T17:12:21.512000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:12:21.512000+00:00",
+        "received_utc": "2026-11-08T17:12:24.504185+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 6859
+        },
+        "patch_sha256": "27f568104ae2ed73be3043f43e93265f9569f5feb94f6035386c1eec5a265e87",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 7,
+      "time_seconds": 86.85,
+      "start_utc": "2026-11-08T17:12:21.427000+00:00",
+      "end_utc": "2026-11-08T17:13:48.277000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:13:48.277000+00:00",
+        "received_utc": "2026-11-08T17:13:50.570607+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 7877
+        },
+        "patch_sha256": "9efa621f41770534600eed40cab7a3c7a048cc49e51238d97f6019bdfcf7899e",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 8,
+      "time_seconds": 86.51,
+      "start_utc": "2026-11-08T17:13:48.308000+00:00",
+      "end_utc": "2026-11-08T17:15:14.818000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:15:14.818000+00:00",
+        "received_utc": "2026-11-08T17:15:17.024750+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 8903
+        },
+        "patch_sha256": "18225996825d2f78af90b25bd4283089a3cf15e50c631bdee3ea1fb2cb36d823",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 9,
+      "time_seconds": 86.423,
+      "start_utc": "2026-11-08T17:15:14.789000+00:00",
+      "end_utc": "2026-11-08T17:16:41.212000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:16:41.212000+00:00",
+        "received_utc": "2026-11-08T17:16:43.356671+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 9919
+        },
+        "patch_sha256": "df0b3940f5cd0506e7b54fea27b5adb77a842145c14afc42c5abfb5a6e626b8c",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 10,
+      "time_seconds": 87.068,
+      "start_utc": "2026-11-08T17:16:41.248000+00:00",
+      "end_utc": "2026-11-08T17:18:08.316000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:18:08.316000+00:00",
+        "received_utc": "2026-11-08T17:18:10.387312+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 10937
+        },
+        "patch_sha256": "dd2e6abe368b1c45279f0e26e32ff5e22aa00c067c9e1d9bac75fd5ea3280c8e",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 11,
+      "time_seconds": 87.548,
+      "start_utc": "2026-11-08T17:18:08.309000+00:00",
+      "end_utc": "2026-11-08T17:19:35.857000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:19:35.857000+00:00",
+        "received_utc": "2026-11-08T17:19:37.959655+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 11961
+        },
+        "patch_sha256": "ea7b518bb3d6cab90fce9abe617be221ad9850fcaf18877169e7662d4c2a42b9",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 12,
+      "time_seconds": 87.643,
+      "start_utc": "2026-11-08T17:19:35.821000+00:00",
+      "end_utc": "2026-11-08T17:21:03.464000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:21:03.464000+00:00",
+        "received_utc": "2026-11-08T17:21:05.685391+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 12987
+        },
+        "patch_sha256": "db6f777edf0ca5a29bfc358aa4947d1b098a2db2b5890d0650917606214e9ca9",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 13,
+      "time_seconds": 87.774,
+      "start_utc": "2026-11-08T17:21:03.612000+00:00",
+      "end_utc": "2026-11-08T17:22:31.386000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:22:31.386000+00:00",
+        "received_utc": "2026-11-08T17:22:33.627134+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 14001
+        },
+        "patch_sha256": "93e5f26b95bce3eecf57cf7f80eeda770e0299724057284a0d09d35a9c3775b9",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 14,
+      "time_seconds": 86.858,
+      "start_utc": "2026-11-08T17:22:31.340000+00:00",
+      "end_utc": "2026-11-08T17:23:58.198000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:23:58.198000+00:00",
+        "received_utc": "2026-11-08T17:24:00.245143+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 15018
+        },
+        "patch_sha256": "ce48c46690686adf7cd8e806ced5fa43e9ba9f2ca19fab55811f4ff5a92796bb",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 15,
+      "time_seconds": 86.788,
+      "start_utc": "2026-11-08T17:23:58.126000+00:00",
+      "end_utc": "2026-11-08T17:25:24.914000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:25:24.914000+00:00",
+        "received_utc": "2026-11-08T17:25:27.117553+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 16038
+        },
+        "patch_sha256": "35a669622a4d06b74f304bd9e4ae1bad4f30d8102a875f5923266e07244034e1",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 16,
+      "time_seconds": 91.34,
+      "start_utc": "2026-11-08T17:25:24.856000+00:00",
+      "end_utc": "2026-11-08T17:26:56.196000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:26:56.196000+00:00",
+        "received_utc": "2026-11-08T17:26:58.235256+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 17075
+        },
+        "patch_sha256": "4cf04420734b0614c5533fba60fb23d1357f231b642a5a1b1f99bd78f585c90b",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [
+        "pit-in/out status unknown or overlapping",
+        "first stint unverified or already ended",
+        "race-control coverage unknown or flagged",
+        "Incomplete condition metadata"
+      ],
+      "stint": 0,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": false,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "reason": "pit-in/out status unknown or overlapping; first stint unverified or already ended; race-control coverage unknown or flagged; Incomplete condition metadata",
+      "eligible": false,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    }
+  ],
+  "training": [
+    {
+      "lap_number": 2,
+      "time_seconds": 89.631,
+      "start_utc": "2026-11-08T17:04:59.615000+00:00",
+      "end_utc": "2026-11-08T17:06:29.246000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:06:29.246000+00:00",
+        "received_utc": "2026-11-08T17:06:31.342275+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 2676
+        },
+        "patch_sha256": "1f4c458a4a7d03076326ef67cdf25b1f19d72c99a5fefa05496b65d86c8e1501",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 3,
+      "time_seconds": 88.292,
+      "start_utc": "2026-11-08T17:06:29.097000+00:00",
+      "end_utc": "2026-11-08T17:07:57.389000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:07:57.389000+00:00",
+        "received_utc": "2026-11-08T17:07:59.557830+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 3718
+        },
+        "patch_sha256": "414d8472564ee112a0ba422d071beebc81ed76c48d91e5e8d23abb3ee3e8457d",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 4,
+      "time_seconds": 87.976,
+      "start_utc": "2026-11-08T17:07:57.429000+00:00",
+      "end_utc": "2026-11-08T17:09:25.405000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:09:25.405000+00:00",
+        "received_utc": "2026-11-08T17:09:27.881752+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 4775
+        },
+        "patch_sha256": "f97632b825c6f6667870274c6a4f963af31dba56936faca33c81e1eec042df3f",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 5,
+      "time_seconds": 88.366,
+      "start_utc": "2026-11-08T17:09:25.479000+00:00",
+      "end_utc": "2026-11-08T17:10:53.845000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:10:53.845000+00:00",
+        "received_utc": "2026-11-08T17:10:56.400018+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 5821
+        },
+        "patch_sha256": "cd493409e6e4860a8e56da506d6b24d633c94d959e720a4d185d6f64ab90d2e6",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 6,
+      "time_seconds": 87.673,
+      "start_utc": "2026-11-08T17:10:53.839000+00:00",
+      "end_utc": "2026-11-08T17:12:21.512000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:12:21.512000+00:00",
+        "received_utc": "2026-11-08T17:12:24.504185+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 6859
+        },
+        "patch_sha256": "27f568104ae2ed73be3043f43e93265f9569f5feb94f6035386c1eec5a265e87",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 7,
+      "time_seconds": 86.85,
+      "start_utc": "2026-11-08T17:12:21.427000+00:00",
+      "end_utc": "2026-11-08T17:13:48.277000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:13:48.277000+00:00",
+        "received_utc": "2026-11-08T17:13:50.570607+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 7877
+        },
+        "patch_sha256": "9efa621f41770534600eed40cab7a3c7a048cc49e51238d97f6019bdfcf7899e",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 8,
+      "time_seconds": 86.51,
+      "start_utc": "2026-11-08T17:13:48.308000+00:00",
+      "end_utc": "2026-11-08T17:15:14.818000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:15:14.818000+00:00",
+        "received_utc": "2026-11-08T17:15:17.024750+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 8903
+        },
+        "patch_sha256": "18225996825d2f78af90b25bd4283089a3cf15e50c631bdee3ea1fb2cb36d823",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 9,
+      "time_seconds": 86.423,
+      "start_utc": "2026-11-08T17:15:14.789000+00:00",
+      "end_utc": "2026-11-08T17:16:41.212000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:16:41.212000+00:00",
+        "received_utc": "2026-11-08T17:16:43.356671+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 9919
+        },
+        "patch_sha256": "df0b3940f5cd0506e7b54fea27b5adb77a842145c14afc42c5abfb5a6e626b8c",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 10,
+      "time_seconds": 87.068,
+      "start_utc": "2026-11-08T17:16:41.248000+00:00",
+      "end_utc": "2026-11-08T17:18:08.316000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:18:08.316000+00:00",
+        "received_utc": "2026-11-08T17:18:10.387312+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 10937
+        },
+        "patch_sha256": "dd2e6abe368b1c45279f0e26e32ff5e22aa00c067c9e1d9bac75fd5ea3280c8e",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 11,
+      "time_seconds": 87.548,
+      "start_utc": "2026-11-08T17:18:08.309000+00:00",
+      "end_utc": "2026-11-08T17:19:35.857000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:19:35.857000+00:00",
+        "received_utc": "2026-11-08T17:19:37.959655+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 11961
+        },
+        "patch_sha256": "ea7b518bb3d6cab90fce9abe617be221ad9850fcaf18877169e7662d4c2a42b9",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [],
+      "stint": 1,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": true,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "stint_evidence": "observed prestart/no pit entry, app index0; inferred",
+      "stint_evidence_audit": {
+        "capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        },
+        "capture_continuity_verified": true,
+        "first_session_started_utc": "2026-11-08T17:03:21.863000+00:00",
+        "prestart_in_pit_false_utc": "2026-11-08T16:38:14.071755+00:00",
+        "active_app_stint_index": 0,
+        "raw_pit_stop_count_inferred": false
+      },
+      "reason": "",
+      "eligible": true,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    }
+  ],
+  "excluded_records": [
+    {
+      "lap_number": 1,
+      "time_seconds": null,
+      "start_utc": null,
+      "end_utc": null,
+      "eligible": false,
+      "metadata_complete": false,
+      "stint": 0,
+      "compound": "UNKNOWN",
+      "rainfall_state": "unknown",
+      "reasons": [
+        "numeric lap 1 time was not supplied by the feed",
+        "Opening lap",
+        "Missing or invalid completed lap time",
+        "Incomplete condition metadata",
+        "Unknown compound",
+        "Unknown rainfall proxy"
+      ],
+      "reason": "numeric lap 1 time was not supplied by the feed; Opening lap; Missing or invalid completed lap time; Incomplete condition metadata; Unknown compound; Unknown rainfall proxy",
+      "provenance": {
+        "session_id": 11412,
+        "driver_number": "81",
+        "provider": "preserved journal availability audit"
+      },
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    },
+    {
+      "lap_number": 16,
+      "time_seconds": 91.34,
+      "start_utc": "2026-11-08T17:25:24.856000+00:00",
+      "end_utc": "2026-11-08T17:26:56.196000+00:00",
+      "provenance": {
+        "provider": "F1 subscriber TimingData via FastF1 3.9.2",
+        "session_id": 11412,
+        "driver_number": "81",
+        "pairing_rule": "same-driver same-patch counter advance + fresh LastLapTime",
+        "source_timestamp_utc": "2026-11-08T17:26:56.196000+00:00",
+        "received_utc": "2026-11-08T17:26:58.235256+00:00",
+        "raw_reference": {
+          "file": "timing_raw.txt",
+          "message_sequence": 17075
+        },
+        "patch_sha256": "4cf04420734b0614c5533fba60fb23d1357f231b642a5a1b1f99bd78f585c90b",
+        "interval_quality": "estimated from source event UTC, not a timing-line crossing",
+        "boundary_tolerance_seconds": 5,
+        "coverage_from_start": false,
+        "upstream_processing_reference": "https://github.com/theOehrly/Fast-F1/blob/v3.9.2/fastf1/_api.py",
+        "collector_capture_evidence": {
+          "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+          "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+          "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+          "session_key": 11412
+        }
+      },
+      "reasons": [
+        "pit-in/out status unknown or overlapping",
+        "first stint unverified or already ended",
+        "race-control coverage unknown or flagged",
+        "Incomplete condition metadata"
+      ],
+      "stint": 0,
+      "compound": "INTERMEDIATE",
+      "regime": "no_rain",
+      "rainfall_state": "no_rain",
+      "metadata_complete": false,
+      "metadata_as_of_utc": "2026-11-08T18:41:31.700000+00:00",
+      "metadata_guard_seconds": 7.0,
+      "reason": "pit-in/out status unknown or overlapping; first stint unverified or already ended; race-control coverage unknown or flagged; Incomplete condition metadata",
+      "eligible": false,
+      "retrospective": true,
+      "classification_evidence": {
+        "label": "RETROSPECTIVE metadata replay",
+        "raw_journal": "timing_raw.txt",
+        "candidate_source": "original completed_laps.jsonl",
+        "snapshot_effective_utc": "2026-11-08T16:38:14.071755+00:00",
+        "original_capture_continuity_verified": true,
+        "future_target_times_used_for_selection": false
+      }
+    }
+  ],
+  "source_audit": {
+    "audit": {
+      "label": "RETROSPECTIVE first-stint backtest inputs",
+      "session_key": 11412,
+      "driver_number": 81,
+      "driver_verified": true,
+      "raw_lines_read": 72197,
+      "malformed_relevant_lines": 0,
+      "original_pair_count": 70,
+      "original_pair_lap_numbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "capture_continuity_verified": true,
+      "capture_gap_files": [],
+      "matching_original_manifests": [
+        "forecasts\\session_c9d821a2da695e91\\session.json"
+      ],
+      "source_watermark_utc": "2026-11-08T18:41:31.700000+00:00",
+      "first_pit_lap": 16,
+      "guard_seconds": 7,
+      "eligibility": "Corrected first-stint metadata replay; no lap-time magnitude filters.",
+      "errors": []
+    },
+    "original_proof": {
+      "basis": "Explicit inactive race before scheduled start; missing counter remains unknown",
+      "observed_utc": "2026-11-08T16:38:14.071755+00:00",
+      "scheduled_start_utc": "2026-11-08T17:00:00+00:00",
+      "session_key": 11412
+    },
+    "first_pit_evidence": {
+      "source_utc": "2026-11-08T17:26:53.242000+00:00",
+      "raw_file": "timing_raw.txt",
+      "line": 17112,
+      "InPit": true,
+      "NumberOfPitStops": 1
+    },
+    "source_flags": [
+      {
+        "source_utc": "",
+        "status": "2",
+        "raw_line": 24
+      },
+      {
+        "source_utc": "2026-11-08T17:27:59.758Z",
+        "status": "2",
+        "raw_line": 17822
+      },
+      {
+        "source_utc": "2026-11-08T17:31:14.619Z",
+        "status": "2",
+        "raw_line": 20213
+      },
+      {
+        "source_utc": "2026-11-08T18:23:14.071Z",
+        "status": "2",
+        "raw_line": 60968
+      },
+      {
+        "source_utc": "2026-11-08T18:26:44.439Z",
+        "status": "2",
+        "raw_line": 63119
+      }
+    ]
+  },
+  "status": "retrospective_backtest_complete",
+  "training_lap_numbers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "training_origin_lap": 11,
+  "last_training_source_end_utc": "2026-11-08T17:19:35.857000+00:00",
+  "target_lap_numbers": [
+    12,
+    13,
+    14
+  ],
+  "targets": [
+    {
+      "lap_number": 12,
+      "actual_s": 87.643,
+      "mean_prediction_s": 87.6337,
+      "line_prediction_s": 86.25133333333335,
+      "included": true,
+      "reasons": [],
+      "mean_error_s": -0.00929999999999609,
+      "line_error_s": -1.3916666666666515
+    },
+    {
+      "lap_number": 13,
+      "actual_s": 87.774,
+      "mean_prediction_s": 87.6337,
+      "line_prediction_s": 85.99999393939396,
+      "included": true,
+      "reasons": [],
+      "mean_error_s": -0.14029999999999632,
+      "line_error_s": -1.774006060606041
+    },
+    {
+      "lap_number": 14,
+      "actual_s": 86.858,
+      "mean_prediction_s": 87.6337,
+      "line_prediction_s": 85.74865454545457,
+      "included": true,
+      "reasons": [],
+      "mean_error_s": 0.7757000000000005,
+      "line_error_s": -1.1093454545454335
+    }
+  ],
+  "n_targets_scored": 3,
+  "coefficients": [
+    88.76472727272724,
+    -0.25133939393938975
+  ],
+  "mean_prediction_s": 87.6337,
+  "feature": "[1, race lap minus first training lap]",
+  "shapes": {
+    "X": [
+      10,
+      2
+    ],
+    "Q": [
+      10,
+      2
+    ],
+    "R": [
+      2,
+      2
+    ]
+  },
+  "X_train": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      2.0
+    ],
+    [
+      1.0,
+      3.0
+    ],
+    [
+      1.0,
+      4.0
+    ],
+    [
+      1.0,
+      5.0
+    ],
+    [
+      1.0,
+      6.0
+    ],
+    [
+      1.0,
+      7.0
+    ],
+    [
+      1.0,
+      8.0
+    ],
+    [
+      1.0,
+      9.0
+    ]
+  ],
+  "Q": [
+    [
+      -0.316227766016838,
+      -0.49543369430686246
+    ],
+    [
+      -0.3162277660168379,
+      -0.385337317794226
+    ],
+    [
+      -0.3162277660168379,
+      -0.27524094128159
+    ],
+    [
+      -0.3162277660168379,
+      -0.16514456476895398
+    ],
+    [
+      -0.3162277660168379,
+      -0.05504818825631795
+    ],
+    [
+      -0.3162277660168379,
+      0.055048188256318076
+    ],
+    [
+      -0.3162277660168379,
+      0.16514456476895417
+    ],
+    [
+      -0.3162277660168379,
+      0.2752409412815902
+    ],
+    [
+      -0.3162277660168379,
+      0.3853373177942262
+    ],
+    [
+      -0.3162277660168379,
+      0.49543369430686224
+    ]
+  ],
+  "R": [
+    [
+      -3.1622776601683795,
+      -14.230249470757705
+    ],
+    [
+      0.0,
+      9.082951062292477
+    ]
+  ],
+  "checks": {
+    "full_rank": true,
+    "q_orthonormal": true,
+    "qr_reconstruction": true,
+    "residual_orthogonal": true,
+    "projection_matches_fit": true
+  },
+  "training_residual_s": [
+    0.866272727272758,
+    -0.22138787878785138,
+    -0.28604848484846457,
+    0.3552909090909253,
+    -0.08636969696968322,
+    -0.6580303030303014,
+    -0.7466909090909013,
+    -0.5823515151515153,
+    0.31398787878787005,
+    1.0453272727272633
+  ],
+  "residual_orthogonality_norm": 1.2224639458285405e-13,
+  "metrics": {
+    "mean": {
+      "mae_s": 0.30843333333333095,
+      "rmse_s": 0.45514871928488004,
+      "bias_s": 0.2087000000000027
+    },
+    "line": {
+      "mae_s": 1.425006060606042,
+      "rmse_s": 1.4508021863436618,
+      "bias_s": -1.425006060606042
+    }
+  },
+  "error_sign": "prediction minus actual",
+  "interpretation": "Conditional accuracy on the three fixed targets under the original recorded rule"
+}

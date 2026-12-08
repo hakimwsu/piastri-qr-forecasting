@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "baseline_id": "2026_after_las_vegas_before_qatar",
+  "frozen_at_utc": "2026-11-29T16:32:46.356316+00:00",
+  "includes_qatar_result": false,
+  "standings": [
+    {
+      "rank": 1,
+      "team": "Mercedes",
+      "points": 666
+    },
+    {
+      "rank": 2,
+      "team": "Ferrari",
+      "points": 517
+    },
+    {
+      "rank": 3,
+      "team": "Red Bull Racing",
+      "points": 440
+    },
+    {
+      "rank": 4,
+      "team": "McLaren",
+      "points": 431
+    },
+    {
+      "rank": 5,
+      "team": "Racing Bulls",
+      "points": 114
+    },
+    {
+      "rank": 6,
+      "team": "Alpine",
+      "points": 87
+    },
+    {
+      "rank": 7,
+      "team": "Haas F1 Team",
+      "points": 31
+    },
+    {
+      "rank": 8,
+      "team": "Audi",
+      "points": 28
+    },
+    {
+      "rank": 9,
+      "team": "Williams",
+      "points": 16
+    },
+    {
+      "rank": 10,
+      "team": "Aston Martin",
+      "points": 7
+    },
+    {
+      "rank": 11,
+      "team": "Cadillac",
+      "points": 0
+    }
+  ],
+  "pre_qatar_points": {
+    "Mercedes": 666,
+    "Ferrari": 517,
+    "Red Bull Racing": 440,
+    "McLaren": 431
+  },
+  "team_detail_crosscheck": {
+    "McLaren": {
+      "last_result_row": [
+        "Flag of United States of America Las Vegas",
+        "21 Nov",
+        "33"
+      ],
+      "row_count": 21,
+      "points_sum": 431,
+      "rows": [
+        [
+          "Flag of Australia Australia",
+          "08 Mar",
+          "10"
+        ],
+        [
+          "Flag of People’s Republic of China China",
+          "15 Mar",
+          "8"
+        ],
+        [
+          "Flag of Japan Japan",
+          "29 Mar",
+          "28"
+        ],
+        [
+          "Flag of United States of America Miami",
+          "03 May",
+          "48"
+        ],
+        [
+          "Flag of Canada Canada",
+          "24 May",
+          "12"
+        ],
+        [
+          "Flag of Monaco Monaco",
+          "07 Jun",
+          "12"
+        ],
+        [
+          "Flag of Spain Barcelona-Catalunya",
+          "14 Jun",
+          "25"
+        ],
+        [
+          "Flag of Austria Austria",
+          "28 Jun",
+          "18"
+        ],
+        [
+          "Flag of Great Britain Great Britain",
+          "05 Jul",
+          "20"
+        ],
+        [
+          "Flag of Belgium Belgium",
+          "19 Jul",
+          "16"
+        ],
+        [
+          "Flag of Hungary Hungary",
+          "26 Jul",
+          "25"
+        ],
+        [
+          "Flag of Netherlands Netherlands",
+          "23 Aug",
+          "43"
+        ],
+        [
+          "Flag of Italy Italy",
+          "06 Sep",
+          "22"
+        ],
+        [
+          "Flag of Spain Spain",
+          "13 Sep",
+          "19"
+        ],
+        [
+          "Flag of Azerbaijan Azerbaijan",
+          "26 Sep",
+          "0"
+        ],
+        [
+          "Flag of Bahrain Bahrain",
+          "04 Oct",
+          "10"
+        ],
+        [
+          "Flag of Singapore Singapore",
+          "11 Oct",
+          "23"
+        ],
+        [
+          "Flag of United States of America United States",
+          "25 Oct",
+          "16"
+        ],
+        [
+          "Flag of Mexico Mexico",
+          "01 Nov",
+          "10"
+        ],
+        [
+          "Flag of Brazil Brazil",
+          "08 Nov",
+          "33"
+        ],
+        [
+          "Flag of United States of America Las Vegas",
+          "21 Nov",
+          "33"
+        ]
+      ]
+    },
+    "Red Bull Racing": {
+      "last_result_row": [
+        "Flag of United States of America Las Vegas",
+        "21 Nov",
+        "25"
+      ],
+      "row_count": 21,
+      "points_sum": 440,
+      "rows": [
+        [
+          "Flag of Australia Australia",
+          "08 Mar",
+          "8"
+        ],
+        [
+          "Flag of People’s Republic of China China",
+          "15 Mar",
+          "4"
+        ],
+        [
+          "Flag of Japan Japan",
+          "29 Mar",
+          "4"
+        ],
+        [
+          "Flag of United States of America Miami",
+          "03 May",
+          "14"
+        ],
+        [
+          "Flag of Canada Canada",
+          "24 May",
+          "27"
+        ],
+        [
+          "Flag of Monaco Monaco",
+          "07 Jun",
+          "15"
+        ],
+        [
+          "Flag of Spain Barcelona-Catalunya",
+          "14 Jun",
+          "20"
+        ],
+        [
+          "Flag of Austria Austria",
+          "28 Jun",
+          "26"
+        ],
+        [
+          "Flag of Great Britain Great Britain",
+          "05 Jul",
+          "13"
+        ],
+        [
+          "Flag of Belgium Belgium",
+          "19 Jul",
+          "23"
+        ],
+        [
+          "Flag of Hungary Hungary",
+          "26 Jul",
+          "26"
+        ],
+        [
+          "Flag of Netherlands Netherlands",
+          "23 Aug",
+          "9"
+        ],
+        [
+          "Flag of Italy Italy",
+          "06 Sep",
+          "15"
+        ],
+        [
+          "Flag of Spain Spain",
+          "13 Sep",
+          "26"
+        ],
+        [
+          "Flag of Azerbaijan Azerbaijan",
+          "26 Sep",
+          "33"
+        ],
+        [
+          "Flag of Bahrain Bahrain",
+          "04 Oct",
+          "35"
+        ],
+        [
+          "Flag of Singapore Singapore",
+          "11 Oct",
+          "34"
+        ],
+        [
+          "Flag of United States of America United States",
+          "25 Oct",
+          "23"
+        ],
+        [
+          "Flag of Mexico Mexico",
+          "01 Nov",
+          "27"
+        ],
+        [
+          "Flag of Brazil Brazil",
+          "08 Nov",
+          "33"
+        ],
+        [
+          "Flag of United States of America Las Vegas",
+          "21 Nov",
+          "25"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "standings": {
+      "url": "https://www.formula1.com/en/results/2026/team",
+      "retrieved_utc": "2026-11-29T16:31:20.917206+00:00",
+      "file": "standings_20261129T163120602374Z.html",
+      "sha256": "6567086a4a5244eb6df0bf663cf2b746d26b3a842f1d2745075b957bb9b73a99",
+      "bytes": 323168
+    },
+    "mclaren": {
+      "url": "https://www.formula1.com/en/results/2026/team/McLaren-Mercedes",
+      "retrieved_utc": "2026-11-29T16:31:21.350970+00:00",
+      "file": "mclaren_20261129T163120602374Z.html",
+      "sha256": "ba52a5e91020f76d465cda71cecde28702804605304577bf50f80899579ebfb4",
+      "bytes": 403700
+    },
+    "red_bull": {
+      "url": "https://www.formula1.com/en/results/2026/team/Red-Bull-Racing-Red-Bull-Ford",
+      "retrieved_utc": "2026-11-29T16:31:22.024525+00:00",
+      "file": "red_bull_20261129T163120602374Z.html",
+      "sha256": "03d69e947c31785bbe2dee593c544f6dec3adfd19288c482f33fb6af32de3f4b",
+      "bytes": 403964
+    }
+  },
+  "full_grand_prix_points": {
+    "1": 25,
+    "2": 18,
+    "3": 15,
+    "4": 12,
+    "5": 10,
+    "6": 8,
+    "7": 6,
+    "8": 4,
+    "9": 2,
+    "10": 1
+  },
+  "points_source": {
+    "publisher": "FIA",
+    "url": "https://www.fia.com/sites/default/files/las_vegas_grand_prix_2026_media_kit.pdf",
+    "basis": "FIA full Grand Prix classification points table verified for the project; not a sprint or reduced-distance scale"
+  },
+  "policy": "Immutable pre-Qatar baseline. Future live refreshes read only this local record and never redownload or add Qatar points to post-race totals. No countback ranking is inferred from equal points."
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "record_type": "student_exact_top_ten_race_order_prediction",
+  "issued_at_utc": "2026-11-29T15:04:33.109718+00:00",
+  "issued_at_pst": "2026-11-29T07:04:33.109718-08:00",
+  "event": "2026 Qatar Grand Prix",
+  "session": "Race",
+  "scheduled_start_utc": "2026-11-29T16:00:00+00:00",
+  "issued_before_scheduled_race_start": true,
+  "user_statement": "more specifically, i think the order of place is, hamilton, hadjar, verstappen, norris, ruseel, kimi, piastri leclerc, gasly then arvid",
+  "ordered_top_ten": [
+    {
+      "predicted_position": 1,
+      "driver": "Lewis Hamilton",
+      "acronym": "HAM"
+    },
+    {
+      "predicted_position": 2,
+      "driver": "Isack Hadjar",
+      "acronym": "HAD"
+    },
+    {
+      "predicted_position": 3,
+      "driver": "Max Verstappen",
+      "acronym": "VER"
+    },
+    {
+      "predicted_position": 4,
+      "driver": "Lando Norris",
+      "acronym": "NOR"
+    },
+    {
+      "predicted_position": 5,
+      "driver": "George Russell",
+      "acronym": "RUS"
+    },
+    {
+      "predicted_position": 6,
+      "driver": "Kimi Antonelli",
+      "acronym": "ANT"
+    },
+    {
+      "predicted_position": 7,
+      "driver": "Oscar Piastri",
+      "acronym": "PIA"
+    },
+    {
+      "predicted_position": 8,
+      "driver": "Charles Leclerc",
+      "acronym": "LEC"
+    },
+    {
+      "predicted_position": 9,
+      "driver": "Pierre Gasly",
+      "acronym": "GAS"
+    },
+    {
+      "predicted_position": 10,
+      "driver": "Arvid Lindblad",
+      "acronym": "LIN"
+    }
+  ],
+  "probabilities_assigned": false,
+  "prediction_unit": "One ordered top-ten forecast, with ten specified positions; not ten independent hypotheses.",
+  "supersedes_for_current_headline_evaluation": {
+    "file": "math420_qatar_runs/user_race_predictions_20261129T145827977628Z.json",
+    "sha256": "10abff72fb1ee605b69aae5e4b2501580d9c7d0dba7aff4b039ae9be1bad3e3d",
+    "reason": "The student explicitly supplied a more specific revised order. Norris is now fourth; the earlier Norris-podium primary and Antonelli/Leclerc fallback chain remain historical predictions rather than the current order."
+  },
+  "version_policy": "Preserve and label both versions by their pre-race issue times. Use this latest order for the current forecast evaluation; do not choose whichever version scores best afterward.",
+  "scoring_rules": {
+    "official_source": "Published official final race classification; live positions are provisional.",
+    "exact_position_hits": "Count drivers whose official numeric classified position equals the specified predicted position; denominator 10.",
+    "top_ten_membership_hits": "Count predicted drivers who appear in the official classified positions 1-10; denominator 10. This ignores internal order and must be labelled separately.",
+    "no_valid_classified_position": "A driver without an official classified position, including DNS, unclassified or disqualified entries, is not an exact-position or top-ten-membership hit.",
+    "scope": "These are descriptive counts for one forecast; not independent Bernoulli trials or calibrated probabilities."
+  },
+  "official_outcome": null,
+  "QR_model_scope": "Separate from QR race-lap-duration forecasts. No coefficients, source data, target laps, frozen issue or eligibility rules are changed."
+}

@@ -1,0 +1,96 @@
+{
+  "checked_in": "VitalSource Bookshelf desktop app",
+  "client_date": "2026-11-26",
+  "title": "Linear Algebra and Matrix Methods",
+  "authors": [
+    "Panayiotis J. Psarrakos",
+    "Michael J. Tsatsomeros"
+  ],
+  "edition": "First edition",
+  "publisher": "Cognella",
+  "copyright_year_seen_on_reader_page_3": 2025,
+  "body_page_offset": "Bookshelf numeric page location = printed body page + 23",
+  "toc_verified_at_reader_page": 7,
+  "section_starts_printed": {
+    "6.2 Eigenvalues, Eigenvectors, and Eigenspaces": 215,
+    "6.4 Similarity and Diagonalization of Matrices": 235,
+    "7.2 Inner Products and Vector Norms": 271,
+    "7.3 Orthonormal Bases and Complements": 289,
+    "7.4 Unitary Matrices": 304,
+    "7.5 Matrix Norms": 312,
+    "8.4 QR Factorization": 337,
+    "8.4.1 Applications of QR Factorization and Least Squares": 346,
+    "8.5 Singular Value Decomposition (SVD)": 352
+  },
+  "targeted_content_checks": [
+    {
+      "reader": 315,
+      "printed": 292,
+      "items": [
+        "Proposition 7.3.6 orthogonal basis coefficients",
+        "Corollary 7.3.7 orthonormal coefficients"
+      ]
+    },
+    {
+      "reader": 327,
+      "printed": 304,
+      "items": [
+        "Section 7.3 Exercise 21 projector properties and closest vector"
+      ]
+    },
+    {
+      "reader": 328,
+      "printed": 305,
+      "items": [
+        "Real unitary matrices satisfy transpose equals inverse"
+      ]
+    },
+    {
+      "reader": 336,
+      "printed": 313,
+      "items": [
+        "Definition 7.5.1 matrix norm properties"
+      ]
+    },
+    {
+      "reader": 365,
+      "printed": 342,
+      "items": [
+        "Definition 8.4.6 least squares",
+        "Remark 8.4.7 consistent and inconsistent cases"
+      ]
+    },
+    {
+      "reader": 366,
+      "printed": 343,
+      "items": [
+        "Pythagorean closest-point argument",
+        "Equation 8.4.10 QR solution and uniqueness"
+      ]
+    },
+    {
+      "reader": 369,
+      "printed": 346,
+      "items": [
+        "Definition 8.4.9 full-rank pseudoinverse",
+        "Equation 8.4.13 normal equations",
+        "Section 8.4.1 heading"
+      ]
+    },
+    {
+      "reader": 375,
+      "printed": 352,
+      "items": [
+        "Theorem 8.5.1 SVD existence, shapes, and descending nonnegative singular values"
+      ]
+    },
+    {
+      "reader": 376,
+      "printed": 353,
+      "items": [
+        "Rank equals count of positive singular values via invertible factors"
+      ]
+    }
+  ],
+  "scope": "Targeted reference and mathematical topic checks, recorded in original summary wording."
+}

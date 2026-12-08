@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "record_type": "student_qualitative_predictions",
+  "recorded_at_utc": "2026-11-27T12:26:34.471680+00:00",
+  "recorded_at_pst": "2026-11-27T04:26:34.471680-08:00",
+  "target_event": "2026 Qatar Grand Prix",
+  "target_session": "FP1",
+  "published_session_start_utc": "2026-11-27T13:30:00+00:00",
+  "saved_before_published_session_start": true,
+  "status": "issued_awaiting_FP1_result",
+  "user_statement": "i think the fastest time will be whoever was in third last race, and i want piastri to win it all so, i think for this first practice race he'll have the 7th, 2nd or 5th fastest time.",
+  "user_scope_clarification": "just for this first, race we'll go off that",
+  "interpretation": "Both performance guesses apply to the first F1 practice session only. They are alternatives, not simultaneous assertions or model-derived probabilities. No preferred single rank was specified.",
+  "previous_race_context": {
+    "event": "2026 Las Vegas Grand Prix",
+    "race_date": "2026-11-21",
+    "official_third_place": {
+      "name": "Oscar Piastri",
+      "abbreviation": "PIA",
+      "number": 81
+    },
+    "source": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "kind": "fastest_driver",
+      "driver": "PIA",
+      "meaning": "Oscar sets the fastest valid lap in the final official FP1 classification.",
+      "score": "Hit if Oscar is officially classified first by best valid FP1 lap; miss if another driver is first; unavailable if no final timed classification exists."
+    },
+    {
+      "id": "H2",
+      "kind": "rank_set",
+      "driver": "PIA",
+      "rank_choices_as_stated": [
+        7,
+        2,
+        5
+      ],
+      "primary_rank": null,
+      "probabilities": null,
+      "meaning": "Oscar's best valid FP1 lap ranks seventh, second or fifth.",
+      "score": "Report Oscar's actual timed FP1 rank and whether it belongs to {7,2,5}. This is one three-position set prediction, not three independent successes. No best-of-three selection, point-rank MAE, assigned probabilities or calibration claim."
+    }
+  ],
+  "preference": {
+    "statement": "I want Piastri to win it all",
+    "scored_as_prediction": false
+  },
+  "evaluation_rules": [
+    "Use the final official FP1 classification ordered by each driver's best valid lap, not race finishing order, a provisional screenshot, or our green-race-lap eligibility filter.",
+    "Retain both hypotheses and report their results separately even though fastest and {7,2,5} cannot both be satisfied. Do not select whichever succeeds as the sole initial prediction.",
+    "If Oscar sets no valid timed lap, retain that outcome and mark the timed-rank comparison unavailable rather than inventing a rank.",
+    "Do not infer exact lap duration, a 0.8-second gain, regression coefficients or win probabilities from these qualitative guesses."
+  ],
+  "relationship_to_qr": {
+    "unchanged_race_issue_file": "math420_qatar_runs/issued_20261127T044213147762Z.json",
+    "unchanged_race_issue_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+    "note": "The QR issue predicts Sunday's race laps5--7 in seconds. These student hypotheses target Friday FP1 classification. They are different outcomes and have separate evaluation."
+  },
+  "next_session_plan": "After final FP1 timing is available, compare the saved hypotheses with the observed result, summarize recorded laps/tyres/weather/flags, then save a separately timestamped FP2 prediction before FP2 starts. Keep this initial record unchanged. No later prediction is claimed to have been issued yet.",
+  "sources": {
+    "schedule": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
+  }
+}

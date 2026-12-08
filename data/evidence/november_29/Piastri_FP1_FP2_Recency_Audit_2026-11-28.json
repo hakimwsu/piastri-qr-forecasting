@@ -1,0 +1,1378 @@
+{
+  "recorded_utc": "2026-11-28T11:24:50.729703+00:00",
+  "scope": "Every weekend after and including Monaco 2024 through completed Qatar FP2 on November 27, 2026; Abu Dhabi 2026 is future and excluded. Compares best valid lap durations, not average pace or ranking.",
+  "most_recent_slower_FP2": {
+    "year": 2024,
+    "event": "monaco",
+    "calendar_order": 7,
+    "classification": "slower",
+    "delta_fp2_minus_fp1_s": "0.168",
+    "FP1": {
+      "best_s": "72.198",
+      "best_clock": "1:12.198",
+      "source_url": "https://www.formula1.com/en/results/2024/races/1236/monaco/practice/1",
+      "retrieved_utc": "2026-11-28T11:23:27.196044+00:00",
+      "html_sha256": "42c1a125c45ba308b30691990b8cdcf6cd1c1f581046dd115d1c97e3dc67d809"
+    },
+    "FP2": {
+      "best_s": "72.366",
+      "best_clock": "1:12.366",
+      "source_url": "https://www.formula1.com/en/results/2024/races/1236/monaco/practice/2",
+      "retrieved_utc": "2026-11-28T11:23:27.712067+00:00",
+      "html_sha256": "1f53cea374917f36987aca3763a1a92beb469b7bf53bbc957c404270a0730de5"
+    }
+  },
+  "later_weekends_audited": 62,
+  "later_comparable_pairs_all_faster": 40,
+  "counts_by_year": {
+    "2024": {
+      "slower": 1,
+      "faster": 11,
+      "Sprint event session navigation contains no FP2.": 4,
+      "Oscar absent from FP1 classification": 1
+    },
+    "2025": {
+      "faster": 16,
+      "no_FP2_sprint_weekend": 6,
+      "Piastri_absent_from_FP1_classification": 2
+    },
+    "2026": {
+      "faster": 13,
+      "no_FP2_sprint_weekend": 6,
+      "Piastri_absent_from_FP1_classification": 3
+    }
+  },
+  "source_audit_sha256": {
+    "2026_full.json": "0858e6c0fa24ab644effb9ea2911e994a8ad556d60db7fc8cae7b2daa5d83b7f",
+    "2025_early.json": "977c2e2203d5abe6ca1bcbb49a058d28b4c3f1ad3f97a60e55437ca1d0635016",
+    "2025_late.json": "f2292802e45e92afd4dfc8579eba0b0ceac91f21a9f641f44a24749cbcfbe194",
+    "2024_after_Monaco_audit.json": "03f02191f809e2dbbb91060b9ce8b1674484e980c00302fbe4c4e351f4d4d857",
+    "2024_candidate.json": "ba3f1f116ec60f3a44fa38e4d344c578bd50beeceeeb5f603e368baf0dc14c46"
+  },
+  "method": "Official F1 classification tables. Piastri's gap is added to the session leader time with exact decimal arithmetic. Missing times and Sprint weekends are excluded from comparisons; absence is not improvement. Calendar coverage is checked against every later official calendar link.",
+  "events": [
+    {
+      "year": 2024,
+      "event": "monaco",
+      "calendar_order": 7,
+      "classification": "slower",
+      "delta_fp2_minus_fp1_s": "0.168",
+      "FP1": {
+        "best_s": "72.198",
+        "best_clock": "1:12.198",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1236/monaco/practice/1",
+        "retrieved_utc": "2026-11-28T11:23:27.196044+00:00",
+        "html_sha256": "42c1a125c45ba308b30691990b8cdcf6cd1c1f581046dd115d1c97e3dc67d809"
+      },
+      "FP2": {
+        "best_s": "72.366",
+        "best_clock": "1:12.366",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1236/monaco/practice/2",
+        "retrieved_utc": "2026-11-28T11:23:27.712067+00:00",
+        "html_sha256": "1f53cea374917f36987aca3763a1a92beb469b7bf53bbc957c404270a0730de5"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "canada",
+      "calendar_order": 8,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-7.746",
+      "FP1": {
+        "best_s": "86.754",
+        "best_clock": "1:26.754",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1237/canada/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:41.223269+00:00",
+        "html_sha256": "a8d1addc12f9a92984ab505238860d981c4217e1f854419be86a2e555c8cfa9e"
+      },
+      "FP2": {
+        "best_s": "79.008",
+        "best_clock": "1:19.008",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1237/canada/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:41.515910+00:00",
+        "html_sha256": "25c8ade0d29b7c87b7d4489ae30180e56a73a60890232f540a5c64339738b5f5"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "spain",
+      "calendar_order": 9,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.245",
+      "FP1": {
+        "best_s": "74.867",
+        "best_clock": "1:14.867",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1238/spain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:41.092447+00:00",
+        "html_sha256": "78c2ae9d74d9ff7741207b1fc86a8ae682da6964c0e2191891d09fd226b08849"
+      },
+      "FP2": {
+        "best_s": "73.622",
+        "best_clock": "1:13.622",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1238/spain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:41.379380+00:00",
+        "html_sha256": "9480e114775629192a60b971d07690f5820cf8635d9049775deffc49b99c2eb8"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "austria",
+      "calendar_order": 10,
+      "classification": "Sprint event session navigation contains no FP2.",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "65.961",
+        "best_clock": "1:05.961",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1239/austria/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:40.842316+00:00",
+        "html_sha256": "9ff4f9a4728c1eec693696557eef6db88e327988d3f39ed73c4d9a410f05e5f5"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": null,
+        "retrieved_utc": null,
+        "html_sha256": null
+      }
+    },
+    {
+      "year": 2024,
+      "event": "great-britain",
+      "calendar_order": 11,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.751",
+      "FP1": {
+        "best_s": "87.631",
+        "best_clock": "1:27.631",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1240/great-britain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:40.296483+00:00",
+        "html_sha256": "f89f77fd92f64470b625db4a767ed164f92bc10bbb469b0fbf9d986c392eff01"
+      },
+      "FP2": {
+        "best_s": "86.880",
+        "best_clock": "1:26.880",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1240/great-britain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:40.609489+00:00",
+        "html_sha256": "9a507334432d11f08e83bc9db90129e1691e29fa2a63c6c0df49510bc0bc2e79"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "hungary",
+      "calendar_order": 12,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.631",
+      "FP1": {
+        "best_s": "79.249",
+        "best_clock": "1:19.249",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1241/hungary/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:40.205823+00:00",
+        "html_sha256": "09404fc2c5083ac66c47dccd379284ccae2928dd5b3c5f1c6d02bb7b35ac50be"
+      },
+      "FP2": {
+        "best_s": "78.618",
+        "best_clock": "1:18.618",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1241/hungary/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:40.716803+00:00",
+        "html_sha256": "c655f027e5108b48f4c09e9fc6350443e485bf19ef3cfc0bcd2fd16a54d4c2c6"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "belgium",
+      "calendar_order": 13,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.428",
+      "FP1": {
+        "best_s": "103.903",
+        "best_clock": "1:43.903",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1242/belgium/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:40.041363+00:00",
+        "html_sha256": "4f67569e6442613a8662a6b6520463774bb1e53fb576fdd006e663f6081514f0"
+      },
+      "FP2": {
+        "best_s": "102.475",
+        "best_clock": "1:42.475",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1242/belgium/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:40.375837+00:00",
+        "html_sha256": "3b5e9ee2ac7be0e19b1d7cf5306bad32664c52e138bc356b933c0341be9cb8b4"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "netherlands",
+      "calendar_order": 14,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-2.467",
+      "FP1": {
+        "best_s": "73.230",
+        "best_clock": "1:13.230",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1243/netherlands/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:40.110961+00:00",
+        "html_sha256": "6d257550525d509d480bce0db03d8b367ae4badaede7cdc1587a72f07fd22883"
+      },
+      "FP2": {
+        "best_s": "70.763",
+        "best_clock": "1:10.763",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1243/netherlands/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:40.442399+00:00",
+        "html_sha256": "dc89f38e70ae1d397ba4fcf1926a48ad6b56711bbf4df06bdfc8ed3c3873db79"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "italy",
+      "calendar_order": 15,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.341",
+      "FP1": {
+        "best_s": "82.199",
+        "best_clock": "1:22.199",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1244/italy/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:39.605197+00:00",
+        "html_sha256": "1acc228e256f736991017b014085c6d88f6ef14f4382b460539e7dc0158b081b"
+      },
+      "FP2": {
+        "best_s": "80.858",
+        "best_clock": "1:20.858",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1244/italy/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:39.911233+00:00",
+        "html_sha256": "12897243acea89cf8f3b3f37c069d697352c59c719b8fd51e746c75cc36e2cbd"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "azerbaijan",
+      "calendar_order": 16,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-2.299",
+      "FP1": {
+        "best_s": "106.282",
+        "best_clock": "1:46.282",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1245/azerbaijan/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:39.505963+00:00",
+        "html_sha256": "58fd32d2e3942e3d7161d5379c9c5e56b8909f8dc11dd41f85a8a1d84a4deda3"
+      },
+      "FP2": {
+        "best_s": "103.983",
+        "best_clock": "1:43.983",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1245/azerbaijan/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:39.832562+00:00",
+        "html_sha256": "71e41e76bef061c1812ba16769c397c0ac081bf77be8f9431d854d5d60391c9b"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "singapore",
+      "calendar_order": 17,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.895",
+      "FP1": {
+        "best_s": "92.369",
+        "best_clock": "1:32.369",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1246/singapore/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:39.372729+00:00",
+        "html_sha256": "43f2820e80e7c5e321a3a2b0b2fd0ea63a207b820d9215c38abbb4bbfcacb980"
+      },
+      "FP2": {
+        "best_s": "91.474",
+        "best_clock": "1:31.474",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1246/singapore/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:39.726342+00:00",
+        "html_sha256": "7ea31bd5a1c59d93cb58af6b74e744bec6d24d6a86c569cdbdfa4f51f4e40fcb"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "united-states",
+      "calendar_order": 18,
+      "classification": "Sprint event session navigation contains no FP2.",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "93.908",
+        "best_clock": "1:33.908",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1247/united-states/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:39.286223+00:00",
+        "html_sha256": "48dda860898534dec5e5f5fc76034d0ef6d16f93cb050839a2a4d5fc0777a6fb"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": null,
+        "retrieved_utc": null,
+        "html_sha256": null
+      }
+    },
+    {
+      "year": 2024,
+      "event": "mexico",
+      "calendar_order": 19,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.081",
+      "FP1": {
+        "best_s": "78.958",
+        "best_clock": "1:18.958",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1248/mexico/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:39.144214+00:00",
+        "html_sha256": "ba7960c8ad2c6504bf8f636fc2ff0b2298028a3a70cac93c00c7a35a0662ed1c"
+      },
+      "FP2": {
+        "best_s": "77.877",
+        "best_clock": "1:17.877",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1248/mexico/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:39.652887+00:00",
+        "html_sha256": "ed8ed6884fe348236cd77b53639462053598f75dd62581e897750a27dac6fa86"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "brazil",
+      "calendar_order": 20,
+      "classification": "Sprint event session navigation contains no FP2.",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "70.950",
+        "best_clock": "1:10.950",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1249/brazil/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:38.799639+00:00",
+        "html_sha256": "9ee3b816d391c24e761effaa6fd1de0235f6117258da6349934ed2241e9c1ff9"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": null,
+        "retrieved_utc": null,
+        "html_sha256": null
+      }
+    },
+    {
+      "year": 2024,
+      "event": "las-vegas",
+      "calendar_order": 21,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.653",
+      "FP1": {
+        "best_s": "96.451",
+        "best_clock": "1:36.451",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1250/las-vegas/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:38.879519+00:00",
+        "html_sha256": "2215cee5d8643f72bec832f556888dfeca735a5a05bd6b0f68b09158529ddf33"
+      },
+      "FP2": {
+        "best_s": "94.798",
+        "best_clock": "1:34.798",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1250/las-vegas/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:39.217803+00:00",
+        "html_sha256": "eca24c450cf9dc442901e31402f863847acb0ad9f9cf0cd1b0b234cf3f68857c"
+      }
+    },
+    {
+      "year": 2024,
+      "event": "qatar",
+      "calendar_order": 22,
+      "classification": "Sprint event session navigation contains no FP2.",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "82.425",
+        "best_clock": "1:22.425",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1251/qatar/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:38.943246+00:00",
+        "html_sha256": "eea8d3bccd24b44478543884a8142981bd92be09c5e8f4ba07b7586d954e8347"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": null,
+        "retrieved_utc": null,
+        "html_sha256": null
+      }
+    },
+    {
+      "year": 2024,
+      "event": "abu-dhabi",
+      "calendar_order": 23,
+      "classification": "Oscar absent from FP1 classification",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2024/races/1252/abu-dhabi/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:38.731589+00:00",
+        "html_sha256": "89e86fc1d37ddb37bd520d780edf83c87ab8f583277c0efd6314aa5f2a68e37d"
+      },
+      "FP2": {
+        "best_s": "83.751",
+        "best_clock": "1:23.751",
+        "source_url": "https://www.formula1.com/en/results/2024/races/1252/abu-dhabi/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:39.067455+00:00",
+        "html_sha256": "4dade5eee9be98c4da6589356a4a29106e459008011e3d89698585898138c2f6"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "australia",
+      "calendar_order": 0,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.107",
+      "FP1": {
+        "best_s": "77.670",
+        "best_clock": "1:17.670",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1254/australia/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:54.121925+00:00",
+        "html_sha256": "530c6d8d9454a5c943ac5cd670180ba7e97b2030fead5e161e8a967317c735c7"
+      },
+      "FP2": {
+        "best_s": "76.563",
+        "best_clock": "1:16.563",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1254/australia/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:54.698480+00:00",
+        "html_sha256": "95ff646fdb04a4c78c906d4817344f00e30ea50fd62f26c4e72f2cb3dff50a68"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "china",
+      "calendar_order": 1,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "92.153",
+        "best_clock": "1:32.153",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1255/china/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:54.575098+00:00",
+        "html_sha256": "a597462e7970c22c21ec42a13a6a53ff2da5dc468c4e7ad9a2d9174e4fb49c7e"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1255/china/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:56.170000+00:00",
+        "html_sha256": "02d9bcd9bdea3995d913794735f0a39b752e55656b9b67e9b38782c82bf5dce0"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "japan",
+      "calendar_order": 2,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.594",
+      "FP1": {
+        "best_s": "89.708",
+        "best_clock": "1:29.708",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1256/japan/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:54.344508+00:00",
+        "html_sha256": "0cbc4c6e35b5f55fb8646f7c4db12988f39bdc1ae2992baf0832b98d48977409"
+      },
+      "FP2": {
+        "best_s": "88.114",
+        "best_clock": "1:28.114",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1256/japan/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:54.843935+00:00",
+        "html_sha256": "887cb3bf684437a7708c6dc6c7bc6fec26de70b02eeff3640e991d87e38698e9"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "bahrain",
+      "calendar_order": 3,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-4.003",
+      "FP1": {
+        "best_s": "94.508",
+        "best_clock": "1:34.508",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1257/bahrain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:54.352906+00:00",
+        "html_sha256": "8b8585f6cedb26e9aa3f89f2cff810096cd67f8b8ea9f4a088c1c9f242e560fa"
+      },
+      "FP2": {
+        "best_s": "90.505",
+        "best_clock": "1:30.505",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1257/bahrain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:54.843531+00:00",
+        "html_sha256": "f32271ae2c5167de714e6eddf85db4e5003eacca9fa092b086af6c1e4d9bf22d"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "saudi-arabia",
+      "calendar_order": 4,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.911",
+      "FP1": {
+        "best_s": "89.341",
+        "best_clock": "1:29.341",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1258/saudi-arabia/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:54.121536+00:00",
+        "html_sha256": "c3b0c4c30bbf12f916fb0421c7eef3405f5af82621abde6503084bc06d2e5b62"
+      },
+      "FP2": {
+        "best_s": "88.430",
+        "best_clock": "1:28.430",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1258/saudi-arabia/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:54.826575+00:00",
+        "html_sha256": "2480aedc8e270df135606e3bf2d402cdf9603d185e856b2cbfdf13a0d0e46dfb"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "miami",
+      "calendar_order": 5,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "87.128",
+        "best_clock": "1:27.128",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1259/miami/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:55.681518+00:00",
+        "html_sha256": "699a9b8dafa3290cf24f8336f44ef54508305ff8a2421feca4182ab255dcb5d2"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1259/miami/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:56.787864+00:00",
+        "html_sha256": "222904233e06585c9faa747462e786dd352b673cf765f45e62468981b6b6cb4c"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "emilia-romagna",
+      "calendar_order": 6,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.252",
+      "FP1": {
+        "best_s": "76.545",
+        "best_clock": "1:16.545",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1260/emilia-romagna/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:55.322829+00:00",
+        "html_sha256": "8bf62328ee0134325ab0abd6e3da7ff9200bfc5bd5e1c78950fa6a6b5562962a"
+      },
+      "FP2": {
+        "best_s": "75.293",
+        "best_clock": "1:15.293",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1260/emilia-romagna/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:55.717134+00:00",
+        "html_sha256": "98e6a5b02c8ed10ce5ebba9e90fc2d945fcd8d4e781a924ad1e3e3137eb1d56e"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "monaco",
+      "calendar_order": 7,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.949",
+      "FP1": {
+        "best_s": "72.342",
+        "best_clock": "1:12.342",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1261/monaco/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:55.528344+00:00",
+        "html_sha256": "05693b7ca476221b5ff1378c4124457a34ce1a7ce389c9685ddda3000156a40d"
+      },
+      "FP2": {
+        "best_s": "71.393",
+        "best_clock": "1:11.393",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1261/monaco/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:56.170442+00:00",
+        "html_sha256": "34f0914eb4211486ac5c7f2ee1378e82cfa1c10ac2a074381542b201e4096396"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "spain",
+      "calendar_order": 8,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.534",
+      "FP1": {
+        "best_s": "74.294",
+        "best_clock": "1:14.294",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1262/spain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:55.390807+00:00",
+        "html_sha256": "72f591f1c8720a67c7e91663b658f16f4e04ae85e01953fb639f40ae452dfd6f"
+      },
+      "FP2": {
+        "best_s": "72.760",
+        "best_clock": "1:12.760",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1262/spain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:56.167762+00:00",
+        "html_sha256": "79292ad86776384a59f9347a5bb35c4f2bc810d049034d9afde45dc9e3cc0cca"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "canada",
+      "calendar_order": 9,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.636",
+      "FP1": {
+        "best_s": "74.198",
+        "best_clock": "1:14.198",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1263/canada/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:56.787610+00:00",
+        "html_sha256": "3536bb3de721e47187edc9aebcf451ea7068de237529305f19c6e2ffa9008ae6"
+      },
+      "FP2": {
+        "best_s": "72.562",
+        "best_clock": "1:12.562",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1263/canada/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:57.687887+00:00",
+        "html_sha256": "f77ad434cc00e68a6e4569846bc2b921c0281f27899ec31a004df72a69dad31f"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "austria",
+      "calendar_order": 10,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.960",
+      "FP1": {
+        "best_s": "65.697",
+        "best_clock": "1:05.697",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1264/austria/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:57.222940+00:00",
+        "html_sha256": "7969093b51099ae1eeb7e5a629c39165c29ca0f76865e3fd7ae4e7e160185c97"
+      },
+      "FP2": {
+        "best_s": "64.737",
+        "best_clock": "1:04.737",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1264/austria/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:57.931998+00:00",
+        "html_sha256": "533eeb25e489e27d07f6d2f8266ea7d39a6809fbadc8be7920ebe9e9ee2024eb"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "great-britain",
+      "calendar_order": 11,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.756",
+      "FP1": {
+        "best_s": "87.042",
+        "best_clock": "1:27.042",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1277/great-britain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:57.410867+00:00",
+        "html_sha256": "b2307cd2f7d634e62098155e17a95c8d121c20fefa87a80e837ac4f48ef8b109"
+      },
+      "FP2": {
+        "best_s": "86.286",
+        "best_clock": "1:26.286",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1277/great-britain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:58.321195+00:00",
+        "html_sha256": "511fb559f84e791d5ec8494aaed02760643f0ecdf7b032b406a68fa4cf3406e6"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "belgium",
+      "calendar_order": 12,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "102.022",
+        "best_clock": "1:42.022",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1265/belgium/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:11.907123+00:00",
+        "html_sha256": "b68d9ffbaeadfb9e32a67399a5a5cf955f6f1e06d4426a4a54d940459694e011"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1265/belgium/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:12.641891+00:00",
+        "html_sha256": "ad16b14a3da35b2caa546338ab577ddc7e89ca6b09004db98a3d9153223f895c"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "hungary",
+      "calendar_order": 13,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.156",
+      "FP1": {
+        "best_s": "76.071",
+        "best_clock": "1:16.071",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1266/hungary/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:11.602459+00:00",
+        "html_sha256": "9fd7315f34d24df085dd500cea659ff76e948655b5038e17bfb38f0b5513e231"
+      },
+      "FP2": {
+        "best_s": "75.915",
+        "best_clock": "1:15.915",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1266/hungary/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:12.290919+00:00",
+        "html_sha256": "3a34716dfbb5d168e1db8892575545ba82300a57cfdf9861c7e434a4b68ba5c7"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "netherlands",
+      "calendar_order": 14,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.591",
+      "FP1": {
+        "best_s": "70.570",
+        "best_clock": "1:10.570",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1267/netherlands/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:11.913526+00:00",
+        "html_sha256": "22e11f0fc68994009228fe168a029639f97a8d0bb11f2a672e11b4a569a1b256"
+      },
+      "FP2": {
+        "best_s": "69.979",
+        "best_clock": "1:09.979",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1267/netherlands/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:12.971050+00:00",
+        "html_sha256": "25c70d5ef83f657e1f4ca92c6c4fc1438ac35bbd580b4629d028b24a69d3517f"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "italy",
+      "calendar_order": 15,
+      "classification": "Piastri_absent_from_FP1_classification",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1268/italy/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:11.862855+00:00",
+        "html_sha256": "107cfc63a62d9ddbc2aec2e55fff0db11ea8f118d4c02c760801c67da5b2902d"
+      },
+      "FP2": {
+        "best_s": "80.059",
+        "best_clock": "1:20.059",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1268/italy/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:12.734878+00:00",
+        "html_sha256": "c861cfc57c4ab6932aa5c7beacbea2395b3cbd9f345960ea24471d32e42579d5"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "azerbaijan",
+      "calendar_order": 16,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.719",
+      "FP1": {
+        "best_s": "103.014",
+        "best_clock": "1:43.014",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1269/azerbaijan/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:11.706829+00:00",
+        "html_sha256": "e1ec77104a027f02ed1de6ff093f578838d2f14afb538887798dc8813b8ad69d"
+      },
+      "FP2": {
+        "best_s": "102.295",
+        "best_clock": "1:42.295",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1269/azerbaijan/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:12.507182+00:00",
+        "html_sha256": "ed13168cb76b370306806a63c0cdee9df474c7160940d4507284bfebe75dcd1d"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "singapore",
+      "calendar_order": 17,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.767",
+      "FP1": {
+        "best_s": "91.481",
+        "best_clock": "1:31.481",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1270/singapore/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:12.750487+00:00",
+        "html_sha256": "93fbecd467fb6d45cbdb634dc8bad1c5712a6c1e00958e930f0aedf654124792"
+      },
+      "FP2": {
+        "best_s": "90.714",
+        "best_clock": "1:30.714",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1270/singapore/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:13.773046+00:00",
+        "html_sha256": "7513c57388bf8a46dcc13709f7930fc1144f113d17d5faaa118b908f2fd4c5df"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "united-states",
+      "calendar_order": 18,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "93.573",
+        "best_clock": "1:33.573",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1271/united-states/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:13.191363+00:00",
+        "html_sha256": "1360cee056b3ef266d6587be14dbead33e212a2168dbceb6777d3a7ad5b2f364"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1271/united-states/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:14.661202+00:00",
+        "html_sha256": "4e0220be9974944576fa54ca16a14cbcc2fd2e2f41dccfd48aaf7af8d7caf2d4"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "mexico",
+      "calendar_order": 19,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.552",
+      "FP1": {
+        "best_s": "78.784",
+        "best_clock": "1:18.784",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1272/mexico/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:13.211932+00:00",
+        "html_sha256": "8e17fecad95cab9c2b124d675929fab3a64b0063c4d54a5c48bc5ea1bdf66274"
+      },
+      "FP2": {
+        "best_s": "78.232",
+        "best_clock": "1:18.232",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1272/mexico/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:14.138287+00:00",
+        "html_sha256": "03992edb09da88712a292590fa7f29cfa449e2e45e700cd23e5bc2089ec412ea"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "brazil",
+      "calendar_order": 20,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "69.998",
+        "best_clock": "1:09.998",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1273/brazil/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:13.215057+00:00",
+        "html_sha256": "a37503621a704714cd1cbae1701d781798d7bdf17434e548cb2fcec1a3849760"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1273/brazil/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:14.314217+00:00",
+        "html_sha256": "17f4a15645e892e2c672f429f88a954c68fd7d9702121cc67d39023e2ec552f8"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "las-vegas",
+      "calendar_order": 21,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.957",
+      "FP1": {
+        "best_s": "95.450",
+        "best_clock": "1:35.450",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1274/las-vegas/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:13.755402+00:00",
+        "html_sha256": "80bc2cfa736bd9cb94c0376cc32ef6e408b378bb96ba6cf0f1c6143b32b30bef"
+      },
+      "FP2": {
+        "best_s": "94.493",
+        "best_clock": "1:34.493",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1274/las-vegas/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:14.472806+00:00",
+        "html_sha256": "1a7e47d6da99bbf96f591fd2e88c88e3ffc447c85171f968664b5bcd41e12c87"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "qatar",
+      "calendar_order": 22,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "80.924",
+        "best_clock": "1:20.924",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1275/qatar/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:14.660423+00:00",
+        "html_sha256": "dc8e05b1ceb37320cc1744efc3ca39c4e0201654d0ef229a80addf8b046c7c3f"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1275/qatar/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:15.463586+00:00",
+        "html_sha256": "10d3b8cc807fca0d21958e1cab3037afbbea50496d1003175ac9baea4d1f5948"
+      }
+    },
+    {
+      "year": 2025,
+      "event": "abu-dhabi",
+      "calendar_order": 23,
+      "classification": "Piastri_absent_from_FP1_classification",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2025/races/1276/abu-dhabi/practice/1",
+        "retrieved_utc": "2026-11-28T11:22:14.687069+00:00",
+        "html_sha256": "a75d5213de6e6f233b06acfca6902cd3d28cc4cc33b90f8c48c5bd69bccb7fd8"
+      },
+      "FP2": {
+        "best_s": "83.763",
+        "best_clock": "1:23.763",
+        "source_url": "https://www.formula1.com/en/results/2025/races/1276/abu-dhabi/practice/2",
+        "retrieved_utc": "2026-11-28T11:22:15.468427+00:00",
+        "html_sha256": "b1b7866a8fddc695fb9a84d7342d9beee09889aaf0f19e50a2b6c9fbb026fe13"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "australia",
+      "calendar_order": 0,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.613",
+      "FP1": {
+        "best_s": "81.342",
+        "best_clock": "1:21.342",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1279/australia/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:21.192131+00:00",
+        "html_sha256": "bcf69e886b71051831d7240f94a2f342afc28d8085c6e85ef0bfbc560beb429f"
+      },
+      "FP2": {
+        "best_s": "79.729",
+        "best_clock": "1:19.729",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1279/australia/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:21.795825+00:00",
+        "html_sha256": "e11b19a2743b9d40540d561024fb4e6dda0bb038c7fa67e338ce9eadfd5c1006"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "china",
+      "calendar_order": 1,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "93.472",
+        "best_clock": "1:33.472",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1280/china/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:21.446480+00:00",
+        "html_sha256": "17d1d822b33735996bb0266520597396bd93ecb036fe74f7e7ff4bde697270c2"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1280/china/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:22.036770+00:00",
+        "html_sha256": "ebcd2c99e6af94e403a552b9b971d2d6cdfaf55d31bb8cfa17e60a0d48332b19"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "japan",
+      "calendar_order": 2,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.732",
+      "FP1": {
+        "best_s": "91.865",
+        "best_clock": "1:31.865",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1281/japan/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:21.205840+00:00",
+        "html_sha256": "957b9d5172accd03549b735182c424b1bfa8523a58cdaf43e1422f3e88cec39f"
+      },
+      "FP2": {
+        "best_s": "90.133",
+        "best_clock": "1:30.133",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1281/japan/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:22.030147+00:00",
+        "html_sha256": "931152408d0385191b48fd3cc33697d6c32333f431223f559e76a45b352b1cdd"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "miami",
+      "calendar_order": 3,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "89.758",
+        "best_clock": "1:29.758",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1284/miami/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:21.556208+00:00",
+        "html_sha256": "5a7cedc553ae3916feb7a34b49c6c1b74b39e8863efa1e551575004c07291cd2"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1284/miami/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:22.038365+00:00",
+        "html_sha256": "6a24bd0c3e8710d643ee4286b565342745cd0621dceab45e097e55d1456d436d"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "canada",
+      "calendar_order": 4,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "74.963",
+        "best_clock": "1:14.963",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1285/canada/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:21.191693+00:00",
+        "html_sha256": "7ed0e7dbb3db9e0c2424a531222c67611c5ebba36dc972fb1d4a19074b49072c"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1285/canada/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:21.796112+00:00",
+        "html_sha256": "7316985aaab9633122602d3fcdc1fc4e129c964d516f739839f1d547ecf3f8d0"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "monaco",
+      "calendar_order": 5,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.477",
+      "FP1": {
+        "best_s": "75.565",
+        "best_clock": "1:15.565",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1286/monaco/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:22.382534+00:00",
+        "html_sha256": "94023e4422b1aa69ba59e924614550926fdbc31e49e353f37ee9429000771af7"
+      },
+      "FP2": {
+        "best_s": "74.088",
+        "best_clock": "1:14.088",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1286/monaco/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:23.262853+00:00",
+        "html_sha256": "45f974a1a1443a816ccfee9454a46930325d773e69dc6e7e4e974af8d60910e4"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "barcelona-catalunya",
+      "calendar_order": 6,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.083",
+      "FP1": {
+        "best_s": "76.566",
+        "best_clock": "1:16.566",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1287/barcelona-catalunya/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:22.395046+00:00",
+        "html_sha256": "af6a100b1751981db4d7834d8e1be459d6768c456e03fcc037a34997de924af3"
+      },
+      "FP2": {
+        "best_s": "75.483",
+        "best_clock": "1:15.483",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1287/barcelona-catalunya/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:23.262503+00:00",
+        "html_sha256": "a965bc8ba91153fb3506e7d3b9426aa83bfcbc83aa491ee22dd7d99941c4d408"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "austria",
+      "calendar_order": 7,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.662",
+      "FP1": {
+        "best_s": "67.913",
+        "best_clock": "1:07.913",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1288/austria/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:22.723819+00:00",
+        "html_sha256": "f60a9c1e69b90dddcb06c2f56cc54c069f18e8e9202b59a982efa4870db76773"
+      },
+      "FP2": {
+        "best_s": "67.251",
+        "best_clock": "1:07.251",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1288/austria/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:23.628159+00:00",
+        "html_sha256": "709812e6ec5b05e7908e5d818d02ca77301882f94c3a50fb39bd254c07677e19"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "great-britain",
+      "calendar_order": 8,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "90.147",
+        "best_clock": "1:30.147",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1289/great-britain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:22.721248+00:00",
+        "html_sha256": "91d712880307061daef42bc79a54070eb0600bbb6b888793605877e80187c271"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1289/great-britain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:23.643273+00:00",
+        "html_sha256": "e9f7bf76c688dc4eb602bf0392268d4bc2c663fbf938171decbc7bf97a672325"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "belgium",
+      "calendar_order": 9,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.596",
+      "FP1": {
+        "best_s": "107.522",
+        "best_clock": "1:47.522",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1290/belgium/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:22.722147+00:00",
+        "html_sha256": "3f018fb9794243c1b17b550723e4d995b69d3e14562e9521612ea57cfe7f9c21"
+      },
+      "FP2": {
+        "best_s": "106.926",
+        "best_clock": "1:46.926",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1290/belgium/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:23.826862+00:00",
+        "html_sha256": "b2e562ecefce342abf95f007bc80accf031ca1d0dc6300afdaa5edc434207cd4"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "hungary",
+      "calendar_order": 10,
+      "classification": "Piastri_absent_from_FP1_classification",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1291/hungary/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:24.042259+00:00",
+        "html_sha256": "b4e21cc60bf8f00412618731c4e15ccdcfdabb2d8174b1f286d8b443fe6ee9a0"
+      },
+      "FP2": {
+        "best_s": "80.101",
+        "best_clock": "1:20.101",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1291/hungary/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:24.924096+00:00",
+        "html_sha256": "828584c12a2c4c21cd8267a7b59ba4c967a399be79a42a3eaa95401ddfad0180"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "netherlands",
+      "calendar_order": 11,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "73.608",
+        "best_clock": "1:13.608",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1292/netherlands/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:24.166857+00:00",
+        "html_sha256": "c5cf3f248b39bce4591c6118a6f34ce0d41b016f6d77f98bb222cb49ef51c54e"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1292/netherlands/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:25.244124+00:00",
+        "html_sha256": "a1a5bbbe135fe978d31e41df13b7ff6d701191c9380e23d70720cbd4a11ef03c"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "italy",
+      "calendar_order": 12,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.156",
+      "FP1": {
+        "best_s": "84.184",
+        "best_clock": "1:24.184",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1293/italy/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:24.447086+00:00",
+        "html_sha256": "6875bb6a1ac76acb3d7488156f0cb23dc20007773aca23d7ca8516b7837f48df"
+      },
+      "FP2": {
+        "best_s": "83.028",
+        "best_clock": "1:23.028",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1293/italy/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:25.536036+00:00",
+        "html_sha256": "75e800da24c14842dccbd8ab79061b1023a25e0a55be9b7b5ff8d03d4766d9eb"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "spain",
+      "calendar_order": 13,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.948",
+      "FP1": {
+        "best_s": "95.148",
+        "best_clock": "1:35.148",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1294/spain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:24.425304+00:00",
+        "html_sha256": "d9bc6121224aa9498dac2baa0a7da4596a00cc39cd2c94b7cea40dca78884dd6"
+      },
+      "FP2": {
+        "best_s": "94.200",
+        "best_clock": "1:34.200",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1294/spain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:25.381941+00:00",
+        "html_sha256": "d85ed9a8ed321b3c648fd8f1e51a51362f3b204c1b529e6cf65b24438b3314a2"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "azerbaijan",
+      "calendar_order": 14,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.541",
+      "FP1": {
+        "best_s": "106.398",
+        "best_clock": "1:46.398",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1295/azerbaijan/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:24.446590+00:00",
+        "html_sha256": "550ee31088fb1d6e6c8908232cd99e5b4b240c85b9667516dda403c228355407"
+      },
+      "FP2": {
+        "best_s": "104.857",
+        "best_clock": "1:44.857",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1295/azerbaijan/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:25.392403+00:00",
+        "html_sha256": "7b5f4b4b085da6a0e41c77d9e714c32525d1d3b3a016dba1c14503042be84e09"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "bahrain",
+      "calendar_order": 15,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-1.377",
+      "FP1": {
+        "best_s": "99.276",
+        "best_clock": "1:39.276",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1308/bahrain/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:25.908076+00:00",
+        "html_sha256": "c407b973f53acd3ca9556c80e00ad4526a8282b81f978ee848e04ee51bfa467c"
+      },
+      "FP2": {
+        "best_s": "97.899",
+        "best_clock": "1:37.899",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1308/bahrain/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:26.446958+00:00",
+        "html_sha256": "29e756409a66b4d73efa442d165f1bdcba05c7e0133c3a18379d84d03d7c0de4"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "singapore",
+      "calendar_order": 16,
+      "classification": "no_FP2_sprint_weekend",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": "92.838",
+        "best_clock": "1:32.838",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1296/singapore/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:25.921908+00:00",
+        "html_sha256": "3eb94191f1551d01d91b7ca81b5ae0a2adc4a10d5ba5de7a459784f7f13f11ea"
+      },
+      "FP2": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1296/singapore/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:26.958926+00:00",
+        "html_sha256": "2ba84526c688600ed330a67d5a14c8385c5b7c55ee49300064676ea7e8176b44"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "united-states",
+      "calendar_order": 17,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.399",
+      "FP1": {
+        "best_s": "96.786",
+        "best_clock": "1:36.786",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1297/united-states/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:26.316539+00:00",
+        "html_sha256": "3410bdc07d94b44f6de100fd7eacb26d39dcb5253a960c058c927a9565292f13"
+      },
+      "FP2": {
+        "best_s": "96.387",
+        "best_clock": "1:36.387",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1297/united-states/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:27.195929+00:00",
+        "html_sha256": "dd9af2c553b88146c1343e94561c08acbe6fd0a3f7c9962a6cc00853eec0ae23"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "mexico",
+      "calendar_order": 18,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.907",
+      "FP1": {
+        "best_s": "79.376",
+        "best_clock": "1:19.376",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1298/mexico/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:26.318568+00:00",
+        "html_sha256": "871dcba66ce47eafb06a11a6cb086c066d8c120fc14bc990f36db7818e914d2e"
+      },
+      "FP2": {
+        "best_s": "78.469",
+        "best_clock": "1:18.469",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1298/mexico/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:27.189682+00:00",
+        "html_sha256": "7da5df197d1a4c0aae0d270d46620796dae228f9613806fa382bb3fc5c1b86f9"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "brazil",
+      "calendar_order": 19,
+      "classification": "Piastri_absent_from_FP1_classification",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1299/brazil/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:26.319376+00:00",
+        "html_sha256": "920442b6266afffcd74ba017eadae6003c5e6ab2fd10bdda6dfb19c7da331e2d"
+      },
+      "FP2": {
+        "best_s": "71.084",
+        "best_clock": "1:11.084",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1299/brazil/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:27.528185+00:00",
+        "html_sha256": "bd6696f3e63f48685b912f54f8ee28991ffa97d05b6b769320b00ba34adabfda"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "las-vegas",
+      "calendar_order": 20,
+      "classification": "Piastri_absent_from_FP1_classification",
+      "delta_fp2_minus_fp1_s": null,
+      "FP1": {
+        "best_s": null,
+        "best_clock": null,
+        "source_url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:27.175059+00:00",
+        "html_sha256": "e04d522a61239f8618eedd858d49311134bf1b39a2ca212f84252b75ef79e7da"
+      },
+      "FP2": {
+        "best_s": "108.453",
+        "best_clock": "1:48.453",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:27.896786+00:00",
+        "html_sha256": "19356721d0fa59c12cb348312080a882ce40ff88c8db9e8fb277e02d66319e65"
+      }
+    },
+    {
+      "year": 2026,
+      "event": "qatar",
+      "calendar_order": 21,
+      "classification": "faster",
+      "delta_fp2_minus_fp1_s": "-0.528",
+      "FP1": {
+        "best_s": "84.077",
+        "best_clock": "1:24.077",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/1",
+        "retrieved_utc": "2026-11-28T11:21:27.618795+00:00",
+        "html_sha256": "2ae401f34d431424c1cbcc9290142e867b708dd8824b80529a57fb34ef34ef9f"
+      },
+      "FP2": {
+        "best_s": "83.549",
+        "best_clock": "1:23.549",
+        "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/2",
+        "retrieved_utc": "2026-11-28T11:21:28.106428+00:00",
+        "html_sha256": "ca96b3dc7013a33712ae0baf9435be1c44fc0326178aadfe122710a118904e2b"
+      }
+    }
+  ]
+}

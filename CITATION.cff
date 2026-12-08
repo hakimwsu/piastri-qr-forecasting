@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the project and its original data/method sources when discussing this work."
+title: "Forecasting Oscar Piastri's Formula 1 Lap Times with QR Least Squares"
+type: software
+authors:
+  - family-names: Nizam
+    given-names: Hakim
+repository-code: "https://github.com/hakimwsu/piastri-qr-forecasting"
+date-released: 2026-12-08
+version: "2026.12.08"

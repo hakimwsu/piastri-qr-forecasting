@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "python": "3.14.6",
+  "initial_files": [
+    "MATH420_Piastri_Final_Project.ipynb"
+  ],
+  "executed_code_cells": 44,
+  "inline_graphs": 17,
+  "exported_png_graphs": 17,
+  "error_outputs": 0,
+  "network_or_login_required": false,
+  "notebook_sha256": "fc694f3fd012b5a104a0141898164cfd25480c6a4a167874acc9763757c215ec",
+  "scientific_result_checks": "passed",
+  "fresh_requirements_install": "passed",
+  "installation_platform": "Windows x64",
+  "comparison_to_private_scientific_results": "passed; all numerical leaves within 1e-8 absolute / 1e-10 relative; flags and nulls identical",
+  "all_17_graphs_byte_identical_to_visually_reviewed_versions": true,
+  "report_pages": 10,
+  "report_pdf_sha256": "ecdab6464d0afa2228f5f9431ae3983a7a6c4785c4aa1a00a80aa253e129fe28",
+  "original_submission_notebook_unchanged": true
+}

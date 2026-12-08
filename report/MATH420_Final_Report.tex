@@ -1,0 +1,343 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,array,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ones}{\mathbf 1}
+\renewcommand{\floatpagefraction}{0.75}
+\setlength{\emergencystretch}{1em}
+\title{Forecasting Oscar Piastri's Formula 1 Lap Times\\with QR Least Squares}
+\author{Hakim Nizam\\MATH 420: Linear Algebra, Washington State University}
+\date{Final project: application of linear algebra\\December 8, 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Can race-progression and tyre features predict Oscar Piastri's specified Formula 1 lap durations more accurately than a mean benchmark? This project uses orthogonal projection and QR factorization to fit and evaluate those feature models. The cases give mixed evidence: a retrospective S\~ao Paulo replay favours the mean; historical Las Vegas validation favours the feature model, while its 2026 forecast conditions do not match the targets. Qatar's target durations are now independently confirmed, but its original eligibility gate remains unmet, so formal scoring is unavailable. The Abu Dhabi lap scenarios are unscorable because Piastri started on used Softs. A separate Abu Dhabi experiment predicts race-result order from session ranks; its actual race-order error is slightly larger than the qualifying/grid benchmark. The report proves the least-squares solution and benchmark claims, gives worked predictions, and separates numerical correctness from evidence of predictive improvement.
+\end{abstract}
+
+\section{Research question and scope}
+
+A lap time depends on race phase, tyres, traffic, weather, flags and strategy. A simple regression represents selected patterns without identifying their separate physical causes. The response here is the duration, in seconds, of a specified Oscar Piastri lap. The principal question is whether progression and tyre features improve prediction relative to an explicit mean on the same target observations.
+
+The study follows one driver across several events, comparing predictors within each event. Raw times at different circuits are not a common performance scale. A secondary Abu Dhabi experiment predicts race-result order from practice and qualifying ranks. Its response is ordinal rank, not a duration; its errors are assessed separately from the main lap-time question.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Fixed tasks, prediction origins and final evidence status. Dates are UTC; M/H denotes Medium/Hard.}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.25\linewidth}>{\raggedright\arraybackslash}p{.29\linewidth}>{\raggedright\arraybackslash}p{.39\linewidth}@{}}
+\toprule
+Case and target & Origin / available information & Evaluation status\\
+\midrule
+S\~ao Paulo: laps 12--14 & Retrospective; train on laps 2--11 & Three scored targets; mean more accurate.\\[3pt]
+Vegas: 2024 laps 5--7 & Retrospective; train on 2023 & Three scored targets; QR more accurate.\\[3pt]
+Vegas 2026: laps 5--7 & Saved Nov.~18, 00:01:24; fresh M/H scenarios & Actual Soft targets; \(m=0\), errors undefined.\\[3pt]
+Qatar 2026: laps 5--7 & Saved Nov.~27, 04:42:13; before FP1 & Durations verified; closed unverified/unscorable; accepted count unknown.\\[3pt]
+Abu Dhabi 2026: laps 5--7 & Saved Dec.~6, 03:20:09; fresh M/H scenarios & Actual used Soft start; \(m=0\), errors undefined.\\[3pt]
+Abu Dhabi: race-table order & Same issue; practice/qualifying available & All 22 rows scored; baseline slightly better.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The open-source Pitwall project is related work on live F1 strategy and pace modelling~\cite{pitwall}. This project concentrates on an auditable comparison of numbered-lap predictions. The implementation record identifies NumPy, FastF1 and AI assistance separately.
+
+\section{Data, chronology and evaluation protocol}
+
+\subsection{What constitutes an observation}
+
+Driver number 81 and session identity distinguish Piastri's observations from other drivers and sessions. Raw timing, source URLs, receipt/retrieval times and exclusions are preserved. S\~ao Paulo uses a recorded F1 feed parsed with FastF1. Las Vegas combines historical FastF1 records with later FIA timing and Pirelli strategy evidence. Qatar uses OpenF1 historical timing and metadata, a separately recorded 2026 feed and FIA classification evidence. Abu Dhabi combines FIA timing, official F1 results and FastF1 historical archives~\cite{fastf1,openf1,fia-brazil,fia-vegas,qatar-final,abu-data}.
+
+The analysis retains the preserved prediction issues and source records, with a final evidence review dated December 8. An issue timestamp, a source timestamp and a retrieval timestamp have different roles. A timing-board position is not automatically an official classified position. The event sections state which observations have been reconciled and which eligibility questions remain unresolved.
+
+A tyre \emph{compound} specifies a tyre type, such as Medium or Hard. A \emph{stint} is a continuous run on one tyre set; tyre age is counted in laps. \emph{Green running} denotes running without an active caution. FP1 and FP2 are the first and second free-practice sessions.
+
+\subsection{Information available at the prediction origin}
+
+A retrospective test withholds target responses from fitting but reconstructs the analysis after the event. A prospective forecast additionally requires a preserved issue time before its outcomes, together with inputs, coefficients, conditions and fixed targets. Both are useful, with different evidential roles.
+
+S\~ao Paulo uses the earliest ten consecutive eligible first-stint laps, with constant compound and rainfall state, followed by the literal next three laps. Vegas and Qatar historical transfers train on earlier editions of the same event. Their tyre-aware historical tests use observed test-race tyre features as conditional inputs. A prospective issue must specify or observe those features before its target.
+
+Within each comparison both predictors use the same accepted target set. Missing or excluded targets keep their original lap numbers; convenient later laps do not replace them. No error-magnitude or lap-time-percentile filter removes large misses.
+
+\subsection{Eligibility and missing information}
+
+The Vegas and Qatar race protocols require positive recorded durations, appropriate timing consistency, green running, no reported rain, no pit crossing, no deletion and supported tyre information. Qatar's historical screen also checks three-sector sums within 0.02 seconds and uses an approximate lap interval with a one-second flag-boundary buffer. Unknown metadata remains unresolved or excluded under the applicable protocol.
+
+S\~ao Paulo has its own first-stint protocol and uses intermediates. \emph{No reported rain} is a weather observation, not a claim that the track was dry. The cases are not an identical-condition experiment.
+
+Accepted targets, known condition mismatches and unresolved targets are different outcomes. Vegas 2026 is a known mismatch; Qatar's final eligible count remains unknown at closure. Neither should be encoded as zero prediction error.
+
+\section{Mathematical method}
+
+\subsection{Design matrices}
+
+Let \(X\in\R^{n\times p}\) contain training features and \(y\in\R^n\) contain lap durations. Least squares minimizes
+\begin{equation}
+ f(b)=\|y-Xb\|_2^2.
+ \label{eq:objective}
+\end{equation}
+Here, \emph{QR model} means the selected feature regression fitted using QR. QR is the numerical solver; the comparison concerns feature models, and the mean benchmarks are also least-squares fits.
+The S\~ao Paulo line uses \(x_i=\ell_i-2\), with row \([1,x_i]\). Qatar's primary design uses \([1,(\ell_i-10)/10]\). The tyre-aware Vegas and secondary Qatar designs use
+\begin{equation}
+ X_{i,:}=\left[1,\frac{\ell_i-10}{10},\frac{a_i-10}{10},h_i\right],
+ \label{eq:conditional}
+\end{equation}
+where \(a_i\) is tyre age and \(h_i=1\) for Hard or \(0\) for Medium. Centering and nonzero scaling preserve the corresponding column span while changing coefficient units. These coefficients describe associations. Within one stint, lap number and tyre age move together; different stints help distinguish their columns.
+
+\subsection{The QR solution and its uniqueness}
+
+Assume \(X\) has independent columns. Its reduced QR factorization satisfies
+\[
+ X=QR,\quad Q^\top Q=I_p,\quad
+ Q\in\R^{n\times p},\quad R\in\R^{p\times p},
+\]
+with \(R\) upper triangular. For any \(b\),
+\[
+ y-Xb=(I-QQ^\top)y+Q(Q^\top y-Rb).
+\]
+The first term is orthogonal to \(\operatorname{col}(Q)\), since \(Q^\top(I-QQ^\top)y=0\); the second belongs to that space. Therefore
+\begin{equation}
+ \|y-Xb\|_2^2
+ =\|(I-QQ^\top)y\|_2^2+\|Q^\top y-Rb\|_2^2.
+ \label{eq:split}
+\end{equation}
+The first term is independent of \(b\). If \(Rv=0\), then \(Xv=QRv=0\), so column independence implies \(v=0\). Thus \(R\) is invertible and the unique minimizer satisfies
+\begin{equation}
+ R\widehat b=Q^\top y,\qquad X\widehat b=QQ^\top y.
+ \label{eq:solve}
+\end{equation}
+The fitted vector is the orthogonal projection of \(y\) onto \(\operatorname{col}(X)\). The residual \(r=y-X\widehat b\) satisfies \(Q^\top r=0\) and \(X^\top r=0\), the normal-equation condition. The implementation uses QR and a linear solve of the triangular system, without forming a matrix inverse~\cite{numpy}. These steps establish the projection and QR least-squares claims used here~\cite{book,notes}.
+
+\subsection{The mean baseline}
+
+A constant model has \(X=\ones\). The identity
+\[
+ \sum_i(y_i-c)^2
+ =\sum_i(y_i-\overline y)^2+n(c-\overline y)^2
+\]
+follows by expanding \(y_i-c=(y_i-\overline y)+(\overline y-c)\): the cross term vanishes because \(\sum_i(y_i-\overline y)=0\). Its final term is nonnegative and is zero only at \(c=\overline y\), proving the unique constant fit. With Medium/Hard indicator columns, the objective splits into a sum for each group, so the same argument gives one mean per nonempty group. Those two indicators span the same space as an intercept and a Hard indicator.
+
+S\~ao Paulo and Qatar's primary comparison use a global training mean. Las Vegas and Qatar's secondary comparison use the training mean for each target's compound.
+
+Each baseline space is contained in its expanded feature space. Hence the expanded model's minimized \emph{training} squared error cannot be larger. Equation~\eqref{eq:split} establishes optimality for the chosen training matrix and response; it does not establish smaller error on unseen laps.
+
+\section{Validation and course connections}
+
+For accepted target set \(I\), \(m=|I|>0\), define \(e_i=\widehat y_i-y_i\) and
+\[
+ \operatorname{MAE}=\frac1m\sum_{i\in I}|e_i|,
+ \qquad
+ \operatorname{RMSE}=\sqrt{\frac1m\sum_{i\in I}e_i^2}.
+\]
+Both are in seconds; RMSE gives more weight to larger misses. If \(m=0\), the metrics are undefined. If eligibility is unresolved, \(m\) is unknown.
+
+For Qatar, a separate descriptive calculation uses three \emph{observed} targets whose formal eligibility cannot be established. Its mean absolute and root mean squared differences are labelled \(D_{\rm abs}\) and \(D_{\rm rms}\). Their arithmetic uses denominator three without claiming three accepted targets. Full-precision values precede display rounding.
+
+Numerical checks verify \(QR\approx X\), \(Q^\top Q\approx I\), full column rank and \(X^\top r\approx0\). The frozen Qatar primary has rank two, condition number \(4.737\), and residual-orthogonality norm about \(4.0\times10^{-12}\). Its secondary has rank four and condition number \(11.526\). These support numerical consistency; held-out comparisons assess forecasting accuracy.
+
+The application uses column spaces (the patterns the model can represent), independence (whether coefficients are identifiable), orthogonal complements (the residual), norms (the fitting objective), and triangular systems (the QR solve). Singular values provide a rank/conditioning diagnostic:
+\[
+ \kappa_2(X)=\frac{\sigma_{\max}(X)}{\sigma_{\min}(X)}
+ \quad\text{for full column rank }X.
+\]
+QR is the implemented fit. SVD is a diagnostic connection; LU is background rather than the forecasting solver. Checked textbook locations include Sections 7.2--7.3, 8.4 and 8.5; Lectures 23 and 27--29 connect projection and least squares to the calculations~\cite{book,notes}. The SVD theorem and conditioning interpretation are used as diagnostics; the QR/projection and benchmark claims are proved above.
+
+\section{S\~ao Paulo: a retrospective counterexample}
+
+The 2026 replay trains on laps 2--11 and targets 12--14, with a constant recorded Intermediate compound and no reported rainfall. For \(x=0,\ldots,9\), the design \(X=[\ones,x]\) is \(10\times2\). An explicit reduced QR has
+\[
+ q_1=\frac{\ones}{\sqrt{10}},\quad
+ q_2=\frac{x-4.5\ones}{\sqrt{82.5}},\quad
+ R=\begin{bmatrix}\sqrt{10}&4.5\sqrt{10}\\0&\sqrt{82.5}\end{bmatrix}.
+\]
+Solving~\eqref{eq:solve} gives approximately \(\widehat b_0=88.76473\), \(\widehat b_1=-0.25134\) seconds per lap. The mean predicts \(87.63370\) seconds. For lap 12, row \([1,10]\) gives \(86.25133\).
+
+\begin{table}[htbp]
+\centering
+\caption{S\~ao Paulo retrospective targets. Times and paired errors are seconds.}
+\begin{tabular}{rrrr}
+\toprule
+Lap&Observed&Mean&QR line\\
+\midrule
+12&87.643&87.634&86.251\\
+13&87.774&87.634&86.000\\
+14&86.858&87.634&85.749\\
+\midrule
+\multicolumn{2}{l}{MAE, \(m=3\)}&0.308&1.425\\
+\multicolumn{2}{l}{RMSE, \(m=3\)}&0.455&1.451\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The line lowers training squared error from about \(8.748\) to \(3.536\) seconds squared, but extrapolates the decline too strongly on the held-out window. The mean is more accurate on these targets, illustrating the distinction between least-squares optimality and extrapolation.
+
+The original live pilot issued no first-stint forecast: startup and restart constraints left fewer than ten qualifying fresh observations. This comparison was generated afterward and remains retrospective. All 70 captured durations for laps 2--71 agree within 0.001 seconds with FIA lap analysis; lap 1 was recovered separately from the history chart, and the deleted-lap list has no car-81 entry~\cite{fia-brazil}. Measurement agreement does not remove condition-metadata requirements.
+
+\section{Las Vegas: validation and a scenario mismatch}
+
+\subsection{Historical comparison}
+
+The 2023--2025 archives each have 50 rows, with respectively 31, 44 and 43 initially eligible green-slick observations. The first historical test fits 2023 and evaluates fixed laps 5--7 in 2024, withholding the 2024 responses while using observed historical tyre features.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Las Vegas 2023-to-2024 retrospective transfer; errors are seconds.}
+\begin{tabular}{lrrrrr}
+\toprule
+2024 target set&\(m\)&Mean MAE&QR MAE&Mean RMSE&QR RMSE\\
+\midrule
+Fixed laps 5--7&3&3.276&1.813&3.314&1.899\\
+All eligible laps&44&1.323&0.881&1.873&1.100\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+QR is closer in this transfer. Refitting on 2023--2024 gives a \(75\times4\) rank-four design with condition number about \(10.12\) and coefficients
+\[
+ \widehat b\approx(99.69332,-0.87267,0.41576,0.03458)^\top.
+\]
+The Medium and Hard means are \(98.89309\) and \(98.24422\) seconds. The 2025 race is omitted from the primary pool because Piastri was disqualified for a plank non-conformity; its observations are retained for sensitivity work~\cite{fia-vegas-dsq}.
+
+\subsection{The separately issued 2026 forecast}
+
+The saved issue is dated November 17 Pacific time (November 18, 00:01:24 UTC), before the race. It specifies alternative fresh Medium and Hard starts for laps 5--7. On Mediums, lap 5 has row \([1,-0.5,-0.5,0]\) and prediction \(99.92177\) seconds; the Hard scenario changes the last coordinate to one. Hard laps 5 and 6 fall outside even the marginal historical race-lap range for that compound. No practice-adjusted 2026 issue was saved.
+
+\begin{table}[htbp]
+\centering
+\caption{Vegas 2026 targets used Softs: neither saved M/H scenario has an accepted target.}
+\begin{tabular}{rrrr}
+\toprule
+Lap&Observed, Soft&Saved QR, Medium&Saved QR, Hard\\
+\midrule
+5&98.851&99.922&99.956\\
+6&98.021&99.876&99.911\\
+7&98.200&99.830&99.865\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All 50 durations were recovered from FIA timing, including the opening lap from the history chart. Pirelli confirms a Soft start followed by Mediums after the lap-19 stop~\cite{fia-vegas,pirelli}. All three targets mismatch both saved starting-compound conditions, so \(m=0\) and primary MAE/RMSE are undefined. The six scenario rows concern three laps under alternatives, not six independent tests. The historical 2024 improvement is not a 2026 forecast result, and these gaps do not establish a causal 0.8-second track-condition benefit.
+
+\section{Qatar: forecasts saved before the weekend}
+
+\subsection{Historical evidence and the issue}
+
+The 2023--2025 Qatar corpus has 171 recorded laps, 57 per edition. The screen accepts 42, 37 and 47, giving 126 training observations. Two chronological primary checks accept only two fixed targets each: 2024 mean/QR MAEs are \(0.218/2.840\) seconds; 2025 values are \(0.689/1.379\). The mean wins both small checks, and those unfavourable QR results remain reported.
+
+The Qatar issue was saved November 27 at 04:42:13 UTC, before FP1, with race laps 5--7 fixed. Its historical accepted rows contain Mediums and Hards; a Soft target would have lacked direct compound support even though the primary model omits compound. Its primary rule is
+\[
+ \widehat t(\ell)=87.22324528-0.73848185\frac{\ell-10}{10},
+\]
+with global mean \(85.67477778\) seconds. The separate tyre-aware issue preserves Medium/Hard starting-age scenarios. The actual first set was fixed as Medium, starting age zero, at 16:05:06 UTC on race day, after the witnessed start but before the recorder received its first positive lap-duration update and before the conservative pretarget guard. Both issue and exclusive selection remain unchanged.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Qatar's fixed targets, in seconds. Durations are verified; formal eligibility remains unknown at closure.}
+\begin{tabular}{rrrrrr}
+\toprule
+Lap&Observed&Primary mean&Primary QR&Medium mean&Medium QR\\
+\midrule
+5&88.743&85.675&87.592&86.381&87.684\\
+6&88.741&85.675&87.519&86.381&87.589\\
+7&88.673&85.675&87.445&86.381&87.495\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Final evidence review and closure}
+
+Across these three observations, \(D_{\rm abs}/D_{\rm rms}\) is \(1.200/1.201\) seconds for primary QR and \(3.044/3.044\) for its mean. Medium-scenario QR gives \(1.130/1.131\), versus \(2.338/2.338\) for its Medium mean. These are descriptive arithmetic over three observed targets, not eligible-lap forecast scores. All prediction-minus-observation differences are negative.
+
+The December 8 review independently confirms all three durations using FIA Race Lap Analysis and OpenF1. The final deletion and race-control documents identify Piastri's deleted lap as lap 25, not a target~\cite{qatar-final}. These recoveries strengthen measurement and deletion evidence, but do not satisfy the entire frozen eligibility rule.
+
+The original gate also requires independent precise whole-lap UTC boundaries and an explicitly complete post-session metadata archive. OpenF1 documents its lap-start times as approximate. For example, its lap-5-to-lap-6 start interval is 88.699 seconds, differing from the measured lap-5 duration by 0.044 seconds, beyond the original 0.003-second boundary tolerance. Adding a measured duration to an approximate start would manufacture a confirming boundary. The required precise reconciliation and complete archive were not recovered. The experiment is therefore closed as \emph{unverified/unscorable}: the accepted count remains unknown and formal metrics are unavailable. This is different from Vegas's and Abu Dhabi's known \(m=0\) condition mismatches. The targets, forecasts and eligibility criteria are unchanged.
+
+FIA Document 50 is the Final Race Classification. It confirms Piastri third, 57 laps, 15 points, elapsed time 1:24:31.226 and best lap 1:26.533 on lap 35~\cite{qatar-final}. The verified classification closes the race-context question without resolving the separate lap-boundary gate.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/three_event_fixed_targets.pdf}
+\caption{Independent event-specific target displays. Brazil is retrospective; Vegas shows Soft laps excluded from saved M/H scenarios. Qatar's durations are independently confirmed, but its displayed forecast differences remain descriptive because formal eligibility is unverified. The circuits have independent axes; raw durations are not a common performance scale.}
+\label{fig:cases}
+\end{figure}
+
+\section{Abu Dhabi: a completed prospective issue}
+
+\subsection{Conditional lap-duration experiment}
+
+The original preparation recovered 174 positive FIA durations from the 2023--2025 races. Subsequent screening produced 151 accepted historical observations, rather than treating every recovered duration as an accepted training row. The four-column tyre-aware design in Equation~\eqref{eq:conditional} has rank four and condition number 10.955. Training on 2023--2024 and testing 54 accepted 2025 laps gives QR MAE 1.052 seconds versus 1.312 for the compound mean. For the fixed 2025 laps 5--7, QR MAE is 0.522 seconds. These are historical conditional tests, using the observed tyre features, not results from a 2026 forecast~\cite{abu-data}.
+
+The preserved issue is timestamped December 6 at 03:20:09 UTC, before the stated 13:00 UTC race start. Refitting the accepted historical data gives
+\[
+\widehat b=(90.16004,-0.51720,0.27184,-0.01753)^\top.
+\]
+For example, a fresh Medium start gives lap 5 the row \([1,-0.5,-0.5,0]\), hence a forecast of 90.28272 seconds. The issued laps 5--7 forecasts are \(90.283,90.258,90.234\) on Mediums and \(90.265,90.241,90.216\) on Hards. These alternatives refer to the same three target laps, not six independent predictions. Selection is determined by the actual fresh starting set, its continuation through lap 7, and the declared eligibility requirements. An unsupported compound, used starting tyres, an earlier stop or an ineligible lap cannot be repaired by selecting the smaller error afterward.
+
+No current-practice offset is applied: the 2026 FP2 candidate long run used Hards, while the earlier calibration runs used Mediums. That mismatch limits a direct transfer of the practice comparison. Car development, tyres, fuel, traffic and regulation changes can also make the historical race fit transfer poorly.
+
+Pirelli's race report confirms that Piastri started on used Softs and stopped on lap 34 for new Mediums~\cite{abu-pirelli}. This violates both the compound and freshness conditions of the saved scenarios. Thus no scenario is selected, \(m=0\), and the issued lap-time MAE and RMSE are undefined. FIA timing gives \(89.400,89.586,89.683\) seconds for laps 5--7~\cite{abu-final}; their availability does not make the Medium/Hard forecasts applicable. Later Medium laps do not replace the fixed targets.
+
+\subsection{A separate application: predicting race-result order}
+
+The second Abu Dhabi model uses each driver's FP1, FP2, FP3 and qualifying ranks. It normalizes rank \(r\) in a field of \(N\) to \((r-1)/(N-1)\), includes an intercept and practice-absence indicators, and uses QR least squares on eight columns. Missing practice ranks receive a neutral normalized value plus an explicit missing flag; reserve-driver observations are not assigned to an absent race driver. The response follows the published race-result table order, including nonclassified rows. This is a numerical representation of ordinal data, so differences between normalized ranks are a modelling choice rather than physical time gaps.
+
+The initial chronological validation fits earlier eligible 2026 weekends and holds out the last three; the reported mean absolute error is 2.848 places versus 3.576 for qualifying order. The final fit uses 262 driver-weekend rows from 12 completed historical weekends, has rank eight and condition number 16.819, and is refitted without the Abu Dhabi race outcomes. Current-weekend session features are then multiplied by the fitted coefficients. Sorting the continuous scores creates one unique 22-driver order~\cite{abu-data}. A score is neither a finishing probability nor a calibrated interval; sorting is an additional decision rule, not a consequence of the projection theorem.
+
+FIA Document 63 is published as the Final Race Classification and agrees with the official F1 result table~\cite{abu-final}. The first five are Verstappen, Piastri, Antonelli, Russell and Norris. Following the frozen evaluation rule, the comparison uses all 22 published table rows, including three nonclassified entries in their table order. Those row ordinals are the scoring target; they are not invented classified finish positions.
+
+\begin{table}[htbp]
+\centering
+\caption{Abu Dhabi's preserved race-order issue, scored against the published final table. Errors are in places; \(n=22\).}
+\begin{tabular}{lrr}
+\toprule
+Predictor & MAE & RMSE\\
+\midrule
+QR order & 2.727 & 4.000\\
+Qualifying / saved grid order & 2.636 & 3.838\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The baseline is slightly better on this event, despite the historical validation advantage for QR. Piastri was forecast third and finished second (error \(+1\) place); Norris was forecast second and finished fifth (error \(-3\)). The 22 correlated driver outcomes form one event comparison. They do not establish a universal ranking advantage for either predictor.
+
+\section{Conclusions and limitations}
+
+The main mathematical result is definite: for an independent feature design, QR computes the unique least-squares coefficients, and the fitted response is the orthogonal projection onto the feature column space. The constant and compound-mean benchmarks are least-squares models too. Expanded features cannot increase the minimized training squared error, but this containment claim does not imply better predictions on held-out laps.
+
+The empirical answer is mixed. Brazil supplies a direct counterexample to treating a better training fit as a better forecast. Historical Vegas and Abu Dhabi comparisons favour the feature model on their accepted test sets. Vegas 2026 is a condition mismatch, not a successful or failed scored Medium/Hard forecast. Abu Dhabi also has no applicable Medium/Hard lap scenario; its separate race-order experiment favours the simpler qualifying/grid benchmark on the actual event. Qatar requires its own issue-specific target and eligibility rules when interpreting post-race differences. The ordinal-rank extension answers a different question and cannot be combined with errors measured in seconds.
+
+The main limitations are small target samples, serial dependence among laps, heterogeneous conditions and prediction origins, omitted fuel, traffic, strategy and reliability variables, and incomplete metadata. Many laps from one race are not independent race-level replications. No calibrated prediction interval or causal track-condition benefit is established. The useful contribution is an explicit linear-algebra model and an auditable comparison that retains unfavourable, unmatched and unresolved cases.
+
+\paragraph{Sources, assistance and reproducibility.}
+FastF1 supplies archive access and parsing; NumPy supplies factorizations and solves. Original F1/FIA timing and classification sources support identified observations. Project records preserve data selections, source URLs, prediction rules and derived calculations. OpenAI Codex assisted with implementation, verification and drafting~\cite{codex}. The accompanying standalone notebook reproduces the saved calculations; rerunning it does not create a new forecast before an already completed race.
+
+The MATH 300 decomposition notebook is credited as background for numerical tooling, rather than the origin of custom project code~\cite{math300-code}. Espressif's builder provides a comparable Base64/ZIP packaging implementation, not the source of the race JSON~\cite{espressif-bundle}.
+
+The local evidence archive combines observations, computed results and explanatory notes~\cite{evidence-archive}. Its saved issues are kept distinct from final evaluations. Parsing JSON checks syntax; matching a recorded hash checks byte consistency. Neither independently authenticates an observation or its timestamp.
+
+\begingroup\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{book} P.~J.~Psarrakos and M.~J.~Tsatsomeros. \emph{Linear Algebra and Matrix Methods}, first edition, Cognella. Sections 7.2--7.3, 8.4 and 8.5. Targeted locations checked in the student's Bookshelf copy, November 26, 2026.
+\bibitem{notes} S.~J.~Park. \emph{MATH 420 lecture notes}, Washington State University, Fall 2026. Lecture 23, pp.~1--3; Lectures 27--29. Local syllabus and notes retained with study materials.
+\bibitem{numpy} NumPy developers. \href{https://numpy.org/doc/stable/reference/generated/numpy.linalg.qr.html}{QR factorization} and \href{https://numpy.org/doc/stable/reference/generated/numpy.linalg.solve.html}{linear-system solve}, official documentation.
+\bibitem{fastf1} P.~Schaefer and contributors. \href{https://github.com/theOehrly/Fast-F1/tree/v3.9.2}{FastF1, version 3.9.2}; \href{https://docs.fastf1.dev/core.html}{timing-data documentation}. Versions and input hashes are preserved.
+\bibitem{openf1} OpenF1. \href{https://openf1.org/}{Historical API and field documentation}. Qatar's saved historical records retain endpoint URLs for laps, stints, weather and race control.
+\bibitem{pitwall} Ark07Yad. \href{https://github.com/Ark07Yad/pitwall}{Pitwall}, open-source F1 strategy project. Related work; no claim of a verbatim project-code import.
+\bibitem{fia-brazil} FIA. \href{https://www.fia.com/sites/default/files/2026_20_bra_f1_r0_timing_racelapanalysis_v01.pdf}{2026 S\~ao Paulo Race Lap Analysis}, p.~7; \href{https://www.fia.com/sites/default/files/2026_20_bra_f1_r0_timing_racehistorychart_v01.pdf}{Race History Chart}, p.~1; Race Deleted Lap Times, Document 76. Saved checks accompany the replay.
+\bibitem{fia-vegas} FIA. \href{https://www.fia.com/sites/default/files/2026_21_usa_f1_r0_timing_racelapanalysis_v01.pdf}{2026 Las Vegas Race Lap Analysis}, p.~7, and \href{https://www.fia.com/sites/default/files/2026_21_usa_f1_r0_timing_racehistorychart_v01.pdf}{Race History Chart}. Retrieved November 22, 2026.
+\bibitem{fia-vegas-dsq} FIA Stewards. \href{https://www.fia.com/system/files/decision-document/2025_las_vegas_grand_prix_-_infringement_-_car_81_-_technical_non-conformity_plank_assembly_corrected.pdf}{2025 Las Vegas, car 81 plank non-conformity}, Document 58, November 23, 2025.
+\bibitem{pirelli} Pirelli. \href{https://press.pirelli.com/verstappen-wins-overtaking-spectacle-on-the-strip/}{2026 Las Vegas race report and strategy evidence}. Saved report/chart verify the Soft-to-Medium sequence.
+\bibitem{abu-data} H.~Nizam. \emph{Abu Dhabi historical recovery and 2026 pre-race prediction packet}. Recovery dated November 29; forecast issue December 6, 2026, 03:20:09 UTC. FIA/F1/FastF1 source records, historical screening, calibration, fitted models and saved forecasts accompany the notebook.
+\bibitem{codex} OpenAI. \emph{Codex}. AI assistance with code, verification and drafting, November--December 2026. \href{https://openai.com/codex/}{Tool information}.
+\bibitem{evidence-archive} H.~Nizam. \emph{MATH 420 Piastri project evidence archive}, final review December 8, 2026. Unpublished observations, saved issues and computational records accompanying the standalone notebook; assembled with AI assistance. Source, derived and unverified records are distinguished.
+\bibitem{abu-final} FIA. \href{https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf}{2026 Abu Dhabi Final Race Classification}, Document 63; \href{https://www.fia.com/sites/default/files/2026_23_uae_f1_r0_timing_racelapanalysis_v01.pdf}{Race Lap Analysis}. Formula 1, \href{https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result}{official race result}. Archived December 8, 2026. Evaluation follows the published final table.
+\bibitem{abu-pirelli} Pirelli. \href{https://press.pirelli.com/verstappen-takes-abu-dhabi-win-with-a-two-stop-strategy/}{2026 Abu Dhabi race report and tyre-strategy evidence}. Confirms Piastri's used Soft start and lap-34 switch to new Mediums; archived December 8, 2026.
+\bibitem{qatar-final} FIA. \href{https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf}{2026 Qatar Final Race Classification}, Document 50; \href{https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_racelapanalysis_v01.pdf}{Race Lap Analysis}, p.~7; \href{https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf}{Race Deleted Lap Times}, Document 47; \href{https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_raceracecontrolmessages_v01.pdf}{Race Control Messages}. Archived December 8, 2026. OpenF1's \href{https://openf1.org/docs/}{field documentation} identifies lap-start time as approximate.
+\bibitem{math300-code} say-yas. \href{https://github.com/say-yas/wsu_math300/blob/ef5f38f850dabb9a1f19068884ba4b0fa7bb2a5b/Nov6_decompositions/decompositions.ipynb}{MATH 300 decomposition notebook}, commit \texttt{ef5f38f}. Background for numerical decomposition tools.
+\bibitem{espressif-bundle} Arduino-ESP32 contributors. \href{https://github.com/espressif/arduino-esp32/blob/db8baeb47ca03bce18ad0e446a95b1c694b8f92f/tools/arduino_cmake.py}{Portable Arduino CMake builder}, commit \texttt{db8baeb}. Comparable embedded Base64/ZIP packaging.
+\end{thebibliography}
+\endgroup
+\end{document}

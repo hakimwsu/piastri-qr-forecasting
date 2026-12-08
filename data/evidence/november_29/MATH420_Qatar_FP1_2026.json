@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "status": "capture_archived_official_classification_pending",
+  "archived_at_utc": "2026-11-27T14:47:52.081541+00:00",
+  "event": "2026 Qatar Grand Prix",
+  "session": "FP1",
+  "session_key": "11421",
+  "driver": "PIA",
+  "driver_number": 81,
+  "initial_prediction_file": "math420_qatar_runs/user_predictions_20261127T122634471680Z.json",
+  "initial_prediction_sha256": "4c6ab270c06e147288f84fafee59457d64f9aa4da97abdc89e8b1ba0df11be89",
+  "unchanged_race_forecast_file": "math420_qatar_runs/issued_20261127T044213147762Z.json",
+  "unchanged_race_forecast_sha256": "de5d5435be968fffd01a75e6228a61c6a1144fe01f065f0d95e4b3a878b35a91",
+  "files": {
+    "feed.jsonl": {
+      "path": "math420_qatar_fp1_capture/feed.jsonl",
+      "sha256": "e97f2951125bb90563f036f60edc5f269a2689172383e2736540a5a51d780a22"
+    },
+    "metadata.json": {
+      "path": "math420_qatar_fp1_capture/metadata.json",
+      "sha256": "5f69035f4d7519e5e0229d55f04dc5bdc6c04ad8af2d6e88ff043c2d79170851"
+    },
+    "recovered_laps.json": {
+      "path": "math420_qatar_fp1_capture/recovered_laps.json",
+      "sha256": "451dd06103c0ede5b31a84f0b984d72e22f3e9752339f786c515143ebad568d8"
+    },
+    "observed_series.json": {
+      "path": "math420_qatar_fp1_capture/observed_series.json",
+      "sha256": "5332f0dc8cad9853a597b5f625d14c3d96829678f2c862447a210a1a5b78b768"
+    },
+    "end_board.json": {
+      "path": "math420_qatar_fp1_capture/end_board.json",
+      "sha256": "8355029826b32a641dc1b0ad04ca1fc1077621b5b93d439d1e0d046005cf190f"
+    }
+  },
+  "end_of_session_timing_board": {
+    "source": "F1 subscriber timing feed, SessionStatus Finalised",
+    "source_receipt_utc": "2026-11-27T14:47:47.950313+00:00",
+    "position": 5,
+    "best_lap_seconds": 84.077,
+    "best_lap_number": 17,
+    "source_counter_not_completed_lap_identity": 30,
+    "published_classification_verified": false
+  },
+  "reconstruction_counts": {
+    "reconstructed_lap_rows": 30,
+    "rows_with_duration": 28,
+    "missing_duration_rows": 2,
+    "sector_sum_agreements": 28,
+    "sector_sum_disagreements": 0,
+    "explicit_best_anchors": 4,
+    "anchor_mismatches": 0
+  },
+  "observed_series_counts": {
+    "timed_observations": 29,
+    "rank_observations": 21,
+    "sector_observations": 88,
+    "weather_observations": 68
+  },
+  "missing_reconstructed_duration_laps": [
+    1,
+    16
+  ],
+  "raw_interval_note": "The 631.079-second raw LastLapTime interval is preserved without assigning a lap number; FastF1 leaves its incomplete-sector interval unresolved. It is not inserted into the missing lap-16 duration.",
+  "capture_connection_boundaries_after_Qatar_opened": [],
+  "capture_limit": "No detected connection break is a transport observation, not a guarantee that the provider supplied every official field. Raw subscribed topics are preserved. All lap reconstruction remains provisional pending official reconciliation.",
+  "official_classification": null,
+  "official_publication_last_checked_utc": "2026-11-27T14:46:10+00:00",
+  "official_sources": [
+    "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/1",
+    "https://www.fia.com/documents/event/Qatar%20Grand%20Prix"
+  ],
+  "hypothesis_evaluation": {
+    "status": "pending_published_official_classification",
+    "H1": {
+      "prediction": "Oscar fastest in FP1",
+      "official_score": null
+    },
+    "H2": {
+      "prediction": "Oscar timed FP1 rank in {7,2,5}",
+      "official_score": null
+    },
+    "live_board_comparison_only": {
+      "H1_matches": false,
+      "H2_matches": true
+    },
+    "interpretation": "One student set prediction with three alternatives is not three independent forecasts. These qualitative rank guesses do not validate the QR race-lap model."
+  },
+  "FP2_prediction_issued": false
+}

@@ -1,0 +1,232 @@
+{
+  "reviewed_utc": "2026-12-08T15:46:29.839990+00:00",
+  "status": "PASS",
+  "scope": "Read-only public derivative, numeric preservation, source-role and local-link audit. Root owns execution validation.",
+  "notebook_sha256_at_review": "ef109e3c262df6d234ebc1b451c9381ca179d1384c74dc81f2fd7212038ade87",
+  "notebook_source_content_sha256": "8b1860e69056397f0e73d9ecd170e0de43e65bbd1a49de9c446d1be1ba0271aa",
+  "original_private_notebook_sha256": "780880a8667ee24e469232e77cad4254f59b01fc9818c825548c040ecd90fd88",
+  "embedded_records_verified": 40,
+  "archives": {
+    "november_29": {
+      "cell": 3,
+      "sha256": "14f04a9f5be29542e5263bbac5692034c9ea8cf2a661d3748ea18d7839050ca7",
+      "records": 34
+    },
+    "final": {
+      "cell": 4,
+      "sha256": "597c27f443716be595c3ea19d1efca39bc6e297da17fc66fbfd3b23aaf24e355",
+      "records": 6
+    }
+  },
+  "derivation_mapping_complete": true,
+  "changed_record_count": 9,
+  "changed_leaf_count": 15,
+  "numeric_or_flag_changes": 0,
+  "allowed_provenance_changes": [
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_snapshots/secondary_selection_20261129T160506174066Z.json",
+      "key": "/session/directory",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_live/MATH420_Qatar_Race_Live_Graphs.json",
+      "key": "/data/race_prediction_status/forecast_file",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_live/MATH420_Qatar_Race_Live_Graphs.json",
+      "key": "/data/race_prediction_status/session/directory",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_live/MATH420_Qatar_Race_Live_Graphs.json",
+      "key": "/data/race_prediction_status/secondary/selection_file",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_live/MATH420_Qatar_Race_Live_Graphs.json",
+      "key": "/data/race_prediction_status/secondary/selection/session/directory",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_live/MATH420_Qatar_Race_Live_Graphs.json",
+      "key": "/data/race_prediction_status/student_predictions/file",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_verification/audit_20261129T173635616681Z.json",
+      "key": "/source/journal",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_verification/FIA_Doc46_Qatar_2026_Provisional_Race_Classification_20261129T174549654188Z.source.json",
+      "key": "/snapshot",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_race_verification/FIA_Doc46_Qatar_2026_Provisional_Race_Classification_20261129T174549654188Z.source.json",
+      "key": "/extracted_text",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_fp1_capture/observed_series.json",
+      "key": "/source",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_fp1_capture/recovered_laps.json",
+      "key": "/source_journal",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_runs/race_order_scoring_pending_20261129.json",
+      "key": "/selection/index_file",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_qatar_runs/race_order_scoring_pending_20261129.json",
+      "key": "/selection/prior_versions_not_scored/0/file",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_abu_dhabi_preparation/Abu_Dhabi_FIA_2023_2025_Observations_20261129T175119336908Z.json",
+      "key": "/quality_assurance/qa_2023/render_folder",
+      "allowed_provenance_only": true
+    },
+    {
+      "archive": "november_29",
+      "file": "math420_abu_dhabi_preparation/recovery_summary_20261129T175119336908Z.json",
+      "key": "/quality_assurance/qa_2023/render_folder",
+      "allowed_provenance_only": true
+    }
+  ],
+  "unexpected_derivation_changes": [],
+  "qatar_primary_issue_byte_identical": true,
+  "public_readable_records_match_embedded_bytes": true,
+  "report_pdf_tex_byte_identical_to_reviewed_submission": true,
+  "sensitive_path_or_secret_or_email_findings": [],
+  "local_document_links": [
+    {
+      "file": "README.md",
+      "target": "report/MATH420_Final_Report.pdf",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "notebooks/MATH420_Piastri_Final_Project.ipynb",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "figures/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "SOURCES.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "figures/02_brazil_fit_and_heldout_errors.png",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "figures/11_abu_final_position_errors.png",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "figures/12_abu_complete_official_race.png",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "requirements.txt",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "report/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "notebooks/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "figures/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "data/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "results/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "scripts/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "validation/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "SOURCES.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "AI_USE_RECORD.txt",
+      "exists": true
+    },
+    {
+      "file": "SOURCES.md",
+      "target": "report/MATH420_Final_Report.pdf",
+      "exists": true
+    },
+    {
+      "file": "SOURCES.md",
+      "target": "AI_USE_RECORD.txt",
+      "exists": true
+    }
+  ],
+  "narrative_review": {
+    "mixed_results_and_cases_separated": true,
+    "zero_accepted_vs_unknown_count_clear": true,
+    "no_endorsement_or_guaranteed_accuracy": true,
+    "AI_assistance_and_custom_code_origin_clear": true,
+    "third_party_full_archives_not_in_public_set": true,
+    "original_vs_public_hash_roles_clear": true
+  },
+  "execution_note": "The public notebook currently has outputs cleared during preparation. Root will execute and update saved outputs before publication.",
+  "limitations": [
+    "This audit does not verify every external URL online; links match the retained source-role documents.",
+    "Review content hash excludes outputs; root must bind the final execution to its full notebook hash."
+  ]
+}

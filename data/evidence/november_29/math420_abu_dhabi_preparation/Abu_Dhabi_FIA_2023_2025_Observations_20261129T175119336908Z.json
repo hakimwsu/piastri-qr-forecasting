@@ -1,0 +1,5283 @@
+{
+  "schema_version": 1,
+  "record_type": "public_fia_abu_dhabi_historical_observations_only",
+  "created_utc": "2026-11-29T17:51:19.334043+00:00",
+  "status": "source_observations_recovered_training_eligibility_incomplete",
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "event": "Abu Dhabi Grand Prix",
+  "session": "R",
+  "driver": "PIA",
+  "driver_number": 81,
+  "sessions": [
+    {
+      "year": 2023,
+      "driver": "PIA",
+      "driver_number": 81,
+      "classification": {
+        "position": 6,
+        "driver_number": 81,
+        "driver": "Oscar PIASTRI",
+        "entrant": "McLaren F1 Team",
+        "classified_laps": 58,
+        "race_time_printed": "1:27:34.111",
+        "race_time_seconds": 5254.111,
+        "gap_seconds": 31.487,
+        "fastest_lap_seconds": 88.138,
+        "fastest_lap_number": 38,
+        "points": 8,
+        "source_pdf": "doc_63_-_2023_abu_dhabi_grand_prix_-_final_race_classification.pdf",
+        "page": 2,
+        "source_text_fragment": "6   81    Oscar PIASTRI                         McLaren F1 Team                              58     1:27:34.111       31.487        7.203      209.789       1:28.138      38       8",
+        "classification_status": "Final Classification, document63"
+      },
+      "positive_measured_durations": 58,
+      "lap_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "sum_lap_durations_seconds": 5254.111,
+      "classification_sum_difference_seconds": 0.0,
+      "lap_analysis_duration_agreements": 57,
+      "complete_three_sector_rows": 0,
+      "partial_sector_rows": 0,
+      "pit_stop_summary_laps": [
+        13,
+        36
+      ],
+      "documented_deleted_laps": [],
+      "eligible_lap_count": null,
+      "training_eligibility_established": false,
+      "full_source_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      }
+    },
+    {
+      "year": 2024,
+      "driver": "PIA",
+      "driver_number": 81,
+      "classification": {
+        "position": 10,
+        "classified_laps": 58,
+        "race_time_text": "1:27:57.112",
+        "race_time_seconds": 5277.112,
+        "fastest_lap_seconds": 87.69,
+        "fastest_lap_number": 51,
+        "publication_status": "provisional",
+        "source": {
+          "file": "fia_2024_2025_sources_20261129T174440635261Z\\2024_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+          "url": "https://www.fia.com/sites/default/files/2024_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+          "sha256": "72e34bf774fc9de60bdc34839a335bd8f810a00240b023842706f2bd26191a5c",
+          "page": 1
+        },
+        "source_row": "10     81 Oscar PIASTRI                                 McLaren Formula 1 Team                            58      1:27:57.112         83.821          1.448       208.875        1:27.690        51       1"
+      },
+      "positive_measured_durations": 58,
+      "lap_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "sum_lap_durations_seconds": 5277.112,
+      "classification_sum_difference_seconds": 0.0,
+      "lap_analysis_duration_agreements": 57,
+      "complete_three_sector_rows": 0,
+      "partial_sector_rows": 0,
+      "pit_stop_summary_laps": [
+        4,
+        32
+      ],
+      "documented_deleted_laps": [],
+      "eligible_lap_count": null,
+      "training_eligibility_established": false,
+      "full_source_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      }
+    },
+    {
+      "year": 2025,
+      "driver": "PIA",
+      "driver_number": 81,
+      "classification": {
+        "position": 2,
+        "classified_laps": 58,
+        "race_time_text": "1:26:20.063",
+        "race_time_seconds": 5180.063,
+        "fastest_lap_seconds": 86.765,
+        "fastest_lap_number": 44,
+        "publication_status": "provisional",
+        "source": {
+          "file": "fia_2024_2025_sources_20261129T174440635261Z\\2025_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+          "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+          "sha256": "6ea90dbdf38fdd8f32425b3f390fb88b95a1d97362cab1f96985f4282d9b4c9c",
+          "page": 1
+        },
+        "source_row": "2    81 Oscar PIASTRI                                 McLaren Formula 1 Team                            58      1:26:20.063         12.594        12.594        212.788        1:26.765        44      18"
+      },
+      "positive_measured_durations": 58,
+      "lap_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "sum_lap_durations_seconds": 5180.063,
+      "classification_sum_difference_seconds": 0.0,
+      "lap_analysis_duration_agreements": 57,
+      "complete_three_sector_rows": 57,
+      "partial_sector_rows": 1,
+      "pit_stop_summary_laps": [
+        41
+      ],
+      "documented_deleted_laps": [
+        30
+      ],
+      "eligible_lap_count": null,
+      "training_eligibility_established": false,
+      "full_source_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      }
+    }
+  ],
+  "observations": [
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 1,
+      "lap_duration_seconds": 93.882,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": null,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/0"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 2,
+      "lap_duration_seconds": 91.075,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/1"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 3,
+      "lap_duration_seconds": 90.631,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/2"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 4,
+      "lap_duration_seconds": 91.816,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/3"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 5,
+      "lap_duration_seconds": 90.419,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/4"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 6,
+      "lap_duration_seconds": 90.813,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/5"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 7,
+      "lap_duration_seconds": 90.953,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/6"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 8,
+      "lap_duration_seconds": 90.795,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/7"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 9,
+      "lap_duration_seconds": 90.899,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/8"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 10,
+      "lap_duration_seconds": 91.239,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/9"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 11,
+      "lap_duration_seconds": 92.44800000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/10"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 12,
+      "lap_duration_seconds": 91.304,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/11"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 13,
+      "lap_duration_seconds": 92.981,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": true,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/12"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 14,
+      "lap_duration_seconds": 110.084,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/13"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 15,
+      "lap_duration_seconds": 90.649,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/14"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 16,
+      "lap_duration_seconds": 90.276,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/15"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 17,
+      "lap_duration_seconds": 89.95400000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/16"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 18,
+      "lap_duration_seconds": 90.438,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/17"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 19,
+      "lap_duration_seconds": 90.498,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/18"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 20,
+      "lap_duration_seconds": 90.088,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/19"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 21,
+      "lap_duration_seconds": 89.888,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/20"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 22,
+      "lap_duration_seconds": 90.496,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/21"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 23,
+      "lap_duration_seconds": 90.10300000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/22"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 24,
+      "lap_duration_seconds": 89.958,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/23"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 25,
+      "lap_duration_seconds": 90.02799999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/24"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 26,
+      "lap_duration_seconds": 89.918,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/25"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 27,
+      "lap_duration_seconds": 89.602,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/26"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 28,
+      "lap_duration_seconds": 91.036,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/27"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 29,
+      "lap_duration_seconds": 90.34,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/28"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 30,
+      "lap_duration_seconds": 90.497,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/29"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 31,
+      "lap_duration_seconds": 90.082,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/30"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 32,
+      "lap_duration_seconds": 89.84700000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/31"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 33,
+      "lap_duration_seconds": 89.777,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/32"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 34,
+      "lap_duration_seconds": 89.84100000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/33"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 35,
+      "lap_duration_seconds": 89.858,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/34"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 36,
+      "lap_duration_seconds": 91.58,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": true,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/35"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 37,
+      "lap_duration_seconds": 107.533,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/36"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 38,
+      "lap_duration_seconds": 88.138,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/37"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 39,
+      "lap_duration_seconds": 88.65,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/38"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 40,
+      "lap_duration_seconds": 88.68299999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/39"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 41,
+      "lap_duration_seconds": 88.762,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/40"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 42,
+      "lap_duration_seconds": 88.97800000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/41"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 43,
+      "lap_duration_seconds": 88.332,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/42"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 44,
+      "lap_duration_seconds": 88.489,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/43"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 45,
+      "lap_duration_seconds": 88.149,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/44"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 46,
+      "lap_duration_seconds": 88.806,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/45"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 47,
+      "lap_duration_seconds": 89.26599999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/46"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 48,
+      "lap_duration_seconds": 89.061,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/47"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 49,
+      "lap_duration_seconds": 89.445,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/48"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 50,
+      "lap_duration_seconds": 88.761,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/49"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 51,
+      "lap_duration_seconds": 88.556,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/50"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 52,
+      "lap_duration_seconds": 88.39699999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/51"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 53,
+      "lap_duration_seconds": 88.788,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/52"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 54,
+      "lap_duration_seconds": 88.536,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/53"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 55,
+      "lap_duration_seconds": 88.729,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/54"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 56,
+      "lap_duration_seconds": 88.706,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/55"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 57,
+      "lap_duration_seconds": 88.786,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/56"
+    },
+    {
+      "year": 2023,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 58,
+      "lap_duration_seconds": 88.467,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_2023/2023_recovered_data.json",
+        "sha256": "79c87abc3a2b3dc7052ab1bf930877a0a89ffe69bc6cada3c7e70ea9ce294209",
+        "bytes": 74207
+      },
+      "provenance_json_pointer": "/laps/57"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 1,
+      "lap_duration_seconds": 103.757,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/0"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 2,
+      "lap_duration_seconds": 121.916,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/1"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 3,
+      "lap_duration_seconds": 94.86,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/2"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 4,
+      "lap_duration_seconds": 92.201,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": true,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/3"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 5,
+      "lap_duration_seconds": 110.887,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/4"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 6,
+      "lap_duration_seconds": 88.95,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/5"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 7,
+      "lap_duration_seconds": 89.152,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/6"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 8,
+      "lap_duration_seconds": 89.482,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/7"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 9,
+      "lap_duration_seconds": 89.553,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/8"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 10,
+      "lap_duration_seconds": 89.669,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/9"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 11,
+      "lap_duration_seconds": 89.31700000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/10"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 12,
+      "lap_duration_seconds": 89.84100000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/11"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 13,
+      "lap_duration_seconds": 89.56700000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/12"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 14,
+      "lap_duration_seconds": 89.319,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/13"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 15,
+      "lap_duration_seconds": 89.895,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/14"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 16,
+      "lap_duration_seconds": 89.904,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/15"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 17,
+      "lap_duration_seconds": 89.65899999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/16"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 18,
+      "lap_duration_seconds": 89.607,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/17"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 19,
+      "lap_duration_seconds": 90.05799999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/18"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 20,
+      "lap_duration_seconds": 90.191,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/19"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 21,
+      "lap_duration_seconds": 90.277,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/20"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 22,
+      "lap_duration_seconds": 90.173,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/21"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 23,
+      "lap_duration_seconds": 89.661,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/22"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 24,
+      "lap_duration_seconds": 89.78999999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/23"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 25,
+      "lap_duration_seconds": 89.894,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/24"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 26,
+      "lap_duration_seconds": 89.669,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/25"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 27,
+      "lap_duration_seconds": 89.631,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/26"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 28,
+      "lap_duration_seconds": 90.036,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/27"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 29,
+      "lap_duration_seconds": 89.735,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/28"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 30,
+      "lap_duration_seconds": 89.907,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/29"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 31,
+      "lap_duration_seconds": 90.169,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/30"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 32,
+      "lap_duration_seconds": 91.627,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": true,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/31"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 33,
+      "lap_duration_seconds": 120.448,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/32"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 34,
+      "lap_duration_seconds": 88.576,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/33"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 35,
+      "lap_duration_seconds": 88.193,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/34"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 36,
+      "lap_duration_seconds": 87.931,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/35"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 37,
+      "lap_duration_seconds": 88.469,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/36"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 38,
+      "lap_duration_seconds": 88.238,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/37"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 39,
+      "lap_duration_seconds": 88.206,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/38"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 40,
+      "lap_duration_seconds": 88.325,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/39"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 41,
+      "lap_duration_seconds": 88.112,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/40"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 42,
+      "lap_duration_seconds": 88.06700000000001,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/41"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 43,
+      "lap_duration_seconds": 88.05199999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/42"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 44,
+      "lap_duration_seconds": 88.497,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/43"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 45,
+      "lap_duration_seconds": 90.015,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/44"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 46,
+      "lap_duration_seconds": 89.67699999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/45"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 47,
+      "lap_duration_seconds": 89.67099999999999,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/46"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 48,
+      "lap_duration_seconds": 88.407,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/47"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 49,
+      "lap_duration_seconds": 87.928,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/48"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 50,
+      "lap_duration_seconds": 87.705,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/49"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 51,
+      "lap_duration_seconds": 87.69,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/50"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 52,
+      "lap_duration_seconds": 88.491,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/51"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 53,
+      "lap_duration_seconds": 88.168,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/52"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 54,
+      "lap_duration_seconds": 87.731,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/53"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 55,
+      "lap_duration_seconds": 87.781,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/54"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 56,
+      "lap_duration_seconds": 87.816,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/55"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 57,
+      "lap_duration_seconds": 88.554,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/56"
+    },
+    {
+      "year": 2024,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 58,
+      "lap_duration_seconds": 88.01,
+      "sector_times_seconds": [
+        null,
+        null,
+        null
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/0/laps/57"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 1,
+      "lap_duration_seconds": 92.906,
+      "sector_times_seconds": [
+        null,
+        38.376,
+        32.983
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/0"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 2,
+      "lap_duration_seconds": 89.814,
+      "sector_times_seconds": [
+        18.301,
+        38.534,
+        32.979
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/1"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 3,
+      "lap_duration_seconds": 89.525,
+      "sector_times_seconds": [
+        18.106,
+        38.444,
+        32.975
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/2"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 4,
+      "lap_duration_seconds": 89.926,
+      "sector_times_seconds": [
+        18.288,
+        38.523,
+        33.115
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/3"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 5,
+      "lap_duration_seconds": 89.758,
+      "sector_times_seconds": [
+        18.242,
+        38.434,
+        33.082
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/4"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 6,
+      "lap_duration_seconds": 89.787,
+      "sector_times_seconds": [
+        18.335,
+        38.487,
+        32.965
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/5"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 7,
+      "lap_duration_seconds": 89.568,
+      "sector_times_seconds": [
+        18.125,
+        38.443,
+        33.0
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/6"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 8,
+      "lap_duration_seconds": 89.496,
+      "sector_times_seconds": [
+        18.208,
+        38.438,
+        32.85
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/7"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 9,
+      "lap_duration_seconds": 89.571,
+      "sector_times_seconds": [
+        18.052,
+        38.576,
+        32.943
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/8"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 10,
+      "lap_duration_seconds": 89.468,
+      "sector_times_seconds": [
+        18.018,
+        38.452,
+        32.998
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/9"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 11,
+      "lap_duration_seconds": 89.46600000000001,
+      "sector_times_seconds": [
+        18.011,
+        38.507,
+        32.948
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/10"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 12,
+      "lap_duration_seconds": 89.492,
+      "sector_times_seconds": [
+        18.021,
+        38.427,
+        33.044
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/11"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 13,
+      "lap_duration_seconds": 89.261,
+      "sector_times_seconds": [
+        17.917,
+        38.443,
+        32.901
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/12"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 14,
+      "lap_duration_seconds": 89.625,
+      "sector_times_seconds": [
+        17.87,
+        38.583,
+        33.172
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/13"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 15,
+      "lap_duration_seconds": 89.536,
+      "sector_times_seconds": [
+        17.848,
+        38.7,
+        32.988
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/14"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 16,
+      "lap_duration_seconds": 89.681,
+      "sector_times_seconds": [
+        17.974,
+        38.729,
+        32.978
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/15"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 17,
+      "lap_duration_seconds": 89.535,
+      "sector_times_seconds": [
+        17.917,
+        38.628,
+        32.99
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/16"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 18,
+      "lap_duration_seconds": 89.557,
+      "sector_times_seconds": [
+        17.908,
+        38.607,
+        33.042
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/17"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 19,
+      "lap_duration_seconds": 89.598,
+      "sector_times_seconds": [
+        17.867,
+        38.683,
+        33.048
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/18"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 20,
+      "lap_duration_seconds": 89.892,
+      "sector_times_seconds": [
+        18.025,
+        38.808,
+        33.059
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/19"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 21,
+      "lap_duration_seconds": 89.584,
+      "sector_times_seconds": [
+        17.857,
+        38.564,
+        33.163
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/20"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 22,
+      "lap_duration_seconds": 89.503,
+      "sector_times_seconds": [
+        17.891,
+        38.669,
+        32.943
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/21"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 23,
+      "lap_duration_seconds": 89.515,
+      "sector_times_seconds": [
+        17.844,
+        38.63,
+        33.041
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/22"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 24,
+      "lap_duration_seconds": 89.435,
+      "sector_times_seconds": [
+        17.841,
+        38.71,
+        32.884
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/23"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 25,
+      "lap_duration_seconds": 89.261,
+      "sector_times_seconds": [
+        17.849,
+        38.617,
+        32.795
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/24"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 26,
+      "lap_duration_seconds": 89.492,
+      "sector_times_seconds": [
+        17.871,
+        38.773,
+        32.848
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/25"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 27,
+      "lap_duration_seconds": 89.299,
+      "sector_times_seconds": [
+        17.829,
+        38.604,
+        32.866
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/26"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 28,
+      "lap_duration_seconds": 89.004,
+      "sector_times_seconds": [
+        17.814,
+        38.581,
+        32.609
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/27"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 29,
+      "lap_duration_seconds": 88.92699999999999,
+      "sector_times_seconds": [
+        17.763,
+        38.444,
+        32.72
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/28"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 30,
+      "lap_duration_seconds": 89.119,
+      "sector_times_seconds": [
+        17.841,
+        38.585,
+        32.693
+      ],
+      "pit_marker": false,
+      "documented_deleted": true,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/29"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 31,
+      "lap_duration_seconds": 88.983,
+      "sector_times_seconds": [
+        17.809,
+        38.5,
+        32.674
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/30"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 32,
+      "lap_duration_seconds": 89.001,
+      "sector_times_seconds": [
+        17.747,
+        38.511,
+        32.743
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/31"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 33,
+      "lap_duration_seconds": 89.002,
+      "sector_times_seconds": [
+        17.662,
+        38.664,
+        32.676
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/32"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 34,
+      "lap_duration_seconds": 89.313,
+      "sector_times_seconds": [
+        17.743,
+        38.75,
+        32.82
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/33"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 35,
+      "lap_duration_seconds": 89.17699999999999,
+      "sector_times_seconds": [
+        17.757,
+        38.74,
+        32.68
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/34"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 36,
+      "lap_duration_seconds": 89.009,
+      "sector_times_seconds": [
+        17.703,
+        38.667,
+        32.639
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/35"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 37,
+      "lap_duration_seconds": 89.126,
+      "sector_times_seconds": [
+        17.732,
+        38.71,
+        32.684
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/36"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 38,
+      "lap_duration_seconds": 89.106,
+      "sector_times_seconds": [
+        17.759,
+        38.708,
+        32.639
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/37"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 39,
+      "lap_duration_seconds": 89.26,
+      "sector_times_seconds": [
+        17.688,
+        38.68,
+        32.892
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/38"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 40,
+      "lap_duration_seconds": 89.388,
+      "sector_times_seconds": [
+        17.796,
+        38.701,
+        32.891
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/39"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 41,
+      "lap_duration_seconds": 92.723,
+      "sector_times_seconds": [
+        17.759,
+        38.944,
+        36.02
+      ],
+      "pit_marker": true,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/40"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 42,
+      "lap_duration_seconds": 108.36699999999999,
+      "sector_times_seconds": [
+        38.028,
+        38.313,
+        32.026
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/41"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 43,
+      "lap_duration_seconds": 87.369,
+      "sector_times_seconds": [
+        17.712,
+        38.069,
+        31.588
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/42"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 44,
+      "lap_duration_seconds": 86.765,
+      "sector_times_seconds": [
+        17.512,
+        37.82,
+        31.433
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/43"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 45,
+      "lap_duration_seconds": 87.392,
+      "sector_times_seconds": [
+        17.442,
+        38.1,
+        31.85
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/44"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 46,
+      "lap_duration_seconds": 86.965,
+      "sector_times_seconds": [
+        17.455,
+        38.01,
+        31.5
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/45"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 47,
+      "lap_duration_seconds": 86.994,
+      "sector_times_seconds": [
+        17.373,
+        38.021,
+        31.6
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/46"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 48,
+      "lap_duration_seconds": 87.02199999999999,
+      "sector_times_seconds": [
+        17.399,
+        37.94,
+        31.683
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/47"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 49,
+      "lap_duration_seconds": 87.112,
+      "sector_times_seconds": [
+        17.286,
+        38.044,
+        31.782
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/48"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 50,
+      "lap_duration_seconds": 87.039,
+      "sector_times_seconds": [
+        17.325,
+        38.053,
+        31.661
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/49"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 51,
+      "lap_duration_seconds": 87.312,
+      "sector_times_seconds": [
+        17.37,
+        38.196,
+        31.746
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/50"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 52,
+      "lap_duration_seconds": 87.498,
+      "sector_times_seconds": [
+        17.383,
+        38.202,
+        31.913
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/51"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 53,
+      "lap_duration_seconds": 87.527,
+      "sector_times_seconds": [
+        17.472,
+        38.14,
+        31.915
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/52"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 54,
+      "lap_duration_seconds": 87.744,
+      "sector_times_seconds": [
+        17.532,
+        38.127,
+        32.085
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/53"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 55,
+      "lap_duration_seconds": 87.78999999999999,
+      "sector_times_seconds": [
+        17.483,
+        38.25,
+        32.057
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/54"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 56,
+      "lap_duration_seconds": 87.998,
+      "sector_times_seconds": [
+        17.45,
+        38.254,
+        32.294
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/55"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 57,
+      "lap_duration_seconds": 88.406,
+      "sector_times_seconds": [
+        17.596,
+        38.278,
+        32.532
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/56"
+    },
+    {
+      "year": 2025,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "driver": "PIA",
+      "driver_number": 81,
+      "lap_number": 58,
+      "lap_duration_seconds": 88.074,
+      "sector_times_seconds": [
+        17.645,
+        38.275,
+        32.154
+      ],
+      "pit_marker": false,
+      "documented_deleted": null,
+      "compound": null,
+      "tyre_age": null,
+      "lap_start_utc": null,
+      "eligible_green_slick": null,
+      "eligibility_status": "unknown_required_source_metadata_incomplete",
+      "provenance_dataset": {
+        "file": "fia_recovered_2024_2025_20261129T174931334463Z.json",
+        "sha256": "cd1cb0706b2a4a8856adeffc1577b8ea14c6055bbd50f0901c401cb5f2dc08ef",
+        "bytes": 368287
+      },
+      "provenance_json_pointer": "/sessions/1/laps/57"
+    }
+  ],
+  "raw_pdf_sources": [
+    {
+      "label": "Final Classification",
+      "url": "https://www.fia.com/sites/default/files/doc_63_-_2023_abu_dhabi_grand_prix_-_final_race_classification.pdf",
+      "retrieval_started_utc": "2026-11-29T17:44:21.084775+00:00",
+      "http_status": 200,
+      "file": "fia_2023/capture_20261129T174421084053Z/doc_63_-_2023_abu_dhabi_grand_prix_-_final_race_classification.pdf",
+      "retrieved_utc": "2026-11-29T17:44:22.283646+00:00",
+      "sha256": "e989d80a1fe51d88b9626da1c9795f4786ec35bbbab845694ace94d79af7c8f7",
+      "bytes": 531397,
+      "status": "retrieved",
+      "year": 2023
+    },
+    {
+      "label": "Lap Analysis",
+      "url": "https://www.fia.com/sites/default/files/2023_23_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+      "retrieval_started_utc": "2026-11-29T17:44:24.484902+00:00",
+      "http_status": 200,
+      "file": "fia_2023/capture_20261129T174421084053Z/2023_23_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+      "retrieved_utc": "2026-11-29T17:44:25.632937+00:00",
+      "sha256": "c6b8fb95cfbeefde97168ea8bd5efb2e34f62ce8e84253c8c96d3cbde6fa2a1c",
+      "bytes": 1219575,
+      "status": "retrieved",
+      "year": 2023
+    },
+    {
+      "label": "History Chart",
+      "url": "https://www.fia.com/sites/default/files/2023_23_uae_f1_r0_timing_racehistorychart_v01.pdf",
+      "retrieval_started_utc": "2026-11-29T17:44:27.834201+00:00",
+      "http_status": 200,
+      "file": "fia_2023/capture_20261129T174421084053Z/2023_23_uae_f1_r0_timing_racehistorychart_v01.pdf",
+      "retrieved_utc": "2026-11-29T17:44:29.323776+00:00",
+      "sha256": "a49b20885259d8ad386ac0b9c2b13839fe44e36759c154982fa7760130df5462",
+      "bytes": 1902879,
+      "status": "retrieved",
+      "year": 2023
+    },
+    {
+      "label": "Pit Stop Summary",
+      "url": "https://www.fia.com/sites/default/files/2023_23_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "retrieval_started_utc": "2026-11-29T17:44:31.526371+00:00",
+      "http_status": 200,
+      "file": "fia_2023/capture_20261129T174421084053Z/2023_23_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "retrieved_utc": "2026-11-29T17:44:32.554520+00:00",
+      "sha256": "d4bdbea3892aefd10d7accd4dd1e742996d11d8486dc341d46efc59a0159ec64",
+      "bytes": 353405,
+      "status": "retrieved",
+      "year": 2023
+    },
+    {
+      "year": 2024,
+      "label": "Provisional Classification",
+      "url": "https://www.fia.com/sites/default/files/2024_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2024/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "ba003588f63560ac8a08253937592fdb1f275d6ff5dccb87c9c2ae3293b98a0e",
+      "request_started_utc": "2026-11-29T17:44:40.637354+00:00",
+      "retrieved_utc": "2026-11-29T17:44:40.857995+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2024_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+      "http_status": 200,
+      "sha256": "72e34bf774fc9de60bdc34839a335bd8f810a00240b023842706f2bd26191a5c",
+      "bytes": 361584
+    },
+    {
+      "year": 2024,
+      "label": "Pit Stop Summary",
+      "url": "https://www.fia.com/sites/default/files/2024_24_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2024/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "ba003588f63560ac8a08253937592fdb1f275d6ff5dccb87c9c2ae3293b98a0e",
+      "request_started_utc": "2026-11-29T17:44:43.059122+00:00",
+      "retrieved_utc": "2026-11-29T17:44:44.034398+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2024_24_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "http_status": 200,
+      "sha256": "4364100ec3189da5c67a658de2da10c1a39e28da3dbc56e36f0d957a81113631",
+      "bytes": 351473
+    },
+    {
+      "year": 2024,
+      "label": "History Chart",
+      "url": "https://www.fia.com/sites/default/files/2024_24_uae_f1_r0_timing_racehistorychart_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2024/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "ba003588f63560ac8a08253937592fdb1f275d6ff5dccb87c9c2ae3293b98a0e",
+      "request_started_utc": "2026-11-29T17:44:46.235371+00:00",
+      "retrieved_utc": "2026-11-29T17:44:47.486162+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2024_24_uae_f1_r0_timing_racehistorychart_v01.pdf",
+      "http_status": 200,
+      "sha256": "55bb9f864fe81a63e5cd4f1c42cdb866582818f3e7148976eecc3d4eaab7f147",
+      "bytes": 1896546
+    },
+    {
+      "year": 2024,
+      "label": "Lap Analysis",
+      "url": "https://www.fia.com/sites/default/files/2024_24_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2024/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "ba003588f63560ac8a08253937592fdb1f275d6ff5dccb87c9c2ae3293b98a0e",
+      "request_started_utc": "2026-11-29T17:44:49.688811+00:00",
+      "retrieved_utc": "2026-11-29T17:44:50.966416+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2024_24_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+      "http_status": 200,
+      "sha256": "c853aee78ab3aacec553a16b8adca99653eadf03d501a5f2eb6e5f7c21ea0138",
+      "bytes": 1214075
+    },
+    {
+      "year": 2025,
+      "label": "Classification",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:44:53.170528+00:00",
+      "retrieved_utc": "2026-11-29T17:44:54.211370+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+      "http_status": 200,
+      "sha256": "6ea90dbdf38fdd8f32425b3f390fb88b95a1d97362cab1f96985f4282d9b4c9c",
+      "bytes": 357550
+    },
+    {
+      "year": 2025,
+      "label": "History Chart",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_racehistorychart_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:44:56.412941+00:00",
+      "retrieved_utc": "2026-11-29T17:44:57.450887+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_racehistorychart_v01.pdf",
+      "http_status": 200,
+      "sha256": "216db0eca1c7ac29a706d84bfbaebf1bf338c5242ba0a1cec9adb8d89551833d",
+      "bytes": 419003
+    },
+    {
+      "year": 2025,
+      "label": "Lap Analysis",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:44:59.652035+00:00",
+      "retrieved_utc": "2026-11-29T17:45:00.485217+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+      "http_status": 200,
+      "sha256": "5f084fc936a547caeba86d73385655c4bf89d872036b3920270b213f6fe62270",
+      "bytes": 407739
+    },
+    {
+      "year": 2025,
+      "label": "Lap Analysis",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_racelapanalysis_v01_0.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:45:02.685986+00:00",
+      "retrieved_utc": "2026-11-29T17:45:04.293334+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_racelapanalysis_v01_0.pdf",
+      "http_status": 200,
+      "sha256": "5f084fc936a547caeba86d73385655c4bf89d872036b3920270b213f6fe62270",
+      "bytes": 407739
+    },
+    {
+      "year": 2025,
+      "label": "Pit Stop Summary",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:45:06.494233+00:00",
+      "retrieved_utc": "2026-11-29T17:45:07.340753+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "http_status": 200,
+      "sha256": "87028fca97f943c83b206925571e676b9685d1ed9b0a50cf14099b4da500dcac",
+      "bytes": 347443
+    },
+    {
+      "year": 2025,
+      "label": "Race Control Messages",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_raceracecontrolmessages_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:45:09.541623+00:00",
+      "retrieved_utc": "2026-11-29T17:45:10.381139+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_raceracecontrolmessages_v01.pdf",
+      "http_status": 200,
+      "sha256": "022a4b1e9031c6e9f4c617d6fb42d083312124ce9238bff3a3854887227cc35a",
+      "bytes": 349439
+    },
+    {
+      "year": 2025,
+      "label": "Sector Analysis",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_racesectoranalysis_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:45:12.582013+00:00",
+      "retrieved_utc": "2026-11-29T17:45:13.567622+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_racesectoranalysis_v01.pdf",
+      "http_status": 200,
+      "sha256": "e05da34863ed62dfc3aa55822f56ec5c88da9c03fb0a7f57613bd66331899fab",
+      "bytes": 557077
+    },
+    {
+      "year": 2025,
+      "label": "Weather Report",
+      "url": "https://www.fia.com/sites/default/files/2025_24_uae_f1_r0_timing_raceweatherreport_v01.pdf",
+      "index_url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2025/abu-dhabi-grand-prix/eventtiming-information",
+      "index_sha256": "60e4d34e07a7bd58926b775dae6246ce1b650d985bec0084e01e13fd15f9f82f",
+      "request_started_utc": "2026-11-29T17:45:15.768391+00:00",
+      "retrieved_utc": "2026-11-29T17:45:16.912428+00:00",
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/2025_24_uae_f1_r0_timing_raceweatherreport_v01.pdf",
+      "http_status": 200,
+      "sha256": "ac0079c8e6f70b22f45547ea80fa768d05b54be0e3c5abcd37d9fe905cc58e9f",
+      "bytes": 402393
+    }
+  ],
+  "source_manifests": [
+    {
+      "file": "fia_2023/capture_20261129T174421084053Z/manifest_20261129T174421084053Z.json",
+      "sha256": "d161de2cd0e3db7331ac779ff8f0ba7caf386b4f8065d04aa79483747c205d6a",
+      "bytes": 2807
+    },
+    {
+      "file": "fia_2024_2025_sources_20261129T174440635261Z/source_manifest_20261129T174440635261Z.json",
+      "sha256": "2b2bc957c7628b4a5328bd8f8a3a9f1cee81e655380cadc8a4b4745a66db469a",
+      "bytes": 9614
+    }
+  ],
+  "quality_assurance": {
+    "raw_pdf_hashes_verified": true,
+    "pdf_source_records": 16,
+    "unique_pdf_hashes": 15,
+    "unique_positive_lap_durations": 174,
+    "independent_document_agreements": 171,
+    "all_classified_lap_counts_and_race_time_sums_reconciled": true,
+    "fastest_laps_and_pit_markers_reconciled": true,
+    "relevant_whole_pages_rendered_and_visually_reviewed": 50,
+    "qa_2023": {
+      "source_hashes_verified": true,
+      "contiguous_unique_laps_1_to_58": true,
+      "laps_2_to_58_match_two_documents": true,
+      "sum_lap_times_seconds": 5254.111,
+      "sum_matches_final_race_time_within_seconds": 0.002,
+      "fastest_lap_matches_final_classification": true,
+      "pit_markers_match_pit_summary": true,
+      "rendered_relevant_whole_pages": 15,
+      "visually_reviewed_relevant_whole_pages": 15,
+      "render_folder": "[private local path]/render"
+    },
+    "qa_2024_2025": {
+      "file": "fia_2024_2025_visual_qa/visual_qa_summary.json",
+      "sha256": "1385ad545e619c4071160f2581ec8f876ba470ed3f2505dcd671a3baa0232b8a",
+      "bytes": 9673
+    },
+    "independent_read_only_extractor_review": "No substantive issues; sector columns, minute-precision messages, provisional classifications and the explicit 2025 lap 30 deletion checked."
+  },
+  "openf1_stop_evidence": {
+    "file": "capture_20261129T173738849006Z/STOP_2023_sessions.json",
+    "sha256": "0a6d0126a2cced553a98ec64adfc48f944ade401eee6a2b7d258acc79b6b6b1c",
+    "bytes": 340
+  },
+  "openf1_retry_attempted": false,
+  "authentication_used": false,
+  "training_corpus_complete": false,
+  "automatic_eligibility_assigned": false,
+  "model_fitted": false,
+  "forecast_issued": false,
+  "limitations": [
+    "These are authoritative source observations, not a complete QR training dataset under the frozen Qatar filters.",
+    "Compound and starting tyre age are unknown for all 174 observations; lap-start timestamps remain unknown.",
+    "Full three-sector coverage for 2023 and 2024 is absent from the linked source tables. The 2025 source has 57 complete rows; lap 1 has only sectors 2 and 3. No missing sector was calculated.",
+    "The 2025 lap 30 is explicitly deleted in Race Control and struck through in Sector Analysis; the measured duration is retained and marked, not silently removed.",
+    "The 2025 Race Control timestamps have minute precision; the Weather Report contains charts and summaries. Neither is converted into a one-second flag screen or numeric lap-matched rainfall samples.",
+    "The 2023 Final Classification is verified; the selected 2024 and 2025 classification PDFs explicitly say Provisional. Their status is preserved.",
+    "The Lap Analysis first-row values are times of day. Lap 1 durations are explicit History Chart measurements; clock values are never converted to durations.",
+    "No duration threshold, model fitting, target selection, new forecast or prediction scoring was performed. Existing project and frozen Qatar artifacts were not edited."
+  ]
+}

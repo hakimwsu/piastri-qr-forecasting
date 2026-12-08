@@ -1,0 +1,170 @@
+{
+  "purpose": "Offline reproduction and explanation of saved Nov29 evidence; no new forecast issued.",
+  "runtime_versions": {
+    "Python": "3.14.6",
+    "NumPy": "2.5.4",
+    "pandas": "2.3.3",
+    "Matplotlib": "3.11.2",
+    "SymPy": "1.14.0"
+  },
+  "embedded_json_records": 34,
+  "embedded_bundle_sha256": "14f04a9f5be29542e5263bbac5692034c9ea8cf2a661d3748ea18d7839050ca7",
+  "all_embedded_hashes_verified": true,
+  "brazil_coefficients": [
+    88.76472727272724,
+    -0.25133939393938975
+  ],
+  "vegas_coefficients_match_frozen": true,
+  "qatar_primary_coefficients_match_frozen": true,
+  "qatar_secondary_coefficients_match_frozen": true,
+  "historical_validation": [
+    {
+      "event": "Brazil 2026",
+      "target_set": "laps 12\u201314",
+      "method": "mean",
+      "n": 3,
+      "MAE_s": 0.30843333333333095,
+      "RMSE_s": 0.45514871928488004,
+      "bias_s": 0.2087000000000027
+    },
+    {
+      "event": "Brazil 2026",
+      "target_set": "laps 12\u201314",
+      "method": "QR",
+      "n": 3,
+      "MAE_s": 1.425006060606042,
+      "RMSE_s": 1.4508021863436618,
+      "bias_s": -1.425006060606042
+    },
+    {
+      "event": "Vegas 2024",
+      "target_set": "laps 5\u20137",
+      "method": "mean",
+      "n": 3,
+      "MAE_s": 3.2759999999999962,
+      "RMSE_s": 3.314400532357075,
+      "bias_s": -3.2759999999999962
+    },
+    {
+      "event": "Vegas 2024",
+      "target_set": "laps 5\u20137",
+      "method": "QR",
+      "n": 3,
+      "MAE_s": 1.8130289100325332,
+      "RMSE_s": 1.8993319779791416,
+      "bias_s": 1.8130289100325332
+    },
+    {
+      "event": "Vegas 2024",
+      "target_set": "all eligible",
+      "method": "mean",
+      "n": 44,
+      "MAE_s": 1.3233241341991404,
+      "RMSE_s": 1.873274629903723,
+      "bias_s": -0.2211569264069162
+    },
+    {
+      "event": "Vegas 2024",
+      "target_set": "all eligible",
+      "method": "QR",
+      "n": 44,
+      "MAE_s": 0.8811878891309913,
+      "RMSE_s": 1.0999350965567043,
+      "bias_s": 0.0059957251592570185
+    },
+    {
+      "event": "Qatar 2024",
+      "target_set": "primary laps 5\u20137",
+      "method": "mean",
+      "n": 2,
+      "MAE_s": 0.21845238095237818,
+      "RMSE_s": 0.23422573031962715,
+      "bias_s": 0.21845238095237818
+    },
+    {
+      "event": "Qatar 2024",
+      "target_set": "primary laps 5\u20137",
+      "method": "QR",
+      "n": 2,
+      "MAE_s": 2.8399632186876715,
+      "RMSE_s": 2.8401577552519868,
+      "bias_s": 2.8399632186876715
+    },
+    {
+      "event": "Qatar 2025",
+      "target_set": "primary laps 5\u20137",
+      "method": "mean",
+      "n": 2,
+      "MAE_s": 0.6894746835443044,
+      "RMSE_s": 0.6952593683284813,
+      "bias_s": -0.6894746835443044
+    },
+    {
+      "event": "Qatar 2025",
+      "target_set": "primary laps 5\u20137",
+      "method": "QR",
+      "n": 2,
+      "MAE_s": 1.3792938258794791,
+      "RMSE_s": 1.380177962027582,
+      "bias_s": 1.3792938258794791
+    }
+  ],
+  "qatar_observed_differences": [
+    {
+      "comparison": "primary",
+      "method": "QR",
+      "observed_n": 3,
+      "D_abs_s": 1.2003619793186193,
+      "D_rms_s": 1.200881760369738,
+      "mean signed difference_s": -1.2003619793186193,
+      "final accepted_n": null
+    },
+    {
+      "comparison": "primary",
+      "method": "mean",
+      "observed_n": 3,
+      "D_abs_s": 3.0442222222221935,
+      "D_rms_s": 3.044396098561765,
+      "mean signed difference_s": -3.0442222222221935,
+      "final accepted_n": null
+    },
+    {
+      "comparison": "secondary",
+      "method": "QR",
+      "observed_n": 3,
+      "D_abs_s": 1.1295590671212778,
+      "D_rms_s": 1.130697578652582,
+      "mean signed difference_s": -1.1295590671212778,
+      "final accepted_n": null
+    },
+    {
+      "comparison": "secondary",
+      "method": "mean",
+      "observed_n": 3,
+      "D_abs_s": 2.3376976744186257,
+      "D_rms_s": 2.337924097067507,
+      "mean signed difference_s": -2.3376976744186257,
+      "final accepted_n": null
+    }
+  ],
+  "qatar_final_accepted_n": null,
+  "qatar_final_metrics": null,
+  "vegas_2026_accepted_n": 0,
+  "vegas_2026_metrics": null,
+  "qatar_supplied_durations": 56,
+  "abu_recovered_observations": 174,
+  "abu_accepted_training_n": null,
+  "abu_forecast_issued": false,
+  "figures": [
+    "01_fixed_target_windows",
+    "02_brazil_fit_and_heldout_errors",
+    "03_vegas_unmatched_scenarios",
+    "04_qatar_observed_target_differences",
+    "05_qatar_full_race_and_detail",
+    "06_scored_historical_comparisons",
+    "07_practice_durations_and_recency_audit",
+    "08_captured_weather_and_sectors",
+    "09_constructor_points_provisional_context",
+    "10_abu_dhabi_recovered_observations"
+  ]
+}

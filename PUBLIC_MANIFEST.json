@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-11 PDF rebuild of user GitHub TeX commit38fbadf",
+  "edition": "2026-12-11 bibliography navigation update",
   "note": "Recorded file hashes for distribution integrity; original and public evidence hashes are distinguished in data/PUBLIC_DERIVATION.json.",
   "files": [
     {
@@ -419,13 +419,13 @@
     },
     {
       "file": "report/MATH420_Final_Report.pdf",
-      "bytes": 352131,
-      "sha256": "dc2e70d5f5819c4e3837046715ac6da6265eeac8c77edf3430233860696f22c1"
+      "bytes": 352202,
+      "sha256": "b0059bd70c52382262714b912b67878507e0d8b6fca8dfc877c2541c6508132e"
     },
     {
       "file": "report/MATH420_Final_Report.tex",
-      "bytes": 34420,
-      "sha256": "33ec9a5bf23c5590e3edcb0011c0cdf74cebc974d86a5b98dcd4879c1e4ec84f"
+      "bytes": 34488,
+      "sha256": "6741f7c8dde9b23ae6e46735e916b5d9c363745d3f6556521ee57da752c1f0c1"
     },
     {
       "file": "requirements.txt",
@@ -479,8 +479,8 @@
     },
     {
       "file": "validation/execution_validation.json",
-      "bytes": 1472,
-      "sha256": "aaea688422ea6278c59b62e927d086edcac918c20379df7be3c684efa4d764ba"
+      "bytes": 1721,
+      "sha256": "6da0a0687017d5d115d09a1b597882c2b2636074fef234b3d4cc3b637cfca9d7"
     },
     {
       "file": "validation/figure_review.json",
@@ -494,8 +494,8 @@
     },
     {
       "file": "validation/report_rebuild_review.json",
-      "bytes": 1316,
-      "sha256": "185fe28f2f098b5c4bbfcb6b54ddae6083adeb62b848760622698bef4b3c05a1"
+      "bytes": 2079,
+      "sha256": "6a02d23f369c23f15550ce26b694299c16962b0d6be1ff1813dd629ed2b43166"
     },
     {
       "file": "validation/report_reference_review.json",

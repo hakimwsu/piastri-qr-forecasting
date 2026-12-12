@@ -311,7 +311,7 @@ The empirical answer is mixed. Brazil supplies a direct counterexample to treati
 The main limitations are small target samples, serial dependence among laps, heterogeneous conditions and prediction origins, omitted fuel, traffic, strategy and reliability variables, and incomplete metadata. Many laps from one race are not independent race-level replications. No calibrated prediction interval or causal track-condition benefit is established. The useful contribution is an explicit linear-algebra model and an auditable comparison that retains unfavourable, unmatched and unresolved cases.
 
 \paragraph{Sources, assistance and reproducibility.}
-FastF1 supplies archive access and parsing; NumPy supplies factorizations and solves. Original F1/FIA timing and classification sources support identified observations. Project records preserve data selections, source URLs, prediction rules and derived calculations. Additional references assisted with implementation, verification and drafting. The accompanying standalone notebook reproduces the saved calculations; rerunning it does not create a new forecast before an already completed race.
+FastF1 supplies archive access and parsing; NumPy supplies factorizations and solves. Original F1/FIA timing and classification sources support identified observations. Project records preserve data selections, source URLs, prediction rules and derived calculations. \hyperlink{project-references}{Additional references} assisted with implementation, verification and drafting. The accompanying standalone notebook reproduces the saved calculations; rerunning it does not create a new forecast before an already completed race.
 
 The MATH 300 decomposition notebook is credited as background for numerical tooling, rather than the origin of custom project code~\cite{math300-code}. Espressif's builder provides a comparable Base64/ZIP packaging implementation, not the source of the race JSON~\cite{espressif-bundle}.
 
@@ -319,6 +319,7 @@ The local evidence archive combines observations, computed results and explanato
 
 \begingroup\small
 \begin{thebibliography}{99}
+\hypertarget{project-references}{}
 \setlength{\itemsep}{3pt}
 \bibitem{book} P.~J.~Psarrakos and M.~J.~Tsatsomeros. \emph{Linear Algebra and Matrix Methods}, first edition, Cognella. Sections 7.2--7.3, 8.4 and 8.5. Targeted locations checked in the student's Bookshelf copy, November 26, 2026.
 \bibitem{notes} S.~J.~Park. \emph{MATH 420 lecture notes}, Washington State University, Fall 2026. Lecture 23, pp.~1--3; Lectures 27--29. Local syllabus and notes retained with study materials.

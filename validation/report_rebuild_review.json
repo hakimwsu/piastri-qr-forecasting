@@ -1,34 +1,67 @@
 {
   "status": "PASS",
-  "reviewed_utc": "2026-12-12T04:19:00.130542+00:00",
-  "source_commit": "38fbadffbbe92121e82f22c4e57ea60503c8eeb2",
-  "source_tex_sha256": "33ec9a5bf23c5590e3edcb0011c0cdf74cebc974d86a5b98dcd4879c1e4ec84f",
-  "pdf_sha256": "dc2e70d5f5819c4e3837046715ac6da6265eeac8c77edf3430233860696f22c1",
-  "exact_user_TeX_bytes_compiled": true,
+  "reviewed_utc": "2026-12-12T04:27:29.071487+00:00",
+  "pdf_sha256": "b0059bd70c52382262714b912b67878507e0d8b6fca8dfc877c2541c6508132e",
+  "tex_sha256": "6741f7c8dde9b23ae6e46735e916b5d9c363745d3f6556521ee57da752c1f0c1",
   "pages": 10,
-  "current_changed_pages_visually_inspected": [
-    9
+  "source_change": "Only wraps existing phrase and adds named bibliography destination; all prose preserved.",
+  "visible_text_identical_to_previous": true,
+  "all_10_rendered_pages_pixel_file_identical_to_previous": true,
+  "page_comparison": [
+    {
+      "page": 1,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 2,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 3,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 4,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 5,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 6,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 7,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 8,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 9,
+      "render_identical_to_prior_review": true
+    },
+    {
+      "page": 10,
+      "render_identical_to_prior_review": true
+    }
   ],
-  "unchanged_pages_pixel_identical_to_prior_review": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    10
-  ],
-  "visual_findings": [],
-  "critical_build_findings": [],
-  "bibliography_entries": 18,
-  "unresolved_citation_keys": [],
-  "citation_and_layout_warnings": [],
+  "link_source_page": 9,
+  "clickable_text": "Additional references",
+  "link_target_page": 10,
+  "link_target_name": "project-references",
+  "actual_pdf_hyperlink_verified": true,
+  "actual_pdf_destination_verified": true,
+  "destination_record": "10 [ XYZ   72  626 null      ] \"project-references\"",
+  "destination_position_note": "Anchor is immediately after References heading, in the first-reference area (27pt below automatic heading anchor).",
+  "critical_findings": [],
+  "layout_and_citation_warnings": [],
   "informational_compiler_warnings": [
-    "Package epstopdf Warning: Shell escape feature is not enabled."
+    "epstopdf: Shell escape feature is not enabled."
   ],
-  "source_edit_scope": "One sentence in the sources/assistance paragraph; exact user wording preserved.",
-  "model_data_proofs_and_numerical_results_unchanged": true,
-  "notes": "Current page9 inspected individually at full rendered size; table, paragraphs and footer are legible and unclipped. All other nine pages are byte-identical PNG renders to the prior reviewed report. No citation-key or layout warnings. Root owns publication and synchronization."
+  "source_baseline_commit": "7f09cd6be0a75f98e7410495c0a81ea3a026ab5f",
+  "model_data_and_notebook_unchanged": true
 }

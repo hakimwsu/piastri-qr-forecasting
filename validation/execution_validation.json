@@ -16,8 +16,9 @@
   "comparison_to_private_scientific_results": "passed; all numerical leaves within 1e-8 absolute / 1e-10 relative; flags and nulls identical",
   "all_17_graphs_byte_identical_to_visually_reviewed_versions": true,
   "report_pages": 10,
-  "report_pdf_sha256": "cff57299114928673dc21387a01461df771b868964d5f6ac20de109a30d805e7",
+  "report_pdf_sha256": "dc2e70d5f5819c4e3837046715ac6da6265eeac8c77edf3430233860696f22c1",
   "original_submission_notebook_unchanged": true,
   "report_pdf_sha256_at_execution": "ecdab6464d0afa2228f5f9431ae3983a7a6c4785c4aa1a00a80aa253e129fe28",
-  "report_reference_revision": "2026-12-11: added LAPACK method reference; preserved remote bibliography edit and fixed its dangling AI citation using an explicit inline acknowledgement/link. Notebook code, observations, fitted models and results unchanged."
+  "previous_reference_revision": "2026-12-11: added LAPACK method reference; preserved remote bibliography edit and fixed its dangling AI citation using an explicit inline acknowledgement/link. Notebook code, observations, fitted models and results unchanged.",
+  "report_rebuild": "2026-12-11: PDF rebuilt from the exact user TeX in GitHub commit38fbadffbbe92121e82f22c4e57ea60503c8eeb2; report_rebuild_review.json records current PDF/source hashes. Numerical notebook code/data/results unchanged."
 }

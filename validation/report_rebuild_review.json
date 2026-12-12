@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-12-12T04:19:00.130542+00:00",
+  "source_commit": "38fbadffbbe92121e82f22c4e57ea60503c8eeb2",
+  "source_tex_sha256": "33ec9a5bf23c5590e3edcb0011c0cdf74cebc974d86a5b98dcd4879c1e4ec84f",
+  "pdf_sha256": "dc2e70d5f5819c4e3837046715ac6da6265eeac8c77edf3430233860696f22c1",
+  "exact_user_TeX_bytes_compiled": true,
+  "pages": 10,
+  "current_changed_pages_visually_inspected": [
+    9
+  ],
+  "unchanged_pages_pixel_identical_to_prior_review": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "visual_findings": [],
+  "critical_build_findings": [],
+  "bibliography_entries": 18,
+  "unresolved_citation_keys": [],
+  "citation_and_layout_warnings": [],
+  "informational_compiler_warnings": [
+    "Package epstopdf Warning: Shell escape feature is not enabled."
+  ],
+  "source_edit_scope": "One sentence in the sources/assistance paragraph; exact user wording preserved.",
+  "model_data_proofs_and_numerical_results_unchanged": true,
+  "notes": "Current page9 inspected individually at full rendered size; table, paragraphs and footer are legible and unclipped. All other nine pages are byte-identical PNG renders to the prior reviewed report. No citation-key or layout warnings. Root owns publication and synchronization."
+}

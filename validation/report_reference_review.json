@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "cff57299114928673dc21387a01461df771b868964d5f6ac20de109a30d805e7",
+  "source_sha256": "a6e5af4400c8aa26dee86954c2f2fe34ace0154c024b2c69be26947067cdc440",
+  "pages": 10,
+  "visually_reviewed_changed_pages": [
+    2,
+    3,
+    7,
+    8,
+    9,
+    10
+  ],
+  "unchanged_pages_reported_by_root": [
+    1,
+    4,
+    5,
+    6
+  ],
+  "visual_findings": [],
+  "critical_findings": [],
+  "bibliography_entries": 18,
+  "unresolved_citation_keys": [],
+  "citation_layout_content_warnings": [],
+  "informational_compiler_warnings": [
+    "Package epstopdf Warning: Shell escape feature is not enabled."
+  ],
+  "lapack_reference_number": 18,
+  "lapack_cited_in_QR_proof": true,
+  "AI_acknowledgment_retained": true,
+  "inline_AI_URI_verified_by_pdf_annotation_extraction": true,
+  "layout": "11pt body, one-inch margins, 3pt bibliography spacing unchanged",
+  "notes": "Changed six pages individually inspected at full rendered size. Tables, figure, equations and source entries are legible with no clipping/overlap. LAPACK entry18 is visible on page10 and cited as[1,2,18] in section3.2 on page3. AIassistance remains explicit on page9 with working inline link in PDFannotations; absent codexbibkey has no dangling use. Sole compilerwarning is expected epstopdf informational warning that shellescape is disabled; no citation/layoutwarning.",
+  "reference_revision_date": "2026-12-11",
+  "added_source": "E. Anderson et al., LAPACK Users' Guide, 3rd ed., SIAM, 1999",
+  "source_urls": [
+    "https://netlib.org/lapack/lug/node40.html",
+    "https://netlib.org/lapack/lug/node27.html"
+  ],
+  "remote_bibliography_edit_preserved": true,
+  "notebook_code_data_and_results_unchanged": true
+}

@@ -108,7 +108,7 @@ The first term is independent of \(b\). If \(Rv=0\), then \(Xv=QRv=0\), so colum
  R\widehat b=Q^\top y,\qquad X\widehat b=QQ^\top y.
  \label{eq:solve}
 \end{equation}
-The fitted vector is the orthogonal projection of \(y\) onto \(\operatorname{col}(X)\). The residual \(r=y-X\widehat b\) satisfies \(Q^\top r=0\) and \(X^\top r=0\), the normal-equation condition. The implementation uses QR and a linear solve of the triangular system, without forming a matrix inverse~\cite{numpy}. These steps establish the projection and QR least-squares claims used here~\cite{book,notes}.
+The fitted vector is the orthogonal projection of \(y\) onto \(\operatorname{col}(X)\). The residual \(r=y-X\widehat b\) satisfies \(Q^\top r=0\) and \(X^\top r=0\), the normal-equation condition. The implementation uses QR and a linear solve of the triangular system, without forming a matrix inverse~\cite{numpy}. These steps establish the projection and QR least-squares claims used here~\cite{book,notes,lapack-guide}.
 
 \subsection{The mean baseline}
 
@@ -311,7 +311,7 @@ The empirical answer is mixed. Brazil supplies a direct counterexample to treati
 The main limitations are small target samples, serial dependence among laps, heterogeneous conditions and prediction origins, omitted fuel, traffic, strategy and reliability variables, and incomplete metadata. Many laps from one race are not independent race-level replications. No calibrated prediction interval or causal track-condition benefit is established. The useful contribution is an explicit linear-algebra model and an auditable comparison that retains unfavourable, unmatched and unresolved cases.
 
 \paragraph{Sources, assistance and reproducibility.}
-FastF1 supplies archive access and parsing; NumPy supplies factorizations and solves. Original F1/FIA timing and classification sources support identified observations. Project records preserve data selections, source URLs, prediction rules and derived calculations. OpenAI Codex assisted with implementation, verification and drafting~\cite{codex}. The accompanying standalone notebook reproduces the saved calculations; rerunning it does not create a new forecast before an already completed race.
+FastF1 supplies archive access and parsing; NumPy supplies factorizations and solves. Original F1/FIA timing and classification sources support identified observations. Project records preserve data selections, source URLs, prediction rules and derived calculations. OpenAI \href{https://openai.com/codex/}{Codex} assisted with implementation, verification and drafting. The accompanying standalone notebook reproduces the saved calculations; rerunning it does not create a new forecast before an already completed race.
 
 The MATH 300 decomposition notebook is credited as background for numerical tooling, rather than the origin of custom project code~\cite{math300-code}. Espressif's builder provides a comparable Base64/ZIP packaging implementation, not the source of the race JSON~\cite{espressif-bundle}.
 
@@ -337,6 +337,7 @@ The local evidence archive combines observations, computed results and explanato
 \bibitem{qatar-final} FIA. \href{https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf}{2026 Qatar Final Race Classification}, Document 50; \href{https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_racelapanalysis_v01.pdf}{Race Lap Analysis}, p.~7; \href{https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf}{Race Deleted Lap Times}, Document 47; \href{https://www.fia.com/sites/default/files/2026_22_qat_f1_r0_timing_raceracecontrolmessages_v01.pdf}{Race Control Messages}. Archived December 8, 2026. OpenF1's \href{https://openf1.org/docs/}{field documentation} identifies lap-start time as approximate.
 \bibitem{math300-code} say-yas. \href{https://github.com/say-yas/wsu_math300/blob/ef5f38f850dabb9a1f19068884ba4b0fa7bb2a5b/Nov6_decompositions/decompositions.ipynb}{MATH 300 decomposition notebook}, commit \texttt{ef5f38f}. Background for numerical decomposition tools.
 \bibitem{espressif-bundle} Arduino-ESP32 contributors. \href{https://github.com/espressif/arduino-esp32/blob/db8baeb47ca03bce18ad0e446a95b1c694b8f92f/tools/arduino_cmake.py}{Portable Arduino CMake builder}, commit \texttt{db8baeb}. Comparable embedded Base64/ZIP packaging.
+\bibitem{lapack-guide} E.~Anderson et al. \emph{LAPACK Users' Guide}, 3rd ed., SIAM, 1999. \href{https://netlib.org/lapack/lug/node40.html}{QR factorization} and \href{https://netlib.org/lapack/lug/node27.html}{linear least squares}.
 \end{thebibliography}
 \endgroup
 \end{document}

@@ -8,6 +8,8 @@ The [report](report/MATH420_Final_Report.pdf) contains the formal bibliography. 
 - **Seong Jun Park, MATH 420 lecture notes, Washington State University, Fall 2026.** Lecture 23 and Lectures 27–29 supply course connections. The project report proves the projection/QR and mean-benchmark claims it uses; the course notes are not redistributed.
 - **[MATH 300 decomposition notebook](https://github.com/say-yas/wsu_math300/blob/ef5f38f850dabb9a1f19068884ba4b0fa7bb2a5b/Nov6_decompositions/decompositions.ipynb), commit `ef5f38f`.** Background for computational decompositions and numerical tooling. It is not the verbatim source of this project's custom forecast rules.
 
+- **E. Anderson et al., _LAPACK Users' Guide_, third edition, SIAM, 1999.** The official [QR factorization section](https://netlib.org/lapack/lug/node40.html) and [linear least-squares overview](https://netlib.org/lapack/lug/node27.html) support full-column-rank QR least squares, uniqueness and the triangular solve. This is a mathematical-method reference, not the origin of the custom forecasting code.
+
 ## Measurements, classifications and tyre evidence
 
 **FIA timing and classification documents** support the numbered lap durations and published race tables. **Formula1.com results** cross-check the Abu Dhabi order and grid. **Pirelli reports** establish the starting-tyre and stop-sequence facts used to decide whether a saved scenario applies. Source URLs and selected observations are retained in the public evidence records.

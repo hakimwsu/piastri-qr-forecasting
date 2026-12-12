@@ -84,7 +84,7 @@ The S\~ao Paulo line uses \(x_i=\ell_i-2\), with row \([1,x_i]\). Qatar's primar
  X_{i,:}=\left[1,\frac{\ell_i-10}{10},\frac{a_i-10}{10},h_i\right],
  \label{eq:conditional}
 \end{equation}
-where \(a_i\) is tyre age and \(h_i=1\) for Hard or \(0\) for Medium. Centering and nonzero scaling preserve the corresponding column span while changing coefficient units. These coefficients describe associations. Within one stint, lap number and tyre age move together; different stints help distinguish their columns.
+where \(a_i\) is tyre age and \(h_i=1\) for Hard or \(0\) for Medium. With the intercept included, centering and nonzero scaling preserve the corresponding column span while changing coefficient units. These coefficients describe associations. Within one stint, lap number and tyre age move together; different stints help distinguish their columns.
 
 \subsection{The QR solution and its uniqueness}
 
@@ -97,7 +97,7 @@ with \(R\) upper triangular. For any \(b\),
 \[
  y-Xb=(I-QQ^\top)y+Q(Q^\top y-Rb).
 \]
-The first term is orthogonal to \(\operatorname{col}(Q)\), since \(Q^\top(I-QQ^\top)y=0\); the second belongs to that space. Therefore
+The first term is orthogonal to \(\operatorname{col}(Q)\), since \(Q^\top(I-QQ^\top)y=0\); the second belongs to that space. Also, \(\|Qz\|_2^2=z^\top Q^\top Qz=\|z\|_2^2\) for \(z\in\R^p\). Hence
 \begin{equation}
  \|y-Xb\|_2^2
  =\|(I-QQ^\top)y\|_2^2+\|Q^\top y-Rb\|_2^2.
@@ -156,7 +156,7 @@ Solving~\eqref{eq:solve} gives approximately \(\widehat b_0=88.76473\), \(\wideh
 
 \begin{table}[htbp]
 \centering
-\caption{S\~ao Paulo retrospective targets. Times and paired errors are seconds.}
+\caption{S\~ao Paulo retrospective targets: observed and predicted durations, with held-out error summaries. All values are seconds.}
 \begin{tabular}{rrrr}
 \toprule
 Lap&Observed&Mean&QR line\\
@@ -218,7 +218,7 @@ Lap&Observed, Soft&Saved QR, Medium&Saved QR, Hard\\
 \end{tabular}
 \end{table}
 
-All 50 durations were recovered from FIA timing, including the opening lap from the history chart. Pirelli confirms a Soft start followed by Mediums after the lap-19 stop~\cite{fia-vegas,pirelli}. All three targets mismatch both saved starting-compound conditions, so \(m=0\) and primary MAE/RMSE are undefined. The six scenario rows concern three laps under alternatives, not six independent tests. The historical 2024 improvement is not a 2026 forecast result, and these gaps do not establish a causal 0.8-second track-condition benefit.
+All 50 durations were recovered from FIA timing, including the opening lap from the history chart. Pirelli confirms a Soft start followed by Mediums after the lap-19 stop~\cite{fia-vegas,pirelli}. All three targets mismatch both saved starting-compound conditions, so \(m=0\) and primary MAE/RMSE are undefined. The six scenario rows concern three laps under alternatives, not six independent tests. The historical 2024 improvement is not a 2026 forecast result, and these comparisons do not establish a causal effect of track conditions.
 
 \section{Qatar: forecasts saved before the weekend}
 
